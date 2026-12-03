@@ -1758,5 +1758,32 @@
       "start": "11/11/2026",
       "end": "23/12/2026"
     }
+  },
+  "4.7.2": {
+    "collect_date": "03/12/2026",
+    "moc": {
+      "ver": "4.6.1",
+      "name": "Survival of the Fittest",
+      "start": "02/11/2026",
+      "end": "14/12/2026"
+    },
+    "pf": {
+      "ver": "4.7.1",
+      "name": "Fiction Made Truth",
+      "start": "30/11/2026",
+      "end": "11/01/2027"
+    },
+    "as": {
+      "ver": "4.7.1",
+      "name": "Navigator's Netherveil",
+      "start": "16/11/2026",
+      "end": "28/12/2026"
+    },
+    "aa": {
+      "ver": "4.7.1",
+      "name": "Hidden Stage",
+      "start": "11/11/2026",
+      "end": "23/12/2026"
+    }
   }
 }
