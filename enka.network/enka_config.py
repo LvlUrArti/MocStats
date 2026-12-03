@@ -43,11 +43,18 @@ state_db_path = Path(__file__).resolve().parents[2] / f"collect_state_{RECENT_PH
 
 
 def load_uids_from_db(path: Path, mode: str) -> list[int]:
-    """Return UIDs with collected results for a mode from the state database."""
+    """Return UIDs with collected results, ordered by when they were inserted."""
     try:
         with sqlite3.connect(f"{path.resolve().as_uri()}?mode=ro", uri=True) as conn:
+            # `results` has no timestamp column, but its implicit rowid increases
+            # with each INSERT, so MIN(rowid) per UID approximates insertion time.
             rows = conn.execute(
-                "SELECT DISTINCT uid FROM results WHERE mode = ? ORDER BY uid",
+                """
+                SELECT uid FROM results
+                WHERE mode = ?
+                GROUP BY uid
+                ORDER BY MIN(rowid)
+                """,
                 (mode,),
             ).fetchall()
     except sqlite3.Error:
