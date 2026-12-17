@@ -1,0 +1,1552 @@
+{
+  "101": {
+    "id": 101,
+    "name": "Scent of Gunpowder",
+    "desc": "Starts with #1 Basic Weapon Box(es).",
+    "icon_path": "SpriteOutput/GridFight/Portal/101.png",
+    "param_list": [
+      2
+    ],
+    "bonus": {
+      "40017": {
+        "combination_bonus_list": [
+          207
+        ],
+        "bonus_number_list": [
+          20000
+        ]
+      }
+    }
+  },
+  "102": {
+    "id": 102,
+    "name": "Privileged Class",
+    "desc": "Gains #1 Privilege Weapon Box(es) at the start of the Second Plane.",
+    "icon_path": "SpriteOutput/GridFight/Portal/102.png",
+    "param_list": [
+      1
+    ],
+    "bonus": {}
+  },
+  "103": {
+    "id": 103,
+    "name": "Print More Money",
+    "desc": "Gains a crystal ore worth #1/#2/#3 Gold Coin(s) at the start of Plane 1/2/3 respectively.",
+    "icon_path": "SpriteOutput/GridFight/Portal/103.png",
+    "param_list": [
+      6,
+      8,
+      12
+    ],
+    "bonus": {}
+  },
+  "104": {
+    "id": 104,
+    "name": "The Sunken Arena",
+    "desc": "Obtain a \"Wealth Gem\" upon achieving the first #1-win streak in this round.",
+    "icon_path": "SpriteOutput/GridFight/Portal/104.png",
+    "param_list": [
+      5
+    ],
+    "bonus": {}
+  },
+  "105": {
+    "id": 105,
+    "name": "Economic Overheat",
+    "desc": "All reward nodes in this game are replaced with a Warp Trotter theme. Warp Trotters will drop more loot.",
+    "icon_path": "SpriteOutput/GridFight/Portal/105.png",
+    "param_list": [],
+    "bonus": {}
+  },
+  "106": {
+    "id": 106,
+    "name": "Second-Hand Market",
+    "desc": "After the Store refreshes #1 time(s), obtain #2 Gold Coin(s) and a \"Staff Projector.\"",
+    "icon_path": "SpriteOutput/GridFight/Portal/106.png",
+    "param_list": [
+      20,
+      30
+    ],
+    "bonus": {}
+  },
+  "107": {
+    "id": 107,
+    "name": "Personal Accident Insurance",
+    "desc": "An extra supply phase is added before every Boss Node.",
+    "icon_path": "SpriteOutput/GridFight/Portal/107.png",
+    "param_list": [],
+    "bonus": {}
+  },
+  "108": {
+    "id": 108,
+    "name": "Excess Budget",
+    "desc": "In supply phases, characters will carry two items.",
+    "icon_path": "SpriteOutput/GridFight/Portal/108.png",
+    "param_list": [
+      2
+    ],
+    "bonus": {}
+  },
+  "109": {
+    "id": 109,
+    "name": "Talent Recruitment",
+    "desc": "Start with #1 random <color=#927fe7>4-cost character(s)</color>.",
+    "icon_path": "SpriteOutput/GridFight/Portal/109.png",
+    "param_list": [
+      1
+    ],
+    "bonus": {}
+  },
+  "110": {
+    "id": 110,
+    "name": "The Rainbow Age",
+    "desc": "All Investment Strategies in this round are of Prismatic quality.",
+    "icon_path": "SpriteOutput/GridFight/Portal/110.png",
+    "param_list": [],
+    "bonus": {}
+  },
+  "111": {
+    "id": 111,
+    "name": "The Golden Age",
+    "desc": "All Investment Strategies in this round are of Gold quality.",
+    "icon_path": "SpriteOutput/GridFight/Portal/111.png",
+    "param_list": [],
+    "bonus": {}
+  },
+  "112": {
+    "id": 112,
+    "name": "The Silver Age",
+    "desc": "All Investment Strategies in this round are of Silver quality, so enemy difficulty will not increase with selecting higher quality Investment Strategies.",
+    "icon_path": "SpriteOutput/GridFight/Portal/112.png",
+    "param_list": [],
+    "bonus": {}
+  },
+  "113": {
+    "id": 113,
+    "name": "Blue Ocean",
+    "desc": "Enter a random investment environment and gain #1 Gold Coin(s) at the start.",
+    "icon_path": "SpriteOutput/GridFight/Portal/113.png",
+    "param_list": [
+      6
+    ],
+    "bonus": {}
+  },
+  "114": {
+    "id": 114,
+    "name": "Shift Rotation",
+    "desc": "At the start of each preparation phase, the drop rate for characters of a random cost is doubled. This is re-randomized in every preparation phase.",
+    "icon_path": "SpriteOutput/GridFight/Portal/114.png",
+    "param_list": [],
+    "bonus": {}
+  },
+  "115": {
+    "id": 115,
+    "name": "3-Star Peppy",
+    "desc": "Obtain a Peppy wearing three random emblems.",
+    "icon_path": "SpriteOutput/GridFight/Portal/115.png",
+    "param_list": [],
+    "bonus": {}
+  },
+  "116": {
+    "id": 116,
+    "name": "Clumsy Peppy",
+    "desc": "Gets a Peppy wearing three random Emblems. The clumsy Peppy sometimes drops Emblems in your inventory.",
+    "icon_path": "SpriteOutput/GridFight/Portal/116.png",
+    "param_list": [],
+    "bonus": {}
+  },
+  "117": {
+    "id": 117,
+    "name": "War Frontier",
+    "desc": "All Combat Nodes in the Third Plane are replaced with Encounter Nodes.",
+    "icon_path": "SpriteOutput/GridFight/Portal/117.png",
+    "param_list": [],
+    "bonus": {}
+  },
+  "118": {
+    "id": 118,
+    "name": "Labor Dispatch Contract",
+    "desc": "Gain a random emblem. Each time you enter a Boss Node, receive a random character with the corresponding Bond.",
+    "icon_path": "SpriteOutput/GridFight/Portal/118.png",
+    "param_list": [
+      6,
+      8,
+      25
+    ],
+    "bonus": {}
+  },
+  "119": {
+    "id": 119,
+    "name": "Economic Hyperheat",
+    "desc": "All reward nodes in this game are replaced with a Super Warp Trotter theme! They drop tons of treasure, but they run super fast!",
+    "icon_path": "SpriteOutput/GridFight/Portal/119.png",
+    "param_list": [],
+    "bonus": {}
+  },
+  "120": {
+    "id": 120,
+    "name": "Long-Term Gains",
+    "desc": "After refreshing #1 time(s) by spending Gold Coins, receives #2 Gold Coins. Afterwards, refreshing only costs 1 Gold Coin in this run.",
+    "icon_path": "SpriteOutput/GridFight/Portal/120.png",
+    "param_list": [
+      30,
+      20
+    ],
+    "bonus": {}
+  },
+  "121": {
+    "id": 121,
+    "name": "Downward Mobility of Talent",
+    "desc": "2-star characters may appear in the Store.",
+    "icon_path": "SpriteOutput/GridFight/Portal/121.png",
+    "param_list": [
+      0.08,
+      0.01
+    ],
+    "bonus": {}
+  },
+  "122": {
+    "id": 122,
+    "name": "Joint Decision",
+    "desc": "At Node 2-6, gain an additional choice and choose one of three Investment Strategies.",
+    "icon_path": "SpriteOutput/GridFight/Portal/122.png",
+    "param_list": [],
+    "bonus": {}
+  },
+  "123": {
+    "id": 123,
+    "name": "Jackpot",
+    "desc": "The first investment strategy is of Prismatic quality.",
+    "icon_path": "SpriteOutput/GridFight/Portal/123.png",
+    "param_list": [],
+    "bonus": {}
+  },
+  "124": {
+    "id": 124,
+    "name": "Last Chance",
+    "desc": "The third investment strategy is of Prismatic quality.",
+    "icon_path": "SpriteOutput/GridFight/Portal/124.png",
+    "param_list": [],
+    "bonus": {}
+  },
+  "125": {
+    "id": 125,
+    "name": "Quantum Resonance Pact",
+    "desc": "When ranking up Sparkle's and Tribbie's star rating, randomly obtains <color=#927fe7>\"Fu Xuan\"</color> or <color=#7196ff>\"Seele\"</color>.",
+    "icon_path": "SpriteOutput/GridFight/Portal/125.png",
+    "param_list": [
+      21024
+    ],
+    "bonus": {}
+  },
+  "126": {
+    "id": 126,
+    "name": "IPC Contract",
+    "desc": "Obtains <color=#b4b4b4>\"Jade\"</color> and <color=#6cce9f>\"Aventurine\"</color>. After gaining a total interest of <unbreak>#1[i]</unbreak>, obtains <color=#ffd471>\"Topaz & Numby\"</color>.",
+    "icon_path": "SpriteOutput/GridFight/Portal/126.png",
+    "param_list": [
+      40,
+      0,
+      40024
+    ],
+    "bonus": {
+      "40024": {
+        "combination_bonus_list": [
+          1314,
+          1304
+        ],
+        "bonus_number_list": [
+          10000,
+          10000
+        ]
+      }
+    }
+  },
+  "127": {
+    "id": 127,
+    "name": "DoT Contract",
+    "desc": "Obtains <color=#b4b4b4>\"Jiaoqiu\"</color> and <color=#6cce9f>\"Kafka\"</color>. When an enemy is defeated, gains 1 tally for each different DoT state inflicted. When the tally reaches <unbreak>#1[i]</unbreak>, obtains <color=#ffd471>\"Black Swan\"</color>.",
+    "icon_path": "SpriteOutput/GridFight/Portal/127.png",
+    "param_list": [
+      180
+    ],
+    "bonus": {
+      "40025": {
+        "combination_bonus_list": [
+          1108,
+          1005
+        ],
+        "bonus_number_list": [
+          10000,
+          10000
+        ]
+      }
+    }
+  },
+  "128": {
+    "id": 128,
+    "name": "Skill Point Contract",
+    "desc": "Obtain <color=#6cce9f>\"Dan Heng \u2022 Imbibitor Lunae\"</color> and <color=#6cce9f>\"Sparkle\"</color>. After opening #1 crystal ore(s), obtain <color=#927fe7>\"Sparxie\"</color> and 1 random Skill Point Bond character. Afterward, repeating the character reward for every #2 crystal ore(s) opened.",
+    "icon_path": "SpriteOutput/GridFight/Portal/128.png",
+    "param_list": [
+      20,
+      10
+    ],
+    "bonus": {
+      "40026": {
+        "combination_bonus_list": [
+          1306,
+          1213
+        ],
+        "bonus_number_list": [
+          10000,
+          10000
+        ]
+      }
+    }
+  },
+  "129": {
+    "id": 129,
+    "name": "Stellaron Hunter Contract",
+    "desc": "Obtain <color=#6cce9f>\"Kafka\"</color>. After <color=#b4b4b4>\"Blade\"</color> or <color=#6cce9f>\"Mortenax Blade\"</color>, <color=#6cce9f>\"Kafka\"</color>, and <color=#7196ff>\"Silver Wolf LV.<unbreak>999</unbreak>\"</color> or <color=#927fe7>\"Silver Wolf\"</color> fight together in a battle, obtain <color=#ffd471>\"Firefly\"</color> who can only be deployed after #1 Node(s).",
+    "icon_path": "SpriteOutput/GridFight/Portal/129.png",
+    "param_list": [
+      2
+    ],
+    "bonus": 1005
+  },
+  "1001": {
+    "id": 1001,
+    "name": "Follow-Up ATK Index Funds",
+    "desc": "Start with \"Follow-Up ATK\" character and basic equipment. Increased drop rate of \"Follow-Up ATK\" characters.",
+    "icon_path": "SpriteOutput/GridFight/Portal/1001.png",
+    "param_list": [
+      40001,
+      2001,
+      40
+    ],
+    "bonus": {
+      "40001": {
+        "combination_bonus_list": [
+          1,
+          1220,
+          350201,
+          1305,
+          101
+        ],
+        "bonus_number_list": [
+          40000,
+          10000,
+          10000,
+          10000,
+          20000
+        ]
+      }
+    }
+  },
+  "1002": {
+    "id": 1002,
+    "name": "Bloodflame Index Funds",
+    "desc": "Gains a \"Bloodflame\" character and basic equipment when the round starts. Drop rate for \"Bloodflame\" characters is increased.",
+    "icon_path": "SpriteOutput/GridFight/Portal/1002.png",
+    "param_list": [
+      40002,
+      2006,
+      40
+    ],
+    "bonus": {
+      "40002": {
+        "combination_bonus_list": [
+          1,
+          1409,
+          350205,
+          1507,
+          101
+        ],
+        "bonus_number_list": [
+          50000,
+          10000,
+          10000,
+          10000,
+          20000
+        ]
+      }
+    }
+  },
+  "1003": {
+    "id": 1003,
+    "name": "Energy Index Funds",
+    "desc": "Start with \"Energy\" character and basic equipment. Increased drop rate of \"Energy\" characters.",
+    "icon_path": "SpriteOutput/GridFight/Portal/1003.png",
+    "param_list": [
+      40003,
+      2004,
+      40
+    ],
+    "bonus": {
+      "40003": {
+        "combination_bonus_list": [
+          1,
+          1402,
+          350208,
+          1217,
+          101
+        ],
+        "bonus_number_list": [
+          60000,
+          10000,
+          10000,
+          10000,
+          20000
+        ]
+      }
+    }
+  },
+  "1004": {
+    "id": 1004,
+    "name": "Express Cohort Index Funds",
+    "desc": "Start with \"Express Cohort\" character and basic equipment. Increased drop rate of \"Express Cohort\" characters.",
+    "icon_path": "SpriteOutput/GridFight/Portal/1004.png",
+    "param_list": [
+      40004,
+      1001,
+      40
+    ],
+    "bonus": {
+      "40004": {
+        "combination_bonus_list": [
+          1,
+          1001,
+          1510,
+          350204,
+          101
+        ],
+        "bonus_number_list": [
+          40000,
+          10000,
+          10000,
+          10000,
+          20000
+        ]
+      }
+    }
+  },
+  "1005": {
+    "id": 1005,
+    "name": "Cosmic Scholar Index Funds",
+    "desc": "Start with \"Cosmic Scholar\" character and basic equipment. Increased drop rate of \"Cosmic Scholar\" characters.",
+    "icon_path": "SpriteOutput/GridFight/Portal/1005.png",
+    "param_list": [
+      40005,
+      1003,
+      40
+    ],
+    "bonus": {
+      "40005": {
+        "combination_bonus_list": [
+          1,
+          1009,
+          1303,
+          350208,
+          101
+        ],
+        "bonus_number_list": [
+          50000,
+          10000,
+          10000,
+          10000,
+          20000
+        ]
+      }
+    }
+  },
+  "1006": {
+    "id": 1006,
+    "name": "Belobog Index Funds",
+    "desc": "Start with \"Belobog\" character and basic equipment. Increased drop rate of \"Belobog\" characters.",
+    "icon_path": "SpriteOutput/GridFight/Portal/1006.png",
+    "param_list": [
+      40006,
+      1005,
+      40
+    ],
+    "bonus": {
+      "40006": {
+        "combination_bonus_list": [
+          1,
+          1105,
+          1102,
+          350206,
+          101
+        ],
+        "bonus_number_list": [
+          20000,
+          10000,
+          10000,
+          10000,
+          20000
+        ]
+      }
+    }
+  },
+  "1007": {
+    "id": 1007,
+    "name": "Galactic Voyager Index Funds",
+    "desc": "Start with \"Galactic Voyager\" character and basic equipment. Increased drop rate of \"Galactic Voyager\" characters.",
+    "icon_path": "SpriteOutput/GridFight/Portal/1007.png",
+    "param_list": [
+      40007,
+      1006,
+      40
+    ],
+    "bonus": {
+      "40007": {
+        "combination_bonus_list": [
+          1,
+          1302,
+          1305,
+          350207,
+          101
+        ],
+        "bonus_number_list": [
+          30000,
+          10000,
+          10000,
+          10000,
+          20000
+        ]
+      }
+    }
+  },
+  "1008": {
+    "id": 1008,
+    "name": "Xianzhou Index Funds",
+    "desc": "Gains a \"Xianzhou\" character and initial basic equipment when the round starts. Drop rate for \"Xianzhou\" characters is increased.",
+    "icon_path": "SpriteOutput/GridFight/Portal/1008.png",
+    "param_list": [
+      40008,
+      1007,
+      40
+    ],
+    "bonus": {
+      "40008": {
+        "combination_bonus_list": [
+          1,
+          1213,
+          1217,
+          350202,
+          101
+        ],
+        "bonus_number_list": [
+          50000,
+          10000,
+          10000,
+          10000,
+          20000
+        ]
+      }
+    }
+  },
+  "1009": {
+    "id": 1009,
+    "name": "Wolf Hunt Index Funds",
+    "desc": "Start with \"Wolf Hunt\" character and basic equipment. Increased drop rate of \"Wolf Hunt\" characters.",
+    "icon_path": "SpriteOutput/GridFight/Portal/1009.png",
+    "param_list": [
+      40009,
+      1008,
+      40
+    ],
+    "bonus": {
+      "40009": {
+        "combination_bonus_list": [
+          1,
+          1218,
+          1222,
+          350205,
+          101
+        ],
+        "bonus_number_list": [
+          50000,
+          10000,
+          10000,
+          10000,
+          20000
+        ]
+      }
+    }
+  },
+  "1010": {
+    "id": 1010,
+    "name": "Day Demigod Index Funds",
+    "desc": "Start with \"Day Demigod\" character and basic equipment. Increased drop rate of \"Day Demigod\" characters.",
+    "icon_path": "SpriteOutput/GridFight/Portal/1010.png",
+    "param_list": [
+      40010,
+      1011,
+      40
+    ],
+    "bonus": {
+      "40010": {
+        "combination_bonus_list": [
+          1,
+          1402,
+          1403,
+          350201,
+          101
+        ],
+        "bonus_number_list": [
+          50000,
+          10000,
+          10000,
+          10000,
+          20000
+        ]
+      }
+    }
+  },
+  "1011": {
+    "id": 1011,
+    "name": "Night Demigod Index Funds",
+    "desc": "Start with \"Night Demigod\" character and basic equipment. Increased drop rate of \"Night Demigod\" characters.",
+    "icon_path": "SpriteOutput/GridFight/Portal/1011.png",
+    "param_list": [
+      40011,
+      1012,
+      40
+    ],
+    "bonus": {
+      "40011": {
+        "combination_bonus_list": [
+          1,
+          1406,
+          1412,
+          350203,
+          101
+        ],
+        "bonus_number_list": [
+          40000,
+          10000,
+          10000,
+          10000,
+          20000
+        ]
+      }
+    }
+  },
+  "1012": {
+    "id": 1012,
+    "name": "Break Index Funds",
+    "desc": "Start with \"Break\" character and basic equipment. Increased drop rate of \"Break\" characters.",
+    "icon_path": "SpriteOutput/GridFight/Portal/1012.png",
+    "param_list": [
+      40012,
+      2002,
+      40
+    ],
+    "bonus": {
+      "40012": {
+        "combination_bonus_list": [
+          1,
+          1317,
+          1225,
+          350207,
+          101
+        ],
+        "bonus_number_list": [
+          40000,
+          10000,
+          10000,
+          10000,
+          20000
+        ]
+      }
+    }
+  },
+  "1013": {
+    "id": 1013,
+    "name": "AoE ATK Index Funds",
+    "desc": "Start with \"AoE ATK\" character and basic equipment. Increased drop rate of \"AoE ATK\" characters.",
+    "icon_path": "SpriteOutput/GridFight/Portal/1013.png",
+    "param_list": [
+      40013,
+      2003,
+      40
+    ],
+    "bonus": {
+      "40013": {
+        "combination_bonus_list": [
+          1,
+          1013,
+          1405,
+          350204,
+          101
+        ],
+        "bonus_number_list": [
+          40000,
+          10000,
+          10000,
+          10000,
+          20000
+        ]
+      }
+    }
+  },
+  "1014": {
+    "id": 1014,
+    "name": "Debuff Index Funds",
+    "desc": "Start with \"Debuff\" character and basic equipment. Increased drop rate of \"Debuff\" characters.",
+    "icon_path": "SpriteOutput/GridFight/Portal/1014.png",
+    "param_list": [
+      40014,
+      2007,
+      40
+    ],
+    "bonus": {
+      "40014": {
+        "combination_bonus_list": [
+          1,
+          1507,
+          1308,
+          350203,
+          101
+        ],
+        "bonus_number_list": [
+          30000,
+          10000,
+          10000,
+          10000,
+          20000
+        ]
+      }
+    }
+  },
+  "1015": {
+    "id": 1015,
+    "name": "AoE ATK Index Funds",
+    "desc": "Gains an \"AoE ATK\" character when the round starts. Drop rate for \"AoE ATK\" characters is increased.",
+    "icon_path": "SpriteOutput/GridFight/Portal/1013.png",
+    "param_list": [
+      40015,
+      2003,
+      30
+    ],
+    "bonus": {
+      "40016": {
+        "combination_bonus_list": [
+          1,
+          1013,
+          1403
+        ],
+        "bonus_number_list": [
+          40000,
+          10000,
+          10000
+        ]
+      }
+    }
+  },
+  "1016": {
+    "id": 1016,
+    "name": "Skill Point Index Funds",
+    "desc": "Start with \"Skill Point\" character and basic equipment. Increased drop rate of \"Skill Point\" characters.",
+    "icon_path": "SpriteOutput/GridFight/Portal/1015.png",
+    "param_list": [
+      40027,
+      2011,
+      40
+    ],
+    "bonus": {
+      "40027": {
+        "combination_bonus_list": [
+          1,
+          1306,
+          1213,
+          350202,
+          101
+        ],
+        "bonus_number_list": [
+          40000,
+          10000,
+          10000,
+          10000,
+          20000
+        ]
+      }
+    }
+  },
+  "1101": {
+    "id": 1101,
+    "name": "Express Cohort Invitation",
+    "desc": "Obtain an \"Express Cohort Emblem.\"",
+    "icon_path": "SpriteOutput/GridFight/Portal/1101.png",
+    "param_list": [
+      35051001
+    ],
+    "bonus": 35051001
+  },
+  "1102": {
+    "id": 1102,
+    "name": "Cosmic Scholar's Invitation",
+    "desc": "Obtain a \"Cosmic Scholar Emblem.\"",
+    "icon_path": "SpriteOutput/GridFight/Portal/1102.png",
+    "param_list": [
+      35051003
+    ],
+    "bonus": 35051003
+  },
+  "1103": {
+    "id": 1103,
+    "name": "Belobog's Invitation",
+    "desc": "Obtain a \"Belobog Emblem.\"",
+    "icon_path": "SpriteOutput/GridFight/Portal/1103.png",
+    "param_list": [
+      35051005
+    ],
+    "bonus": 35051005
+  },
+  "1104": {
+    "id": 1104,
+    "name": "Galactic Voyager's Invitation",
+    "desc": "Obtain a \"Galactic Voyager Emblem.\"",
+    "icon_path": "SpriteOutput/GridFight/Portal/1104.png",
+    "param_list": [
+      35051006
+    ],
+    "bonus": 35051006
+  },
+  "1105": {
+    "id": 1105,
+    "name": "Xianzhou's Invitation",
+    "desc": "Obtain a \"Xianzhou Emblem.\"",
+    "icon_path": "SpriteOutput/GridFight/Portal/1105.png",
+    "param_list": [
+      35051007
+    ],
+    "bonus": 35051007
+  },
+  "1106": {
+    "id": 1106,
+    "name": "Wolf Hunt's Invitation",
+    "desc": "Obtain a \"Wolf Hunt Emblem.\"",
+    "icon_path": "SpriteOutput/GridFight/Portal/1106.png",
+    "param_list": [
+      35051008
+    ],
+    "bonus": 35051008
+  },
+  "1107": {
+    "id": 1107,
+    "name": "Planet of Festivities's Invitation",
+    "desc": "Obtain a \"Planet of Festivities Emblem.\"",
+    "icon_path": "SpriteOutput/GridFight/Portal/1107.png",
+    "param_list": [
+      35051010
+    ],
+    "bonus": 35051010
+  },
+  "1108": {
+    "id": 1108,
+    "name": "Day Demigod's Invitation",
+    "desc": "Obtain a \"Day Demigod Emblem.\"",
+    "icon_path": "SpriteOutput/GridFight/Portal/1108.png",
+    "param_list": [
+      35051011
+    ],
+    "bonus": 35051011
+  },
+  "1109": {
+    "id": 1109,
+    "name": "Night Demigod's Invitation",
+    "desc": "Obtain a \"Night Demigod Emblem.\"",
+    "icon_path": "SpriteOutput/GridFight/Portal/1109.png",
+    "param_list": [
+      35051012
+    ],
+    "bonus": 35051012
+  },
+  "1110": {
+    "id": 1110,
+    "name": "Follow-Up ATK's Invitation",
+    "desc": "Obtain a \"Follow-Up ATK Emblem.\"",
+    "icon_path": "SpriteOutput/GridFight/Portal/1110.png",
+    "param_list": [
+      35052001
+    ],
+    "bonus": 35052001
+  },
+  "1111": {
+    "id": 1111,
+    "name": "Break's Invitation",
+    "desc": "Obtain a \"Break Emblem.\"",
+    "icon_path": "SpriteOutput/GridFight/Portal/1111.png",
+    "param_list": [
+      35052002
+    ],
+    "bonus": 35052002
+  },
+  "1112": {
+    "id": 1112,
+    "name": "AoE ATK's Invitation",
+    "desc": "Obtain an \"AoE Emblem.\"",
+    "icon_path": "SpriteOutput/GridFight/Portal/1112.png",
+    "param_list": [
+      35052003
+    ],
+    "bonus": 35052003
+  },
+  "1113": {
+    "id": 1113,
+    "name": "Energy's Invitation",
+    "desc": "Obtain an \"Energy Emblem.\"",
+    "icon_path": "SpriteOutput/GridFight/Portal/1113.png",
+    "param_list": [
+      35052004
+    ],
+    "bonus": 35052004
+  },
+  "1114": {
+    "id": 1114,
+    "name": "Bloodflame's Invitation",
+    "desc": "Obtain a \"Bloodflame Emblem.\"",
+    "icon_path": "SpriteOutput/GridFight/Portal/1114.png",
+    "param_list": [
+      35052006
+    ],
+    "bonus": 35052006
+  },
+  "1115": {
+    "id": 1115,
+    "name": "Debuff's Invitation",
+    "desc": "Obtain a \"Debuff Emblem.\"",
+    "icon_path": "SpriteOutput/GridFight/Portal/1115.png",
+    "param_list": [
+      35052007
+    ],
+    "bonus": 35052007
+  },
+  "1116": {
+    "id": 1116,
+    "name": "DoT's Invitation",
+    "desc": "Obtain a \"DoT Emblem.\"",
+    "icon_path": "SpriteOutput/GridFight/Portal/1116.png",
+    "param_list": [
+      35052008
+    ],
+    "bonus": 35052008
+  },
+  "1117": {
+    "id": 1117,
+    "name": "Quantum Resonance's Invitation",
+    "desc": "Obtain a \"Quantum Resonance Emblem.\"",
+    "icon_path": "SpriteOutput/GridFight/Portal/1117.png",
+    "param_list": [
+      35052009
+    ],
+    "bonus": 35052009
+  },
+  "1118": {
+    "id": 1118,
+    "name": "Skill Point's Invitation",
+    "desc": "Obtain a \"Skill Point Emblem.\"",
+    "icon_path": "SpriteOutput/GridFight/Portal/1118.png",
+    "param_list": [
+      35052011
+    ],
+    "bonus": 35052011
+  },
+  "1119": {
+    "id": 1119,
+    "name": "Elation Invitation",
+    "desc": "Obtains an \"Elation Emblem.\"",
+    "icon_path": "SpriteOutput/GridFight/Portal/1119.png",
+    "param_list": [
+      35052012
+    ],
+    "bonus": {}
+  },
+  "1120": {
+    "id": 1120,
+    "name": "Holy Grail of Destiny Invitation",
+    "desc": "Obtain 1 \"Holy Grail of Destiny Emblem\".",
+    "icon_path": "SpriteOutput/GridFight/Portal/1120.png",
+    "param_list": [
+      35051013
+    ],
+    "bonus": {}
+  },
+  "1201": {
+    "id": 1201,
+    "name": "Covenant of Elation",
+    "desc": "Gains <gridfightcolor type=role id=15061 savedid=Portal1201_SavedValue01>\"Silver Wolf LV.<unbreak>999</unbreak>\"</gridfightcolor>. Each time she triggers the Independent Bond option \"Top Player\", gains <color=#927fe7>\"Sparxie\"</color> or <color=#927fe7>\"Trailblazer: Elation\"</color>.",
+    "icon_path": "SpriteOutput/GridFight/Portal/1201.png",
+    "param_list": [],
+    "bonus": {}
+  },
+  "1202": {
+    "id": 1202,
+    "name": "Holy Grail of Destiny Contract",
+    "desc": "Obtain <color=#b4b4b4>\"Rin Tohsaka\"</color> and <color=#6cce9f>\"Gilgamesh\"</color>, then complete the Holy Grail trial twice to obtain <color=#ffd471>\"Archer\"</color>.",
+    "icon_path": "SpriteOutput/GridFight/Portal/1202.png",
+    "param_list": [],
+    "bonus": {}
+  },
+  "131": {
+    "id": 131,
+    "name": "Red Gem Aristocrat",
+    "desc": "Starts with a \"Red Gem\" and a \"Basic Weapon Box.\"",
+    "icon_path": "SpriteOutput/GridFight/Portal/131.png",
+    "param_list": [],
+    "bonus": {}
+  },
+  "132": {
+    "id": 132,
+    "name": "Blue Gem Aristocrat",
+    "desc": "Starts with a \"Blue Gem\" and a \"Basic Weapon Box.\"",
+    "icon_path": "SpriteOutput/GridFight/Portal/132.png",
+    "param_list": [],
+    "bonus": {}
+  },
+  "133": {
+    "id": 133,
+    "name": "Heroic Entrance",
+    "desc": "Obtains a 2-star <color=#ffd471>5-cost character</color> that can be deployed after #1 Node(s). After a perfect victory in combat, deployment Node additionally advances by 1.{SPACE}",
+    "icon_path": "SpriteOutput/GridFight/Portal/133.png",
+    "param_list": [
+      19
+    ],
+    "bonus": {}
+  },
+  "134": {
+    "id": 134,
+    "name": "Gift of Destiny",
+    "desc": "Immediately receives a \"Surprise Box.\" The present opens after #1 Node(s). After a perfect victory in combat, additionally reduces the countdown by 1.",
+    "icon_path": "SpriteOutput/GridFight/Portal/134.png",
+    "param_list": [
+      12
+    ],
+    "bonus": {}
+  },
+  "135": {
+    "id": 135,
+    "name": "Silver \u2022 Gold \u2022 Iridescence",
+    "desc": "In this round, when selecting Investment Strategies at fixed Nodes, the left, middle, and right options will be Silver, Gold, and Prismatic quality respectively, and Investment Strategy refresh count increases by #1.",
+    "icon_path": "SpriteOutput/GridFight/Portal/135.png",
+    "param_list": [
+      2
+    ],
+    "bonus": {}
+  },
+  "136": {
+    "id": 136,
+    "name": "Combat Power Level Up",
+    "desc": "Get 1 random #1-star 1-cost damage-dealing character. When entering a new Node, this character permanently gains a random stat bonus.",
+    "icon_path": "SpriteOutput/GridFight/Portal/136.png",
+    "param_list": [
+      2
+    ],
+    "bonus": {}
+  },
+  "137": {
+    "id": 137,
+    "name": "Combat Power Surge",
+    "desc": "Get 1 random #1-star <color=#6cce9f>2-cost character</color>. When entering a new Node, this character permanently gains a random stat bonus.",
+    "icon_path": "SpriteOutput/GridFight/Portal/137.png",
+    "param_list": [
+      2
+    ],
+    "bonus": {}
+  },
+  "138": {
+    "id": 138,
+    "name": "Success Experience",
+    "desc": "After reaching level #1, gains #3 Experience when entering the next #2 Node(s).",
+    "icon_path": "SpriteOutput/GridFight/Portal/138.png",
+    "param_list": [
+      8,
+      3,
+      12
+    ],
+    "bonus": {}
+  },
+  "139": {
+    "id": 139,
+    "name": "Expert Workshop",
+    "desc": "Obtains #1 \"Expert Invitation(s)\" and #2 \"Basic Weapon Box(es).\"",
+    "icon_path": "SpriteOutput/GridFight/Portal/139.png",
+    "param_list": [
+      1,
+      1
+    ],
+    "bonus": {}
+  },
+  "141": {
+    "id": 141,
+    "name": "Special Guest Expert: Tingyun",
+    "desc": "Obtains Expert Advisor <color=#b4b4b4>\"Tingyun\"</color> and add her to the Store for this run. When Tingyun uses her Ultimate, the target teammate gains On-Field Strength equal to <unbreak>#1[i]%</unbreak> of Tingyun's Off-Field Strength. This effect only applies to the most recent target teammate.",
+    "icon_path": "SpriteOutput/GridFight/Portal/141.png",
+    "param_list": [
+      0.6
+    ],
+    "bonus": {}
+  },
+  "142": {
+    "id": 142,
+    "name": "Special Guest Expert: Gallagher",
+    "desc": "Obtains Expert Advisor <color=#b4b4b4>Gallagher</color> and add him to the Store for this run. Activate 2/4/6/9 Break Bond to receive #1 \"Aether Drill.\"",
+    "icon_path": "SpriteOutput/GridFight/Portal/142.png",
+    "param_list": [
+      1
+    ],
+    "bonus": {}
+  },
+  "143": {
+    "id": 143,
+    "name": "Special Guest Expert: Silver Wolf",
+    "desc": "When you first obtain <color=#7196ff>\"Silver Wolf LV.<unbreak>999</unbreak>\"</color>, gains the Expert Advisor <color=#927fe7>\"Silver Wolf\"</color> and add her to the Store for this run.",
+    "icon_path": "SpriteOutput/GridFight/Portal/143.png",
+    "param_list": [],
+    "bonus": {}
+  },
+  "144": {
+    "id": 144,
+    "name": "Talent Reserve",
+    "desc": "Starting supplies are replaced with 3 random <color=#7196ff>3-cost characters</color>. When a <color=#7196ff>3-cost character's</color> star rating upgrades to 2/3, gain <unbreak>#1[i]%</unbreak>/<unbreak>#2[i]%</unbreak> SPD Amplification and <unbreak>#3[i]%</unbreak>/<unbreak>#4[i]%</unbreak> DMG Amplification.",
+    "icon_path": "SpriteOutput/GridFight/Portal/144.png",
+    "param_list": [
+      0.11,
+      0.33,
+      0.22,
+      0.66
+    ],
+    "bonus": {}
+  },
+  "145": {
+    "id": 145,
+    "name": "Evolutionary Algorithm",
+    "desc": "When entering a new Node, all characters on the field gain <unbreak>#1[i]%</unbreak> On/Off-Field Strength and <unbreak>#2[i]%</unbreak> DMG Mitigation. This effect is stackable.",
+    "icon_path": "SpriteOutput/GridFight/Portal/145.png",
+    "param_list": [
+      0.04,
+      0.02
+    ],
+    "bonus": {}
+  },
+  "146": {
+    "id": 146,
+    "name": "Flank Destruction",
+    "desc": "Start with disabling one enemy's affixes that have already spawned. <removedaffix>Disabled this run: <name></removedaffix>",
+    "icon_path": "SpriteOutput/GridFight/Portal/146.png",
+    "param_list": [],
+    "bonus": {}
+  },
+  "147": {
+    "id": 147,
+    "name": "Strategy Master",
+    "desc": "When obtaining an Investment Strategy, gain (<unbreak>#1[i]</unbreak> \u00d7 current number of Investment Strategies owned) Gold Coins. At Node 3-5, gain an additional Investment Strategy.",
+    "icon_path": "SpriteOutput/GridFight/Portal/147.png",
+    "param_list": [
+      2
+    ],
+    "bonus": {}
+  },
+  "148": {
+    "id": 148,
+    "name": "Special Guest Expert: Sampo",
+    "desc": "Obtain Expert Advisor <color=#b4b4b4>\"Sampo\"</color> and add him to the Store for this run. Every time you enter a new Node, good ol' Sampo will bring you a little gift! The higher <color=#b4b4b4>\"Sampo's\"</color> star rating when he enters the fray, the better the gift!",
+    "icon_path": "SpriteOutput/GridFight/Portal/148.png",
+    "param_list": [],
+    "bonus": {}
+  },
+  "149": {
+    "id": 149,
+    "name": "Early Entrance",
+    "desc": "The Plot Armor selection stage has been moved up to Nodes 1-6 and 2-4.",
+    "icon_path": "SpriteOutput/GridFight/Portal/149.png",
+    "param_list": [],
+    "bonus": {}
+  },
+  "150": {
+    "id": 150,
+    "name": "Re-Re-Refresh",
+    "desc": "At the start of the First, Second, and Third Planes, respectively, gain <unbreak>#1[i]</unbreak>, <unbreak>#2[i]</unbreak>, and <unbreak>#3[i]</unbreak> free Store refreshes.",
+    "icon_path": "SpriteOutput/GridFight/Portal/150.png",
+    "param_list": [
+      2,
+      3,
+      4
+    ],
+    "bonus": {}
+  },
+  "151": {
+    "id": 151,
+    "name": "Plot Armor Procurement",
+    "desc": "The Plot Armor refresh cost for this run is fixed at <unbreak>#1[i]</unbreak> Gold Coin(s), and you'll receive <unbreak>#2[i]</unbreak> free Plot Armor refreshes.",
+    "icon_path": "SpriteOutput/GridFight/Portal/151.png",
+    "param_list": [
+      1,
+      6
+    ],
+    "bonus": {}
+  },
+  "152": {
+    "id": 152,
+    "name": "Rookie Veterans",
+    "desc": "Gains <unbreak>#1[i]</unbreak> \"Intern Projector.\" The first time you simultaneously have <unbreak>#2[i]</unbreak> 3-star <color=#b4b4b4>1-cost characters</color>, gains <unbreak>#3[i]</unbreak> \"Perfect Projector(s).\"",
+    "icon_path": "SpriteOutput/GridFight/Portal/152.png",
+    "param_list": [
+      2,
+      2,
+      1
+    ],
+    "bonus": {}
+  },
+  "2101": {
+    "id": 2101,
+    "name": "Xianzhou Fleet's Invitation",
+    "desc": "Obtain a \"Xianzhou Fleet Emblem.\"",
+    "icon_path": "SpriteOutput/GridFight/Portal/2101.png",
+    "param_list": [
+      355100102
+    ],
+    "bonus": 3505100102
+  },
+  "2102": {
+    "id": 2102,
+    "name": "Beast Garden's Invitation",
+    "desc": "Obtain a \"Beast Garden Emblem.\"",
+    "icon_path": "SpriteOutput/GridFight/Portal/2102.png",
+    "param_list": [
+      355100202
+    ],
+    "bonus": 3505100202
+  },
+  "2103": {
+    "id": 2103,
+    "name": "Phantasmoon Games' Invitation",
+    "desc": "Obtains a \"Phantasmoon Games Emblem.\"",
+    "icon_path": "SpriteOutput/GridFight/Portal/2103.png",
+    "param_list": [
+      355100302
+    ],
+    "bonus": 3505100302
+  },
+  "2104": {
+    "id": 2104,
+    "name": "Galactic Voyager's Invitation",
+    "desc": "Obtain a \"Galactic Voyager Emblem.\"",
+    "icon_path": "SpriteOutput/GridFight/Portal/2104.png",
+    "param_list": [
+      355100402
+    ],
+    "bonus": 3505100402
+  },
+  "2105": {
+    "id": 2105,
+    "name": "Trailblaze Silver Rail's Invitation",
+    "desc": "Obtain a \"Trailblaze Silver Rail Emblem.\"",
+    "icon_path": "SpriteOutput/GridFight/Portal/2105.png",
+    "param_list": [
+      355100502
+    ],
+    "bonus": 3505100502
+  },
+  "2107": {
+    "id": 2107,
+    "name": "Stellaron Hunters' Invitation",
+    "desc": "Obtain 1 \"Stellaron Hunters Emblem.\"",
+    "icon_path": "SpriteOutput/GridFight/Portal/2107.png",
+    "param_list": [
+      355100802
+    ],
+    "bonus": 3505100802
+  },
+  "2108": {
+    "id": 2108,
+    "name": "Little Giant's Invitation",
+    "desc": "Obtain a \"Little Giant Emblem.\"",
+    "icon_path": "SpriteOutput/GridFight/Portal/2108.png",
+    "param_list": [
+      355100902
+    ],
+    "bonus": 3505100902
+  },
+  "2109": {
+    "id": 2109,
+    "name": "Intertwined Dreamscapes' Invitation",
+    "desc": "Obtain a \"Intertwined Dreamscapes Emblem.\"",
+    "icon_path": "SpriteOutput/GridFight/Portal/2109.png",
+    "param_list": [
+      355101002
+    ],
+    "bonus": 3505101002
+  },
+  "2110": {
+    "id": 2110,
+    "name": "The Grand Restaurant's Invitation",
+    "desc": "Obtain a \"The Grand Restaurant Emblem.\"",
+    "icon_path": "SpriteOutput/GridFight/Portal/2110.png",
+    "param_list": [
+      355101202
+    ],
+    "bonus": 3505101202
+  },
+  "2111": {
+    "id": 2111,
+    "name": "Follow-Up ATK's Invitation",
+    "desc": "Obtain a \"Follow-Up ATK Emblem.\"",
+    "icon_path": "SpriteOutput/GridFight/Portal/2111.png",
+    "param_list": [
+      355200102
+    ],
+    "bonus": 3505200102
+  },
+  "2112": {
+    "id": 2112,
+    "name": "DoT's Invitation",
+    "desc": "Obtain a \"DoT Emblem.\"",
+    "icon_path": "SpriteOutput/GridFight/Portal/2112.png",
+    "param_list": [
+      355200202
+    ],
+    "bonus": 3505200202
+  },
+  "2113": {
+    "id": 2113,
+    "name": "AoE ATK's Invitation",
+    "desc": "Obtain an \"AoE Emblem.\"",
+    "icon_path": "SpriteOutput/GridFight/Portal/2113.png",
+    "param_list": [
+      355200302
+    ],
+    "bonus": 3505200302
+  },
+  "2114": {
+    "id": 2114,
+    "name": "Combo's Invitation",
+    "desc": "Obtain a \"Combo Emblem.\"",
+    "icon_path": "SpriteOutput/GridFight/Portal/2114.png",
+    "param_list": [
+      355200402
+    ],
+    "bonus": 3505200402
+  },
+  "2115": {
+    "id": 2115,
+    "name": "Break's Invitation",
+    "desc": "Obtain a \"Break Emblem.\"",
+    "icon_path": "SpriteOutput/GridFight/Portal/2115.png",
+    "param_list": [
+      355200502
+    ],
+    "bonus": 3505200502
+  },
+  "2116": {
+    "id": 2116,
+    "name": "Summon's Invitation",
+    "desc": "Obtain a \"Summon Emblem.\"",
+    "icon_path": "SpriteOutput/GridFight/Portal/2116.png",
+    "param_list": [
+      355200602
+    ],
+    "bonus": 3505200602
+  },
+  "2117": {
+    "id": 2117,
+    "name": "Elation's Invitation",
+    "desc": "Obtains an \"Elation Emblem.\"",
+    "icon_path": "SpriteOutput/GridFight/Portal/2117.png",
+    "param_list": [
+      355200702
+    ],
+    "bonus": 3505200702
+  },
+  "2118": {
+    "id": 2118,
+    "name": "Counter's Invitation",
+    "desc": "Obtain a \"Counter Emblem.\"",
+    "icon_path": "SpriteOutput/GridFight/Portal/2118.png",
+    "param_list": [
+      355200802
+    ],
+    "bonus": 3505200802
+  },
+  "2119": {
+    "id": 2119,
+    "name": "Energy's Invitation",
+    "desc": "Obtain an \"Energy Emblem.\"",
+    "icon_path": "SpriteOutput/GridFight/Portal/2119.png",
+    "param_list": [
+      355200902
+    ],
+    "bonus": 3505200902
+  },
+  "2201": {
+    "id": 2201,
+    "name": "Xianzhou Fleet Index Funds",
+    "desc": "Gains a \"Xianzhou Fleet\" character and initial basic equipment when the round starts. Drop rate for \"Xianzhou Fleet\" characters is increased.",
+    "icon_path": "SpriteOutput/GridFight/Portal/2201.png",
+    "param_list": [
+      42001,
+      100102,
+      40
+    ],
+    "bonus": {}
+  },
+  "2202": {
+    "id": 2202,
+    "name": "Beast Garden Index Funds",
+    "desc": "Start with \"Beast Garden\" character and basic equipment. Increased drop rate of \"Beast Garden\" characters.",
+    "icon_path": "SpriteOutput/GridFight/Portal/2202.png",
+    "param_list": [
+      42002,
+      100202,
+      40
+    ],
+    "bonus": {}
+  },
+  "2203": {
+    "id": 2203,
+    "name": "Phantasmoon Games Index Funds",
+    "desc": "Start with \"Phantasmoon Games\" character and basic equipment. Increased drop rate of \"Phantasmoon Games\" characters.",
+    "icon_path": "SpriteOutput/GridFight/Portal/2203.png",
+    "param_list": [
+      42003,
+      100302,
+      40
+    ],
+    "bonus": {}
+  },
+  "2204": {
+    "id": 2204,
+    "name": "Trailblaze Silver Rail Index Funds",
+    "desc": "Start with \"Trailblaze Silver Rail\" character and basic equipment. Increased drop rate of \"Trailblaze Silver Rail\" characters.",
+    "icon_path": "SpriteOutput/GridFight/Portal/2204.png",
+    "param_list": [
+      42004,
+      100502,
+      40
+    ],
+    "bonus": {}
+  },
+  "2205": {
+    "id": 2205,
+    "name": "Astropolis Merchant Guild Index Funds",
+    "desc": "Start with \"Astropolis Merchant Guild\" character and basic equipment. Increased drop rate of \"Astropolis Merchant Guild\" characters.",
+    "icon_path": "SpriteOutput/GridFight/Portal/2205.png",
+    "param_list": [
+      42005,
+      100602,
+      40
+    ],
+    "bonus": {}
+  },
+  "2206": {
+    "id": 2206,
+    "name": "Follow-Up ATK Index Funds",
+    "desc": "Start with \"Follow-Up ATK\" character and basic equipment. Increased drop rate of \"Follow-Up ATK\" characters.",
+    "icon_path": "SpriteOutput/GridFight/Portal/2206.png",
+    "param_list": [
+      42006,
+      200102,
+      40
+    ],
+    "bonus": {}
+  },
+  "2207": {
+    "id": 2207,
+    "name": "DoT Index Funds",
+    "desc": "Start with \"DoT\" character and basic equipment. Increased drop rate of \"DoT\" characters.",
+    "icon_path": "SpriteOutput/GridFight/Portal/2207.png",
+    "param_list": [
+      42007,
+      200202,
+      40
+    ],
+    "bonus": {}
+  },
+  "2208": {
+    "id": 2208,
+    "name": "AoE ATK Index Funds",
+    "desc": "Start with \"AoE ATK\" character and basic equipment. Increased drop rate of \"AoE ATK\" characters.",
+    "icon_path": "SpriteOutput/GridFight/Portal/2208.png",
+    "param_list": [
+      42008,
+      200302,
+      40
+    ],
+    "bonus": {}
+  },
+  "2209": {
+    "id": 2209,
+    "name": "Combo Index Funds",
+    "desc": "Start with \"Combo\" character and basic equipment. Increased drop rate of \"Combo\" characters.",
+    "icon_path": "SpriteOutput/GridFight/Portal/2209.png",
+    "param_list": [
+      42009,
+      200402,
+      40
+    ],
+    "bonus": {}
+  },
+  "2210": {
+    "id": 2210,
+    "name": "Break Index Funds",
+    "desc": "Start with \"Break\" character and basic equipment. Increased drop rate of \"Break\" characters.",
+    "icon_path": "SpriteOutput/GridFight/Portal/2210.png",
+    "param_list": [
+      42010,
+      200502,
+      40
+    ],
+    "bonus": {}
+  },
+  "2211": {
+    "id": 2211,
+    "name": "Summon Index Funds",
+    "desc": "Start with \"Summon\" character and basic equipment. Increased drop rate of \"Summon\" characters.",
+    "icon_path": "SpriteOutput/GridFight/Portal/2211.png",
+    "param_list": [
+      42011,
+      200602,
+      40
+    ],
+    "bonus": {}
+  },
+  "2212": {
+    "id": 2212,
+    "name": "Elation Index Funds",
+    "desc": "Start with \"Elation\" character and basic equipment. Increased drop rate of \"Elation\" characters.",
+    "icon_path": "SpriteOutput/GridFight/Portal/2212.png",
+    "param_list": [
+      42012,
+      200702,
+      40
+    ],
+    "bonus": {}
+  },
+  "2213": {
+    "id": 2213,
+    "name": "Counter Index Funds",
+    "desc": "Start with \"Counter\" character and basic equipment. Increased drop rate of \"Counter\" characters.",
+    "icon_path": "SpriteOutput/GridFight/Portal/2213.png",
+    "param_list": [
+      42013,
+      200802,
+      40
+    ],
+    "bonus": {}
+  },
+  "2214": {
+    "id": 2214,
+    "name": "Energy Index Funds",
+    "desc": "Start with \"Energy\" character and basic equipment. Increased drop rate of \"Energy\" characters.",
+    "icon_path": "SpriteOutput/GridFight/Portal/2214.png",
+    "param_list": [
+      42014,
+      200902,
+      40
+    ],
+    "bonus": {}
+  }
+}

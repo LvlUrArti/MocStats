@@ -139,6 +139,38 @@ with open("../data/characters.json") as char_file:
 manifest: dict[str, Any] = load_from_url("https://static.nanoka.cc/manifest.json")
 latest_ver: str = manifest["hsr"]["latest"]
 live_version: str = manifest["hsr"]["live"]
+
+download = load_from_url(
+    f"https://static.nanoka.cc/hsr/{latest_ver}/en/currency/role.json",
+)
+with open("../data/currency_wars/role.json", "w") as out_file:
+    out_file.write(json.dumps(download, indent=2))
+download = load_from_url(
+    f"https://static.nanoka.cc/hsr/{latest_ver}/en/currency/item.json",
+)
+with open("../data/currency_wars/item.json", "w") as out_file:
+    out_file.write(json.dumps(download, indent=2))
+download = load_from_url(
+    f"https://static.nanoka.cc/hsr/{latest_ver}/en/currency/buff.json",
+)
+with open("../data/currency_wars/buff.json", "w") as out_file:
+    out_file.write(json.dumps(download, indent=2))
+download = load_from_url(
+    f"https://static.nanoka.cc/hsr/{latest_ver}/en/currency/augment.json",
+)
+with open("../data/currency_wars/augment.json", "w") as out_file:
+    out_file.write(json.dumps(download, indent=2))
+download = load_from_url(
+    f"https://static.nanoka.cc/hsr/{latest_ver}/en/currency/spotlight.json",
+)
+with open("../data/currency_wars/spotlight.json", "w") as out_file:
+    out_file.write(json.dumps(download, indent=2))
+download = load_from_url(
+    f"https://static.nanoka.cc/hsr/{latest_ver}/en/currency/trait.json",
+)
+with open("../data/currency_wars/trait.json", "w") as out_file:
+    out_file.write(json.dumps(download, indent=2))
+
 download = load_from_url(f"https://static.nanoka.cc/hsr/{latest_ver}/character.json")
 raw_chars = {char_id: RawCharInfo(**item) for char_id, item in download.items()}
 

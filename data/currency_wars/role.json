@@ -1,0 +1,2086 @@
+{
+  "1001": {
+    "id": 1001,
+    "name": "March 7th",
+    "front_back_type": "Back",
+    "rarity": 1,
+    "heal_or_shield_display": "Shield",
+    "charge_type": [
+      "Speed"
+    ],
+    "max_sp_icon": "",
+    "trait_list": [
+      1001,
+      2010
+    ]
+  },
+  "1003": {
+    "id": 1003,
+    "name": "Himeko",
+    "front_back_type": "Back",
+    "rarity": 3,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [
+      "EnergyBar",
+      "Speed"
+    ],
+    "max_sp_icon": "",
+    "trait_list": [
+      1001,
+      2002
+    ],
+    "is_expert": true
+  },
+  "1004": {
+    "id": 1004,
+    "name": "Welt",
+    "front_back_type": "Front",
+    "rarity": 5,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [],
+    "max_sp_icon": "",
+    "trait_list": [
+      1001,
+      1006,
+      2007
+    ]
+  },
+  "1006": {
+    "id": 1006,
+    "name": "Silver Wolf",
+    "front_back_type": "Both",
+    "rarity": 4,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [
+      "Speed"
+    ],
+    "max_sp_icon": "",
+    "trait_list": [
+      1002,
+      2009
+    ],
+    "is_expert": true
+  },
+  "1009": {
+    "id": 1009,
+    "name": "Asta",
+    "front_back_type": "Front",
+    "rarity": 1,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [],
+    "max_sp_icon": "",
+    "trait_list": [
+      1003,
+      2008
+    ]
+  },
+  "1013": {
+    "id": 1013,
+    "name": "Herta",
+    "front_back_type": "Both",
+    "rarity": 1,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [],
+    "max_sp_icon": "",
+    "trait_list": [
+      1003,
+      2003
+    ]
+  },
+  "1014": {
+    "id": 1014,
+    "name": "Saber",
+    "front_back_type": "Both",
+    "rarity": 3,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [
+      "MaxSP",
+      "Speed"
+    ],
+    "max_sp_icon": "SpriteOutput/GridFight/BattleIcon/BuffIcon/Icon_GridFight_1014Ultra.png",
+    "trait_list": [
+      1013,
+      2004
+    ]
+  },
+  "1015": {
+    "id": 1015,
+    "name": "Archer",
+    "front_back_type": "Front",
+    "rarity": 5,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [],
+    "max_sp_icon": "",
+    "trait_list": [
+      1013,
+      2011,
+      3003
+    ]
+  },
+  "11011": {
+    "id": 11011,
+    "name": "Bronya",
+    "front_back_type": "Front",
+    "rarity": 5,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [],
+    "max_sp_icon": "",
+    "trait_list": [
+      1005,
+      3001
+    ]
+  },
+  "1102": {
+    "id": 1102,
+    "name": "Seele",
+    "front_back_type": "Front",
+    "rarity": 3,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [],
+    "max_sp_icon": "",
+    "trait_list": [
+      1005,
+      2009
+    ]
+  },
+  "1104": {
+    "id": 1104,
+    "name": "Gepard",
+    "front_back_type": "Front",
+    "rarity": 4,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [],
+    "max_sp_icon": "",
+    "trait_list": [
+      1005,
+      2010
+    ]
+  },
+  "1105": {
+    "id": 1105,
+    "name": "Natasha",
+    "front_back_type": "Both",
+    "rarity": 3,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [
+      "MaxSP"
+    ],
+    "max_sp_icon": "SpriteOutput/GridFight/BattleIcon/BuffIcon/Icon_GridFight_1105Ultra.png",
+    "trait_list": [
+      1005,
+      2005
+    ]
+  },
+  "1106": {
+    "id": 1106,
+    "name": "Pela",
+    "front_back_type": "Back",
+    "rarity": 2,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [
+      "MaxSP",
+      "Speed"
+    ],
+    "max_sp_icon": "SpriteOutput/GridFight/BattleIcon/BuffIcon/Icon_GridFight_1107Ultra.png",
+    "trait_list": [
+      1005,
+      2007
+    ],
+    "is_expert": true
+  },
+  "1108": {
+    "id": 1108,
+    "name": "Sampo",
+    "front_back_type": "Both",
+    "rarity": 1,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [],
+    "max_sp_icon": "",
+    "trait_list": [
+      1005,
+      1006,
+      2008
+    ],
+    "is_expert": true
+  },
+  "1112": {
+    "id": 1112,
+    "name": "Topaz & Numby",
+    "front_back_type": "Back",
+    "rarity": 5,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [
+      "Speed"
+    ],
+    "max_sp_icon": "",
+    "trait_list": [
+      1004,
+      2001
+    ]
+  },
+  "1201": {
+    "id": 1201,
+    "name": "Qingque",
+    "front_back_type": "Front",
+    "rarity": 1,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [],
+    "max_sp_icon": "",
+    "trait_list": [
+      1007,
+      2011
+    ],
+    "is_expert": true
+  },
+  "1202": {
+    "id": 1202,
+    "name": "Tingyun",
+    "front_back_type": "Back",
+    "rarity": 1,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [
+      "MaxSP"
+    ],
+    "max_sp_icon": "SpriteOutput/GridFight/BattleIcon/BuffIcon/Icon_GridFight_1202Ultra.png",
+    "trait_list": [
+      1007,
+      2004
+    ],
+    "is_expert": true
+  },
+  "1203": {
+    "id": 1203,
+    "name": "Luocha",
+    "front_back_type": "Back",
+    "rarity": 4,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [
+      "EnergyBar",
+      "Speed"
+    ],
+    "max_sp_icon": "",
+    "trait_list": [
+      1006,
+      2005
+    ]
+  },
+  "1204": {
+    "id": 1204,
+    "name": "Jing Yuan",
+    "front_back_type": "Front",
+    "rarity": 5,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [],
+    "max_sp_icon": "",
+    "trait_list": [
+      1007,
+      2003
+    ]
+  },
+  "1205": {
+    "id": 1205,
+    "name": "Blade",
+    "front_back_type": "Back",
+    "rarity": 1,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [
+      "EnergyBar",
+      "MaxHP"
+    ],
+    "max_sp_icon": "",
+    "trait_list": [
+      1002,
+      2006
+    ],
+    "is_expert": true
+  },
+  "1208": {
+    "id": 1208,
+    "name": "Fu Xuan",
+    "front_back_type": "Back",
+    "rarity": 4,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [
+      "EnergyBar"
+    ],
+    "max_sp_icon": "",
+    "trait_list": [
+      1007,
+      2005,
+      2009
+    ]
+  },
+  "1209": {
+    "id": 1209,
+    "name": "Yanqing",
+    "front_back_type": "Back",
+    "rarity": 4,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [
+      "MaxSP",
+      "Speed"
+    ],
+    "max_sp_icon": "SpriteOutput/GridFight/BattleIcon/BuffIcon/Icon_GridFight_1209Ultra.png",
+    "trait_list": [
+      1007,
+      1008,
+      2007
+    ]
+  },
+  "1212": {
+    "id": 1212,
+    "name": "Jingliu",
+    "front_back_type": "Back",
+    "rarity": 3,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [
+      "MaxHP",
+      "Speed"
+    ],
+    "max_sp_icon": "",
+    "trait_list": [
+      1008,
+      2006
+    ]
+  },
+  "1213": {
+    "id": 1213,
+    "name": "Dan Heng \u2022 Imbibitor Lunae",
+    "front_back_type": "Front",
+    "rarity": 2,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [],
+    "max_sp_icon": "",
+    "trait_list": [
+      1001,
+      1007,
+      2011
+    ]
+  },
+  "1217": {
+    "id": 1217,
+    "name": "Huohuo",
+    "front_back_type": "Both",
+    "rarity": 1,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [
+      "MaxSP"
+    ],
+    "max_sp_icon": "SpriteOutput/GridFight/BattleIcon/BuffIcon/Icon_GridFight_1217Ultra.png",
+    "trait_list": [
+      1007,
+      2004,
+      2005
+    ]
+  },
+  "1218": {
+    "id": 1218,
+    "name": "Jiaoqiu",
+    "front_back_type": "Front",
+    "rarity": 1,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [],
+    "max_sp_icon": "",
+    "trait_list": [
+      1008,
+      2007,
+      2008
+    ]
+  },
+  "1220": {
+    "id": 1220,
+    "name": "Feixiao",
+    "front_back_type": "Front",
+    "rarity": 1,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [],
+    "max_sp_icon": "",
+    "trait_list": [
+      1008,
+      2001
+    ]
+  },
+  "1221": {
+    "id": 1221,
+    "name": "Yunli",
+    "front_back_type": "Back",
+    "rarity": 5,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [
+      "MaxSP",
+      "EnergyBar"
+    ],
+    "max_sp_icon": "SpriteOutput/GridFight/BattleIcon/BuffIcon/Icon_GridFight_1221Ultra.png",
+    "trait_list": [
+      1008,
+      2004
+    ]
+  },
+  "1222": {
+    "id": 1222,
+    "name": "Lingsha",
+    "front_back_type": "Front",
+    "rarity": 2,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [],
+    "max_sp_icon": "",
+    "trait_list": [
+      1008,
+      2002,
+      2005
+    ]
+  },
+  "1223": {
+    "id": 1223,
+    "name": "Moze",
+    "front_back_type": "Back",
+    "rarity": 1,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [
+      "EnergyBar"
+    ],
+    "max_sp_icon": "",
+    "trait_list": [
+      1008,
+      2001
+    ],
+    "is_expert": true
+  },
+  "1225": {
+    "id": 1225,
+    "name": "Fugue",
+    "front_back_type": "Back",
+    "rarity": 3,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [
+      "MaxSP"
+    ],
+    "max_sp_icon": "SpriteOutput/GridFight/BattleIcon/BuffIcon/Icon_GridFight_1225Ultra.png",
+    "trait_list": [
+      1007,
+      2002
+    ]
+  },
+  "1301": {
+    "id": 1301,
+    "name": "Gallagher",
+    "front_back_type": "Both",
+    "rarity": 1,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [
+      "Speed"
+    ],
+    "max_sp_icon": "",
+    "trait_list": [
+      1010,
+      2002,
+      2005
+    ],
+    "is_expert": true
+  },
+  "1303": {
+    "id": 1303,
+    "name": "Ruan Mei",
+    "front_back_type": "Back",
+    "rarity": 2,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [
+      "Speed"
+    ],
+    "max_sp_icon": "",
+    "trait_list": [
+      1003,
+      2002
+    ]
+  },
+  "1304": {
+    "id": 1304,
+    "name": "Aventurine",
+    "front_back_type": "Front",
+    "rarity": 2,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [],
+    "max_sp_icon": "",
+    "trait_list": [
+      1004,
+      2001,
+      2010
+    ]
+  },
+  "1305": {
+    "id": 1305,
+    "name": "Dr. Ratio",
+    "front_back_type": "Front",
+    "rarity": 3,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [],
+    "max_sp_icon": "",
+    "trait_list": [
+      1003,
+      1006,
+      2001
+    ]
+  },
+  "1306": {
+    "id": 1306,
+    "name": "Sparkle",
+    "front_back_type": "Back",
+    "rarity": 2,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [
+      "MaxSP"
+    ],
+    "max_sp_icon": "SpriteOutput/GridFight/BattleIcon/BuffIcon/Icon_GridFight_1306Ultra.png",
+    "trait_list": [
+      1010,
+      2009,
+      2011
+    ]
+  },
+  "1307": {
+    "id": 1307,
+    "name": "Black Swan",
+    "front_back_type": "Back",
+    "rarity": 5,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [
+      "MaxSP",
+      "Speed"
+    ],
+    "max_sp_icon": "SpriteOutput/GridFight/BattleIcon/BuffIcon/Icon_GridFight_1307Ultra.png",
+    "trait_list": [
+      1010,
+      2008,
+      3002
+    ]
+  },
+  "1308": {
+    "id": 1308,
+    "name": "Acheron",
+    "front_back_type": "Front",
+    "rarity": 3,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [],
+    "max_sp_icon": "",
+    "trait_list": [
+      1009,
+      2007
+    ]
+  },
+  "1309": {
+    "id": 1309,
+    "name": "Robin",
+    "front_back_type": "Back",
+    "rarity": 4,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [
+      "Speed"
+    ],
+    "max_sp_icon": "",
+    "trait_list": [
+      1010,
+      2001
+    ]
+  },
+  "1310": {
+    "id": 1310,
+    "name": "Firefly",
+    "front_back_type": "Front",
+    "rarity": 5,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [],
+    "max_sp_icon": "",
+    "trait_list": [
+      1002,
+      2002
+    ]
+  },
+  "1314": {
+    "id": 1314,
+    "name": "Jade",
+    "front_back_type": "Back",
+    "rarity": 1,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [
+      "EnergyBar"
+    ],
+    "max_sp_icon": "",
+    "trait_list": [
+      1004,
+      2003
+    ]
+  },
+  "1315": {
+    "id": 1315,
+    "name": "Boothill",
+    "front_back_type": "Front",
+    "rarity": 4,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [],
+    "max_sp_icon": "",
+    "trait_list": [
+      1009,
+      2002
+    ]
+  },
+  "1317": {
+    "id": 1317,
+    "name": "Rappa",
+    "front_back_type": "Front",
+    "rarity": 1,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [],
+    "max_sp_icon": "",
+    "trait_list": [
+      1009,
+      2002
+    ]
+  },
+  "1401": {
+    "id": 1401,
+    "name": "The Herta",
+    "front_back_type": "Front",
+    "rarity": 4,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [],
+    "max_sp_icon": "",
+    "trait_list": [
+      1003,
+      2003
+    ]
+  },
+  "1402": {
+    "id": 1402,
+    "name": "Aglaea",
+    "front_back_type": "Front",
+    "rarity": 1,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [],
+    "max_sp_icon": "",
+    "trait_list": [
+      1011,
+      2004
+    ]
+  },
+  "1403": {
+    "id": 1403,
+    "name": "Tribbie",
+    "front_back_type": "Both",
+    "rarity": 2,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [
+      "EnergyBar"
+    ],
+    "max_sp_icon": "",
+    "trait_list": [
+      1011,
+      2003,
+      2009
+    ]
+  },
+  "1404": {
+    "id": 1404,
+    "name": "Mydei",
+    "front_back_type": "Both",
+    "rarity": 1,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [
+      "MaxHP",
+      "EnergyBar"
+    ],
+    "max_sp_icon": "",
+    "trait_list": [
+      1012,
+      2006
+    ]
+  },
+  "1405": {
+    "id": 1405,
+    "name": "Anaxa",
+    "front_back_type": "Back",
+    "rarity": 3,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [
+      "Speed"
+    ],
+    "max_sp_icon": "",
+    "trait_list": [
+      1011,
+      2003
+    ]
+  },
+  "1407": {
+    "id": 1407,
+    "name": "Castorice",
+    "front_back_type": "Front",
+    "rarity": 4,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [],
+    "max_sp_icon": "",
+    "trait_list": [
+      1012,
+      2006
+    ]
+  },
+  "1408": {
+    "id": 1408,
+    "name": "Phainon",
+    "front_back_type": "Front",
+    "rarity": 3,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [],
+    "max_sp_icon": "",
+    "trait_list": [
+      3005
+    ]
+  },
+  "1409": {
+    "id": 1409,
+    "name": "Hyacine",
+    "front_back_type": "Front",
+    "rarity": 2,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [],
+    "max_sp_icon": "",
+    "trait_list": [
+      1011,
+      2005,
+      2006
+    ]
+  },
+  "1406": {
+    "id": 1406,
+    "name": "Cipher",
+    "front_back_type": "Front",
+    "rarity": 1,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [],
+    "max_sp_icon": "",
+    "trait_list": [
+      1012,
+      2001,
+      2007
+    ]
+  },
+  "1410": {
+    "id": 1410,
+    "name": "Hysilens",
+    "front_back_type": "Front",
+    "rarity": 4,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [],
+    "max_sp_icon": "",
+    "trait_list": [
+      1011,
+      2008
+    ]
+  },
+  "1412": {
+    "id": 1412,
+    "name": "Cerydra",
+    "front_back_type": "Both",
+    "rarity": 3,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [
+      "EnergyBar",
+      "Speed"
+    ],
+    "max_sp_icon": "",
+    "trait_list": [
+      1012,
+      2011
+    ]
+  },
+  "1413": {
+    "id": 1413,
+    "name": "Evernight",
+    "front_back_type": "Both",
+    "rarity": 4,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [
+      "EnergyBar",
+      "MaxHP"
+    ],
+    "max_sp_icon": "",
+    "trait_list": [
+      1012,
+      2006
+    ]
+  },
+  "1414": {
+    "id": 1414,
+    "name": "Dan Heng \u2022 Permansor Terrae",
+    "front_back_type": "Back",
+    "rarity": 2,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [],
+    "max_sp_icon": "",
+    "trait_list": [
+      1012,
+      2010
+    ]
+  },
+  "8007": {
+    "id": 8007,
+    "name": "{NICKNAME}",
+    "front_back_type": "Front",
+    "rarity": 4,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [],
+    "max_sp_icon": "",
+    "trait_list": [
+      1001,
+      2004,
+      2012
+    ]
+  },
+  "11012": {
+    "id": 11012,
+    "name": "Bronya",
+    "front_back_type": "Front",
+    "rarity": 5,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [],
+    "max_sp_icon": "",
+    "trait_list": [
+      2006,
+      3001
+    ]
+  },
+  "1415": {
+    "id": 1415,
+    "name": "Cyrene",
+    "front_back_type": "Front",
+    "rarity": 5,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [],
+    "max_sp_icon": "",
+    "trait_list": [
+      1011,
+      1012,
+      3004
+    ]
+  },
+  "1501": {
+    "id": 1501,
+    "name": "Sparxie",
+    "front_back_type": "Front",
+    "rarity": 4,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [],
+    "max_sp_icon": "",
+    "trait_list": [
+      1006,
+      2011,
+      2012
+    ]
+  },
+  "1502": {
+    "id": 1502,
+    "name": "Yao Guang",
+    "front_back_type": "Both",
+    "rarity": 1,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [
+      "MaxSP",
+      "Speed"
+    ],
+    "max_sp_icon": "SpriteOutput/GridFight/BattleIcon/BuffIcon/Icon_GridFight_1502Ultra.png",
+    "trait_list": [
+      1007,
+      2012
+    ]
+  },
+  "1302": {
+    "id": 1302,
+    "name": "Argenti",
+    "front_back_type": "Both",
+    "rarity": 2,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [
+      "MaxSP",
+      "Speed"
+    ],
+    "max_sp_icon": "SpriteOutput/GridFight/BattleIcon/BuffIcon/Icon_GridFight_1302Ultra.png",
+    "trait_list": [
+      1006,
+      2003
+    ]
+  },
+  "1321": {
+    "id": 1321,
+    "name": "The Dahlia",
+    "front_back_type": "Both",
+    "rarity": 1,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [
+      "Speed"
+    ],
+    "max_sp_icon": "",
+    "trait_list": [
+      1010,
+      2002
+    ]
+  },
+  "8009": {
+    "id": 8009,
+    "name": "{NICKNAME}",
+    "front_back_type": "Back",
+    "rarity": 4,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [
+      "MaxSP",
+      "Speed"
+    ],
+    "max_sp_icon": "SpriteOutput/GridFight/BattleIcon/BuffIcon/Icon_GridFight_8009Ultra.png",
+    "trait_list": [
+      1001,
+      2004,
+      2012
+    ]
+  },
+  "1504": {
+    "id": 1504,
+    "name": "Ashveil",
+    "front_back_type": "Both",
+    "rarity": 2,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [
+      "MaxSP",
+      "EnergyBar",
+      "Speed"
+    ],
+    "max_sp_icon": "SpriteOutput/GridFight/BattleIcon/BuffIcon/Icon_GridFight_1504Ultra.png",
+    "trait_list": [
+      1009,
+      2001
+    ]
+  },
+  "1505": {
+    "id": 1505,
+    "name": "Evanescia",
+    "front_back_type": "Both",
+    "rarity": 2,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [
+      "MaxSP",
+      "EnergyBar",
+      "Speed"
+    ],
+    "max_sp_icon": "SpriteOutput/GridFight/BattleIcon/BuffIcon/Icon_GridFight_1505Ultra.png",
+    "trait_list": [
+      1006,
+      2012
+    ]
+  },
+  "1005": {
+    "id": 1005,
+    "name": "Kafka",
+    "front_back_type": "Both",
+    "rarity": 2,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [
+      "MaxSP",
+      "Speed"
+    ],
+    "max_sp_icon": "SpriteOutput/GridFight/BattleIcon/BuffIcon/Icon_GridFight_1005Ultra.png",
+    "trait_list": [
+      1002,
+      2008
+    ]
+  },
+  "15061": {
+    "id": 15061,
+    "name": "Silver Wolf LV.<unbreak>999</unbreak>",
+    "front_back_type": "Front",
+    "rarity": 3,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [],
+    "max_sp_icon": "",
+    "trait_list": [
+      1002,
+      2012,
+      3006
+    ]
+  },
+  "15062": {
+    "id": 15062,
+    "name": "Silver Wolf LV.<unbreak>999</unbreak>",
+    "front_back_type": "Front",
+    "rarity": 4,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [],
+    "max_sp_icon": "",
+    "trait_list": [
+      1002,
+      2012,
+      3006
+    ]
+  },
+  "15063": {
+    "id": 15063,
+    "name": "Silver Wolf LV.<unbreak>999</unbreak>",
+    "front_back_type": "Front",
+    "rarity": 5,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [],
+    "max_sp_icon": "",
+    "trait_list": [
+      1002,
+      2012,
+      3006
+    ]
+  },
+  "100402": {
+    "id": 100402,
+    "name": "Welt",
+    "front_back_type": "Both",
+    "rarity": 1,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [
+      "MaxSP",
+      "Speed"
+    ],
+    "max_sp_icon": "SpriteOutput/GridFight/BattleIcon/BuffIcon/Icon_GridFight_1004Ultra.png",
+    "trait_list": [
+      100502,
+      200302
+    ]
+  },
+  "100502": {
+    "id": 100502,
+    "name": "Kafka",
+    "front_back_type": "Front",
+    "rarity": 5,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [],
+    "max_sp_icon": "",
+    "trait_list": [
+      100802,
+      200202
+    ]
+  },
+  "110302": {
+    "id": 110302,
+    "name": "Serval",
+    "front_back_type": "Front",
+    "rarity": 4,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [],
+    "max_sp_icon": "",
+    "trait_list": [
+      101102,
+      200202
+    ]
+  },
+  "110502": {
+    "id": 110502,
+    "name": "Natasha",
+    "front_back_type": "Back",
+    "rarity": 2,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [
+      "MaxSP",
+      "EnergyBar",
+      "Speed"
+    ],
+    "max_sp_icon": "SpriteOutput/GridFight/BattleIcon/BuffIcon/Icon_GridFight_1105Ultra.png",
+    "trait_list": [
+      100402,
+      200202,
+      201002
+    ]
+  },
+  "110702": {
+    "id": 110702,
+    "name": "Clara",
+    "front_back_type": "Both",
+    "rarity": 5,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [
+      "MaxSP",
+      "EnergyBar",
+      "Speed"
+    ],
+    "max_sp_icon": "SpriteOutput/GridFight/BattleIcon/BuffIcon/Icon_GridFight_1107Ultra.png",
+    "trait_list": [
+      100402,
+      200802,
+      300502
+    ]
+  },
+  "111202": {
+    "id": 111202,
+    "name": "Topaz & Numby",
+    "front_back_type": "Both",
+    "rarity": 1,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [
+      "Speed"
+    ],
+    "max_sp_icon": "",
+    "trait_list": [
+      100602,
+      200102
+    ]
+  },
+  "120302": {
+    "id": 120302,
+    "name": "Luocha",
+    "front_back_type": "Both",
+    "rarity": 3,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [
+      "EnergyBar",
+      "Speed"
+    ],
+    "max_sp_icon": "",
+    "trait_list": [
+      100402,
+      201002
+    ]
+  },
+  "120402": {
+    "id": 120402,
+    "name": "Jing Yuan",
+    "front_back_type": "Both",
+    "rarity": 1,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [
+      "MaxSP",
+      "EnergyBar",
+      "Speed"
+    ],
+    "max_sp_icon": "SpriteOutput/GridFight/BattleIcon/BuffIcon/Icon_GridFight_1204Ultra.png",
+    "trait_list": [
+      100702,
+      200602
+    ]
+  },
+  "120502": {
+    "id": 120502,
+    "name": "Blade",
+    "front_back_type": "Both",
+    "rarity": 4,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [
+      "EnergyBar",
+      "MaxHP",
+      "Speed"
+    ],
+    "max_sp_icon": "",
+    "trait_list": [
+      100702,
+      200802
+    ]
+  },
+  "120802": {
+    "id": 120802,
+    "name": "Fu Xuan",
+    "front_back_type": "Back",
+    "rarity": 3,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [
+      "EnergyBar",
+      "MaxSP"
+    ],
+    "max_sp_icon": "SpriteOutput/GridFight/BattleIcon/BuffIcon/Icon_GridFight_1208Ultra.png",
+    "trait_list": [
+      100902,
+      200802,
+      201102
+    ]
+  },
+  "121002": {
+    "id": 121002,
+    "name": "Guinaifen",
+    "front_back_type": "Both",
+    "rarity": 1,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [
+      "Speed"
+    ],
+    "max_sp_icon": "",
+    "trait_list": [
+      100102,
+      200202
+    ]
+  },
+  "121102": {
+    "id": 121102,
+    "name": "Bailu",
+    "front_back_type": "Back",
+    "rarity": 2,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [
+      "EnergyBar",
+      "Speed"
+    ],
+    "max_sp_icon": "",
+    "trait_list": [
+      100702,
+      200402,
+      201002
+    ]
+  },
+  "121202": {
+    "id": 121202,
+    "name": "Jingliu",
+    "front_back_type": "Both",
+    "rarity": 3,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [
+      "Speed",
+      "EnergyBar"
+    ],
+    "max_sp_icon": "",
+    "trait_list": [
+      100702,
+      200402
+    ]
+  },
+  "121402": {
+    "id": 121402,
+    "name": "Xueyi",
+    "front_back_type": "Front",
+    "rarity": 5,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [],
+    "max_sp_icon": "",
+    "trait_list": [
+      100102,
+      200502
+    ]
+  },
+  "121702": {
+    "id": 121702,
+    "name": "Huohuo",
+    "front_back_type": "Back",
+    "rarity": 4,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [
+      "MaxSP",
+      "Speed",
+      "EnergyBar"
+    ],
+    "max_sp_icon": "SpriteOutput/GridFight/BattleIcon/BuffIcon/Icon_GridFight_1217Ultra.png",
+    "trait_list": [
+      100902,
+      200902,
+      201002
+    ]
+  },
+  "121802": {
+    "id": 121802,
+    "name": "Jiaoqiu",
+    "front_back_type": "Front",
+    "rarity": 3,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [],
+    "max_sp_icon": "",
+    "trait_list": [
+      100102,
+      200202
+    ]
+  },
+  "122002": {
+    "id": 122002,
+    "name": "Feixiao",
+    "front_back_type": "Front",
+    "rarity": 3,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [],
+    "max_sp_icon": "",
+    "trait_list": [
+      100102,
+      200102
+    ]
+  },
+  "122102": {
+    "id": 122102,
+    "name": "Yunli",
+    "front_back_type": "Both",
+    "rarity": 2,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [
+      "MaxSP",
+      "EnergyBar"
+    ],
+    "max_sp_icon": "SpriteOutput/GridFight/BattleIcon/BuffIcon/Icon_GridFight_1221Ultra.png",
+    "trait_list": [
+      100102,
+      200802
+    ]
+  },
+  "122202": {
+    "id": 122202,
+    "name": "Lingsha",
+    "front_back_type": "Both",
+    "rarity": 1,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [
+      "Speed",
+      "MaxSP",
+      "EnergyBar"
+    ],
+    "max_sp_icon": "SpriteOutput/GridFight/BattleIcon/BuffIcon/Icon_GridFight_1222Ultra.png",
+    "trait_list": [
+      100102,
+      200302,
+      201002
+    ]
+  },
+  "122402": {
+    "id": 122402,
+    "name": "March 7th",
+    "front_back_type": "Back",
+    "rarity": 1,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [
+      "Speed"
+    ],
+    "max_sp_icon": "",
+    "trait_list": [
+      100502,
+      200102
+    ]
+  },
+  "122502": {
+    "id": 122502,
+    "name": "Fugue",
+    "front_back_type": "Both",
+    "rarity": 1,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [
+      "Speed"
+    ],
+    "max_sp_icon": "SpriteOutput/GridFight/BattleIcon/BuffIcon/Icon_GridFight_1225Ultra.png",
+    "trait_list": [
+      100402,
+      200502
+    ]
+  },
+  "130402": {
+    "id": 130402,
+    "name": "Aventurine",
+    "front_back_type": "Both",
+    "rarity": 4,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [
+      "MaxSP",
+      "EnergyBar",
+      "Speed"
+    ],
+    "max_sp_icon": "SpriteOutput/GridFight/BattleIcon/BuffIcon/Icon_GridFight_1304Ultra.png",
+    "trait_list": [
+      100402,
+      200102,
+      201102
+    ]
+  },
+  "130602": {
+    "id": 130602,
+    "name": "Sparkle",
+    "front_back_type": "Front",
+    "rarity": 2,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [],
+    "max_sp_icon": "",
+    "trait_list": [
+      100902,
+      101002,
+      200702
+    ]
+  },
+  "130702": {
+    "id": 130702,
+    "name": "Black Swan",
+    "front_back_type": "Back",
+    "rarity": 1,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [
+      "EnergyBar",
+      "Speed"
+    ],
+    "max_sp_icon": "",
+    "trait_list": [
+      101002,
+      200202
+    ]
+  },
+  "130802": {
+    "id": 130802,
+    "name": "Acheron",
+    "front_back_type": "Front",
+    "rarity": 4,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [],
+    "max_sp_icon": "",
+    "trait_list": [
+      101002,
+      200302
+    ]
+  },
+  "130902": {
+    "id": 130902,
+    "name": "Robin",
+    "front_back_type": "Front",
+    "rarity": 2,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [],
+    "max_sp_icon": "",
+    "trait_list": [
+      101102,
+      200102
+    ]
+  },
+  "131002": {
+    "id": 131002,
+    "name": "Firefly",
+    "front_back_type": "Front",
+    "rarity": 2,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [],
+    "max_sp_icon": "",
+    "trait_list": [
+      100802,
+      200502
+    ]
+  },
+  "131302": {
+    "id": 131302,
+    "name": "Sunday",
+    "front_back_type": "Both",
+    "rarity": 2,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [
+      "MaxSP",
+      "EnergyBar",
+      "Speed"
+    ],
+    "max_sp_icon": "SpriteOutput/GridFight/BattleIcon/BuffIcon/Icon_GridFight_1313Ultra.png",
+    "trait_list": [
+      100302,
+      100502,
+      200402
+    ]
+  },
+  "131502": {
+    "id": 131502,
+    "name": "Boothill",
+    "front_back_type": "Front",
+    "rarity": 1,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [],
+    "max_sp_icon": "",
+    "trait_list": [
+      100402,
+      200502
+    ]
+  },
+  "131702": {
+    "id": 131702,
+    "name": "Rappa",
+    "front_back_type": "Back",
+    "rarity": 3,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [
+      "Speed",
+      "EnergyBar"
+    ],
+    "max_sp_icon": "",
+    "trait_list": [
+      101102,
+      200502
+    ]
+  },
+  "132102": {
+    "id": 132102,
+    "name": "The Dahlia",
+    "front_back_type": "Both",
+    "rarity": 3,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [
+      "MaxSP",
+      "Speed"
+    ],
+    "max_sp_icon": "SpriteOutput/GridFight/BattleIcon/BuffIcon/Icon_GridFight_1321Ultra.png",
+    "trait_list": [
+      101002,
+      200502
+    ]
+  },
+  "140102": {
+    "id": 140102,
+    "name": "The Herta",
+    "front_back_type": "Front",
+    "rarity": 2,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [],
+    "max_sp_icon": "",
+    "trait_list": [
+      100402,
+      200302
+    ]
+  },
+  "140202": {
+    "id": 140202,
+    "name": "Aglaea",
+    "front_back_type": "Front",
+    "rarity": 5,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [],
+    "max_sp_icon": "",
+    "trait_list": [
+      100202,
+      200402
+    ]
+  },
+  "140302": {
+    "id": 140302,
+    "name": "Tribbie",
+    "front_back_type": "Both",
+    "rarity": 4,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [
+      "MaxSP"
+    ],
+    "max_sp_icon": "SpriteOutput/GridFight/BattleIcon/BuffIcon/Icon_GridFight_1403Ultra.png",
+    "trait_list": [
+      100902,
+      200102
+    ]
+  },
+  "140402": {
+    "id": 140402,
+    "name": "Mydei",
+    "front_back_type": "Both",
+    "rarity": 2,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [
+      "MaxHP",
+      "EnergyBar"
+    ],
+    "max_sp_icon": "",
+    "trait_list": [
+      100202,
+      101202,
+      200802
+    ]
+  },
+  "140502": {
+    "id": 140502,
+    "name": "Anaxa",
+    "front_back_type": "Front",
+    "rarity": 1,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [],
+    "max_sp_icon": "",
+    "trait_list": [
+      100202,
+      200402
+    ]
+  },
+  "140602": {
+    "id": 140602,
+    "name": "Cipher",
+    "front_back_type": "Back",
+    "rarity": 3,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [
+      "MaxSP",
+      "EnergyBar",
+      "Speed"
+    ],
+    "max_sp_icon": "SpriteOutput/GridFight/BattleIcon/BuffIcon/Icon_GridFight_1406Ultra.png",
+    "trait_list": [
+      100202,
+      200302
+    ]
+  },
+  "140702": {
+    "id": 140702,
+    "name": "Castorice",
+    "front_back_type": "Both",
+    "rarity": 3,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [
+      "MaxHP"
+    ],
+    "max_sp_icon": "",
+    "trait_list": [
+      101202,
+      200602
+    ]
+  },
+  "140802": {
+    "id": 140802,
+    "name": "Phainon",
+    "front_back_type": "Both",
+    "rarity": 5,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [
+      "Speed"
+    ],
+    "max_sp_icon": "",
+    "trait_list": [
+      101202,
+      300202
+    ]
+  },
+  "140902": {
+    "id": 140902,
+    "name": "Hyacine",
+    "front_back_type": "Both",
+    "rarity": 4,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [
+      "MaxSP",
+      "Speed",
+      "EnergyBar"
+    ],
+    "max_sp_icon": "SpriteOutput/GridFight/BattleIcon/BuffIcon/Icon_GridFight_1409Ultra.png",
+    "trait_list": [
+      100202,
+      200602,
+      201002
+    ]
+  },
+  "141002": {
+    "id": 141002,
+    "name": "Hysilens",
+    "front_back_type": "Both",
+    "rarity": 2,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [
+      "MaxSP",
+      "EnergyBar",
+      "Speed"
+    ],
+    "max_sp_icon": "SpriteOutput/GridFight/BattleIcon/BuffIcon/Icon_GridFight_1410Ultra.png",
+    "trait_list": [
+      100202,
+      200202
+    ]
+  },
+  "141202": {
+    "id": 141202,
+    "name": "Cerydra",
+    "front_back_type": "Back",
+    "rarity": 1,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [
+      "EnergyBar",
+      "Speed"
+    ],
+    "max_sp_icon": "",
+    "trait_list": [
+      100902,
+      200402
+    ]
+  },
+  "141402": {
+    "id": 141402,
+    "name": "Dan Heng \u2022 Permansor Terrae",
+    "front_back_type": "Back",
+    "rarity": 5,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [],
+    "max_sp_icon": "",
+    "trait_list": [
+      300102
+    ]
+  },
+  "141502": {
+    "id": 141502,
+    "name": "Cyrene",
+    "front_back_type": "Front",
+    "rarity": 4,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [
+      "MaxSP"
+    ],
+    "max_sp_icon": "",
+    "trait_list": [
+      101202,
+      200602
+    ]
+  },
+  "150102": {
+    "id": 150102,
+    "name": "Sparxie",
+    "front_back_type": "Both",
+    "rarity": 1,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [],
+    "max_sp_icon": "",
+    "trait_list": [
+      100302,
+      101102,
+      200702
+    ]
+  },
+  "150202": {
+    "id": 150202,
+    "name": "Yao Guang",
+    "front_back_type": "Back",
+    "rarity": 3,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [
+      "MaxSP",
+      "Speed"
+    ],
+    "max_sp_icon": "SpriteOutput/GridFight/BattleIcon/BuffIcon/Icon_GridFight_1502Ultra.png",
+    "trait_list": [
+      100602,
+      200702
+    ]
+  },
+  "150302": {
+    "id": 150302,
+    "name": "Pearl",
+    "front_back_type": "Back",
+    "rarity": 1,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [
+      "MaxSP",
+      "Speed"
+    ],
+    "max_sp_icon": "SpriteOutput/GridFight/BattleIcon/BuffIcon/Icon_GridFight_1503Ultra.png",
+    "trait_list": [
+      100302,
+      100602,
+      201102
+    ]
+  },
+  "150402": {
+    "id": 150402,
+    "name": "Ashveil",
+    "front_back_type": "Back",
+    "rarity": 5,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [
+      "MaxSP",
+      "EnergyBar",
+      "Speed"
+    ],
+    "max_sp_icon": "SpriteOutput/GridFight/BattleIcon/BuffIcon/Icon_GridFight_1504Ultra.png",
+    "trait_list": [
+      100302,
+      200102,
+      300302
+    ]
+  },
+  "150502": {
+    "id": 150502,
+    "name": "Evanescia",
+    "front_back_type": "Both",
+    "rarity": 2,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [
+      "MaxSP",
+      "EnergyBar",
+      "Speed"
+    ],
+    "max_sp_icon": "SpriteOutput/GridFight/BattleIcon/BuffIcon/Icon_GridFight_1505Ultra.png",
+    "trait_list": [
+      100302,
+      200902
+    ]
+  },
+  "150602": {
+    "id": 150602,
+    "name": "Silver Wolf LV.<unbreak>999</unbreak>",
+    "front_back_type": "Front",
+    "rarity": 3,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [],
+    "max_sp_icon": "",
+    "trait_list": [
+      100302,
+      100802,
+      200702
+    ]
+  },
+  "150702": {
+    "id": 150702,
+    "name": "Mortenax Blade",
+    "front_back_type": "Both",
+    "rarity": 4,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [
+      "MaxSP",
+      "EnergyBar",
+      "Speed"
+    ],
+    "max_sp_icon": "SpriteOutput/GridFight/BattleIcon/BuffIcon/Icon_GridFight_1507Ultra.png",
+    "trait_list": [
+      100302,
+      100802,
+      200302
+    ]
+  },
+  "151002": {
+    "id": 151002,
+    "name": "Himeko \u2022 Nova",
+    "front_back_type": "Front",
+    "rarity": 4,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [],
+    "max_sp_icon": "",
+    "trait_list": [
+      100502,
+      200902
+    ]
+  },
+  "151202": {
+    "id": 151202,
+    "name": "Robin \u2022 Summeretto",
+    "front_back_type": "Both",
+    "rarity": 2,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [
+      "MaxSP",
+      "EnergyBar",
+      "Speed"
+    ],
+    "max_sp_icon": "SpriteOutput/GridFight/BattleIcon/BuffIcon/Icon_GridFight_1512Ultra.png",
+    "trait_list": [
+      100602,
+      200602,
+      200902
+    ]
+  },
+  "151302": {
+    "id": 151302,
+    "name": "Aventurine \u2022 Waveflair",
+    "front_back_type": "Front",
+    "rarity": 4,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [],
+    "max_sp_icon": "",
+    "trait_list": [
+      100602,
+      200702
+    ]
+  },
+  "800902": {
+    "id": 800902,
+    "name": "{NICKNAME}",
+    "front_back_type": "Both",
+    "rarity": 3,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [
+      "MaxSP",
+      "EnergyBar",
+      "Speed"
+    ],
+    "max_sp_icon": "SpriteOutput/GridFight/BattleIcon/BuffIcon/Icon_GridFight_8009Ultra.png",
+    "trait_list": [
+      100502,
+      100802,
+      200902
+    ]
+  },
+  "121502": {
+    "id": 121502,
+    "name": "Hanya",
+    "front_back_type": "Back",
+    "rarity": 4,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [
+      "MaxSP",
+      "Speed"
+    ],
+    "max_sp_icon": "SpriteOutput/GridFight/BattleIcon/BuffIcon/Icon_GridFight_1215Ultra.png",
+    "trait_list": [
+      100102,
+      200402
+    ]
+  },
+  "131402": {
+    "id": 131402,
+    "name": "Jade",
+    "front_back_type": "Back",
+    "rarity": 5,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [
+      "MaxSP",
+      "EnergyBar"
+    ],
+    "max_sp_icon": "SpriteOutput/GridFight/BattleIcon/BuffIcon/Icon_GridFight_1314Ultra.png",
+    "trait_list": [
+      100602,
+      200302,
+      300402
+    ]
+  },
+  "141302": {
+    "id": 141302,
+    "name": "Evernight",
+    "front_back_type": "Both",
+    "rarity": 1,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [
+      "EnergyBar",
+      "MaxHP"
+    ],
+    "max_sp_icon": "",
+    "trait_list": [
+      100202,
+      101002,
+      200602
+    ]
+  },
+  "1510": {
+    "id": 1510,
+    "name": "Himeko \u2022 Nova",
+    "front_back_type": "Front",
+    "rarity": 3,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [],
+    "max_sp_icon": "",
+    "trait_list": [
+      1001,
+      3007
+    ]
+  },
+  "1507": {
+    "id": 1507,
+    "name": "Mortenax Blade",
+    "front_back_type": "Back",
+    "rarity": 2,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [
+      "MaxHP",
+      "EnergyBar"
+    ],
+    "max_sp_icon": "SpriteOutput/GridFight/BattleIcon/BuffIcon/Icon_GridFight_1507Ultra.png",
+    "trait_list": [
+      1002,
+      2006,
+      2007
+    ]
+  },
+  "1313": {
+    "id": 1313,
+    "name": "Sunday",
+    "front_back_type": "Both",
+    "rarity": 3,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [
+      "MaxSP",
+      "Speed",
+      "EnergyBar"
+    ],
+    "max_sp_icon": "SpriteOutput/GridFight/BattleIcon/BuffIcon/Icon_GridFight_1313Ultra.png",
+    "trait_list": [
+      1001,
+      1010,
+      2004
+    ]
+  },
+  "1508": {
+    "id": 1508,
+    "name": "Rin Tohsaka",
+    "front_back_type": "Both",
+    "rarity": 1,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [
+      "MaxSP",
+      "EnergyBar",
+      "Speed"
+    ],
+    "max_sp_icon": "SpriteOutput/GridFight/BattleIcon/BuffIcon/Icon_GridFight_1508Ultra.png",
+    "trait_list": [
+      1013,
+      2011
+    ]
+  },
+  "1509": {
+    "id": 1509,
+    "name": "Gilgamesh",
+    "front_back_type": "Both",
+    "rarity": 2,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [
+      "MaxSP",
+      "EnergyBar",
+      "Speed"
+    ],
+    "max_sp_icon": "SpriteOutput/BuffIcon/Inlevel/Avatar/Icon1509Ultra.png",
+    "trait_list": [
+      1013,
+      2004
+    ]
+  },
+  "121302": {
+    "id": 121302,
+    "name": "Dan Heng \u2022 Imbibitor Lunae",
+    "front_back_type": "Front",
+    "rarity": 5,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [],
+    "max_sp_icon": "",
+    "trait_list": [
+      100502,
+      100702,
+      300102
+    ]
+  },
+  "604202": {
+    "id": 604202,
+    "name": null,
+    "front_back_type": "Back",
+    "rarity": 5,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [
+      "MaxSP",
+      "EnergyBar",
+      "Speed"
+    ],
+    "max_sp_icon": "SpriteOutput/GridFight/BattleIcon/BuffIcon/Icon_GridFight_PamRage.png",
+    "trait_list": [
+      100502
+    ]
+  },
+  "151112": {
+    "id": 151112,
+    "name": "Aeon \u2605 Aha",
+    "front_back_type": "Front",
+    "rarity": 4,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [],
+    "max_sp_icon": "",
+    "trait_list": [
+      200702,
+      300602
+    ]
+  },
+  "151122": {
+    "id": 151122,
+    "name": "Aeon \u2605 Aha",
+    "front_back_type": "Front",
+    "rarity": 5,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [],
+    "max_sp_icon": "",
+    "trait_list": [
+      200702,
+      300602
+    ]
+  },
+  "151132": {
+    "id": 151132,
+    "name": "Aeon \u2605 Aha",
+    "front_back_type": "Front",
+    "rarity": 5,
+    "heal_or_shield_display": "Healer",
+    "charge_type": [],
+    "max_sp_icon": "",
+    "trait_list": [
+      200702,
+      300602
+    ]
+  }
+}
