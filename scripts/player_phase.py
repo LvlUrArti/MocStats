@@ -22,6 +22,7 @@ class OwnedChars:
     level: int
     cons: int
     weapon: str
+    superimpose: str
     element: str
     artifacts: str
     planars: str

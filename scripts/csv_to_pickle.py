@@ -201,6 +201,7 @@ def main() -> None:
                         level=int(line["level"]),
                         cons=int(line["cons"]),
                         weapon=line["weapon"],
+                        superimpose=line.get("superimpose", ""),
                         element=line["element"],
                         artifacts=line.get("artifacts", ""),
                         planars=line.get("relics", ""),

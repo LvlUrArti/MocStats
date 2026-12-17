@@ -98,6 +98,7 @@ async def main() -> None:
             "level",
             "cons",
             "weapon",
+            "weapon_superimpose",
             "element",
             "artifacts",
             "relics",
@@ -151,10 +152,12 @@ async def main() -> None:
                             line.append(character.light_cone.name)
                             line_chars.append(character.light_cone.name)
                             line.append(character.light_cone.level)
+                            line_chars.append(character.light_cone.superimpose)
                         else:
                             line.append("")
                             line_chars.append("")
                             line.append("")
+                            line_chars.append("")
                         line_chars.append(element_name.lower())
 
                         line.extend(
