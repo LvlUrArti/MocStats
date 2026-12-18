@@ -2,11 +2,9 @@
 
 # pyright: reportUnknownVariableType=false, reportMissingTypeStubs=false
 
-from csv import reader as csvreader
 from csv import writer as csvwriter
 from itertools import permutations
 from json import dumps
-from os import path
 from statistics import mean
 from time import time
 
@@ -38,6 +36,7 @@ from comp_rates_config import (
 from composition import Composition, Stage
 from csv_to_pickle import PickleData, load_pickle_data
 from player_phase import PlayerPhase
+from utils.demographics import load_source_uids
 
 loaded_data: PickleData = load_pickle_data("../data/pickle/data" + pf_filename + ".pkl")
 
@@ -46,24 +45,11 @@ all_comps: list[Composition] = loaded_data.all_comps
 avg_round_stage: dict[int, list[int]] = loaded_data.avg_round_stage
 sample_size: dict[int | str, dict[str, int | float]] = {}
 
-if path.isfile("../../uids.csv"):
-    with open("../../uids.csv", encoding="UTF8") as f:
-        reader = csvreader(f, delimiter=",")
-        self_uids = set(next(iter(reader)))
-    with open("../../random.csv", encoding="UTF8") as f:
-        reader = csvreader(f, delimiter=",")
-        random_uids = set(next(iter(reader)))
-    with open("../../collect/collected_stardb.csv", encoding="UTF8") as f:
-        reader = csvreader(f, delimiter=",")
-        star_db_uids = {item for sublist in list(reader) for item in sublist}
-    with open("../../collect/collected_hoyobuddy.csv", encoding="UTF8") as f:
-        reader = csvreader(f, delimiter=",")
-        hoyobuddy_uids = {item for sublist in list(reader) for item in sublist}
-else:
-    self_uids = set[str]()
-    random_uids = set[str]()
-    star_db_uids = set[str]()
-    hoyobuddy_uids = set[str]()
+source_uids = load_source_uids()
+self_uids = source_uids.self_uids
+random_uids = source_uids.random_uids
+star_db_uids = source_uids.star_db_uids
+hoyobuddy_uids = source_uids.hoyobuddy_uids
 
 
 def main() -> None:

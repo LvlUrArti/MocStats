@@ -94,6 +94,7 @@ moc_mode: bool = args.mode == "moc"
 pf_mode: bool = args.mode in {"pf", "as"}
 as_mode: bool = args.mode == "as"
 aa_mode: bool = args.mode == "aa"
+cw_mode: bool = args.mode == "cw"
 include_dual_sustain = False
 
 if not pf_mode:
@@ -197,7 +198,12 @@ for config in mode_configs.values():
 mode_obj: EndgameMode | None = None
 cfg = mode_configs.get(args.mode)
 
-if cfg is None:
+if cw_mode:
+    pf_filename = "_cw"
+    all_stages: list[str] = []
+    one_stage: list[str] = []
+    star_num_threshold = 0
+elif cfg is None:
     pf_filename = ""
     all_stages: list[str] = []
     one_stage: list[str] = []
@@ -244,6 +250,7 @@ CHAR_RESULT_PATH = f"{BASE_RESULT_PATH}/chars"
 COMP_RESULT_PATH = f"{BASE_RESULT_PATH}/comps"
 BUILD_RESULT_PATH = f"{BASE_RESULT_PATH}/builds"
 DUOS_RESULT_PATH = f"{BASE_RESULT_PATH}/duos"
+CW_RESULT_PATH = f"results/all_results/{RECENT_PHASE}/cw"
 
 skip_self = False
 skip_random = False

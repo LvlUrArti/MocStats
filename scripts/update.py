@@ -18,6 +18,17 @@ def load_from_url(url: str) -> Any:
     return json.load(StringIO(download))
 
 
+def get_role_character_id(
+    role_id: str,
+    character_ids: dict[str, int],
+) -> int | None:
+    """Map a Currency Wars role ID to its canonical character ID."""
+    for prefix in sorted(character_ids, key=len, reverse=True):
+        if role_id.startswith(prefix):
+            return character_ids[prefix]
+    return None
+
+
 relic_sets: dict[str, dict[str, str]] = load_from_url(
     "https://github.com/Mar-7th/StarRailRes/raw/master/index_new/en/relic_sets.json",
 )
@@ -140,37 +151,6 @@ manifest: dict[str, Any] = load_from_url("https://static.nanoka.cc/manifest.json
 latest_ver: str = manifest["hsr"]["latest"]
 live_version: str = manifest["hsr"]["live"]
 
-download = load_from_url(
-    f"https://static.nanoka.cc/hsr/{latest_ver}/en/currency/role.json",
-)
-with open("../data/currency_wars/role.json", "w") as out_file:
-    out_file.write(json.dumps(download, indent=2))
-download = load_from_url(
-    f"https://static.nanoka.cc/hsr/{latest_ver}/en/currency/item.json",
-)
-with open("../data/currency_wars/item.json", "w") as out_file:
-    out_file.write(json.dumps(download, indent=2))
-download = load_from_url(
-    f"https://static.nanoka.cc/hsr/{latest_ver}/en/currency/buff.json",
-)
-with open("../data/currency_wars/buff.json", "w") as out_file:
-    out_file.write(json.dumps(download, indent=2))
-download = load_from_url(
-    f"https://static.nanoka.cc/hsr/{latest_ver}/en/currency/augment.json",
-)
-with open("../data/currency_wars/augment.json", "w") as out_file:
-    out_file.write(json.dumps(download, indent=2))
-download = load_from_url(
-    f"https://static.nanoka.cc/hsr/{latest_ver}/en/currency/spotlight.json",
-)
-with open("../data/currency_wars/spotlight.json", "w") as out_file:
-    out_file.write(json.dumps(download, indent=2))
-download = load_from_url(
-    f"https://static.nanoka.cc/hsr/{latest_ver}/en/currency/trait.json",
-)
-with open("../data/currency_wars/trait.json", "w") as out_file:
-    out_file.write(json.dumps(download, indent=2))
-
 download = load_from_url(f"https://static.nanoka.cc/hsr/{latest_ver}/character.json")
 raw_chars = {char_id: RawCharInfo(**item) for char_id, item in download.items()}
 
@@ -229,6 +209,55 @@ for char_id, char in raw_chars.items():
         if char_id not in trailblazer_id_list:
             trailblazer_id_list.append(char_id)
         chars_data[char_name]["trailblazer_ids"] = trailblazer_id_list
+
+currency_roles = load_from_url(
+    f"https://static.nanoka.cc/hsr/{latest_ver}/en/currency/role.json",
+)
+download = load_from_url(
+    f"https://static.nanoka.cc/hsr/{latest_ver}/en/currency/item.json",
+)
+with open("../data/currency_wars/item.json", "w") as out_file:
+    out_file.write(json.dumps(download, indent=2))
+download = load_from_url(
+    f"https://static.nanoka.cc/hsr/{latest_ver}/en/currency/buff.json",
+)
+with open("../data/currency_wars/buff.json", "w") as out_file:
+    out_file.write(json.dumps(download, indent=2))
+download = load_from_url(
+    f"https://static.nanoka.cc/hsr/{latest_ver}/en/currency/augment.json",
+)
+with open("../data/currency_wars/augment.json", "w") as out_file:
+    out_file.write(json.dumps(download, indent=2))
+download = load_from_url(
+    f"https://static.nanoka.cc/hsr/{latest_ver}/en/currency/spotlight.json",
+)
+with open("../data/currency_wars/spotlight.json", "w") as out_file:
+    out_file.write(json.dumps(download, indent=2))
+download = load_from_url(
+    f"https://static.nanoka.cc/hsr/{latest_ver}/en/currency/trait.json",
+)
+with open("../data/currency_wars/trait.json", "w") as out_file:
+    out_file.write(json.dumps(download, indent=2))
+
+character_ids: dict[str, int] = {}
+for char_info in chars_data.values():
+    canonical_id = int(str(char_info["id"]))
+    character_ids[str(canonical_id)] = canonical_id
+    trailblazer_ids = char_info.get("trailblazer_ids")
+    if isinstance(trailblazer_ids, list):
+        for trailblazer_id in trailblazer_ids:
+            character_ids[str(trailblazer_id)] = canonical_id
+
+currency_roles = {
+    role_key: {
+        "id": role["id"],
+        "character_id": get_role_character_id(role_key, character_ids),
+        **{key: value for key, value in role.items() if key != "id"},
+    }
+    for role_key, role in currency_roles.items()
+}
+with open("../data/currency_wars/role.json", "w") as out_file:
+    out_file.write(json.dumps(currency_roles, indent=2))
 
 with open("../data/characters.json", "w") as out_file:
     out_file.write(json.dumps(chars_data, indent=2))

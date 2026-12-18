@@ -1,6 +1,7 @@
 {
   "1001": {
     "id": 1001,
+    "character_id": 1001,
     "name": "March 7th",
     "front_back_type": "Back",
     "rarity": 1,
@@ -16,6 +17,7 @@
   },
   "1003": {
     "id": 1003,
+    "character_id": 1003,
     "name": "Himeko",
     "front_back_type": "Back",
     "rarity": 3,
@@ -33,6 +35,7 @@
   },
   "1004": {
     "id": 1004,
+    "character_id": 1004,
     "name": "Welt",
     "front_back_type": "Front",
     "rarity": 5,
@@ -47,6 +50,7 @@
   },
   "1006": {
     "id": 1006,
+    "character_id": 1006,
     "name": "Silver Wolf",
     "front_back_type": "Both",
     "rarity": 4,
@@ -63,6 +67,7 @@
   },
   "1009": {
     "id": 1009,
+    "character_id": 1009,
     "name": "Asta",
     "front_back_type": "Front",
     "rarity": 1,
@@ -76,6 +81,7 @@
   },
   "1013": {
     "id": 1013,
+    "character_id": 1013,
     "name": "Herta",
     "front_back_type": "Both",
     "rarity": 1,
@@ -89,6 +95,7 @@
   },
   "1014": {
     "id": 1014,
+    "character_id": 1014,
     "name": "Saber",
     "front_back_type": "Both",
     "rarity": 3,
@@ -105,6 +112,7 @@
   },
   "1015": {
     "id": 1015,
+    "character_id": 1015,
     "name": "Archer",
     "front_back_type": "Front",
     "rarity": 5,
@@ -119,6 +127,7 @@
   },
   "11011": {
     "id": 11011,
+    "character_id": 1101,
     "name": "Bronya",
     "front_back_type": "Front",
     "rarity": 5,
@@ -132,6 +141,7 @@
   },
   "1102": {
     "id": 1102,
+    "character_id": 1102,
     "name": "Seele",
     "front_back_type": "Front",
     "rarity": 3,
@@ -145,6 +155,7 @@
   },
   "1104": {
     "id": 1104,
+    "character_id": 1104,
     "name": "Gepard",
     "front_back_type": "Front",
     "rarity": 4,
@@ -158,6 +169,7 @@
   },
   "1105": {
     "id": 1105,
+    "character_id": 1105,
     "name": "Natasha",
     "front_back_type": "Both",
     "rarity": 3,
@@ -173,6 +185,7 @@
   },
   "1106": {
     "id": 1106,
+    "character_id": 1106,
     "name": "Pela",
     "front_back_type": "Back",
     "rarity": 2,
@@ -190,6 +203,7 @@
   },
   "1108": {
     "id": 1108,
+    "character_id": 1108,
     "name": "Sampo",
     "front_back_type": "Both",
     "rarity": 1,
@@ -205,6 +219,7 @@
   },
   "1112": {
     "id": 1112,
+    "character_id": 1112,
     "name": "Topaz & Numby",
     "front_back_type": "Back",
     "rarity": 5,
@@ -220,6 +235,7 @@
   },
   "1201": {
     "id": 1201,
+    "character_id": 1201,
     "name": "Qingque",
     "front_back_type": "Front",
     "rarity": 1,
@@ -234,6 +250,7 @@
   },
   "1202": {
     "id": 1202,
+    "character_id": 1202,
     "name": "Tingyun",
     "front_back_type": "Back",
     "rarity": 1,
@@ -250,6 +267,7 @@
   },
   "1203": {
     "id": 1203,
+    "character_id": 1203,
     "name": "Luocha",
     "front_back_type": "Back",
     "rarity": 4,
@@ -266,6 +284,7 @@
   },
   "1204": {
     "id": 1204,
+    "character_id": 1204,
     "name": "Jing Yuan",
     "front_back_type": "Front",
     "rarity": 5,
@@ -279,6 +298,7 @@
   },
   "1205": {
     "id": 1205,
+    "character_id": 1205,
     "name": "Blade",
     "front_back_type": "Back",
     "rarity": 1,
@@ -296,6 +316,7 @@
   },
   "1208": {
     "id": 1208,
+    "character_id": 1208,
     "name": "Fu Xuan",
     "front_back_type": "Back",
     "rarity": 4,
@@ -312,6 +333,7 @@
   },
   "1209": {
     "id": 1209,
+    "character_id": 1209,
     "name": "Yanqing",
     "front_back_type": "Back",
     "rarity": 4,
@@ -329,6 +351,7 @@
   },
   "1212": {
     "id": 1212,
+    "character_id": 1212,
     "name": "Jingliu",
     "front_back_type": "Back",
     "rarity": 3,
@@ -345,6 +368,7 @@
   },
   "1213": {
     "id": 1213,
+    "character_id": 1213,
     "name": "Dan Heng \u2022 Imbibitor Lunae",
     "front_back_type": "Front",
     "rarity": 2,
@@ -359,6 +383,7 @@
   },
   "1217": {
     "id": 1217,
+    "character_id": 1217,
     "name": "Huohuo",
     "front_back_type": "Both",
     "rarity": 1,
@@ -375,6 +400,7 @@
   },
   "1218": {
     "id": 1218,
+    "character_id": 1218,
     "name": "Jiaoqiu",
     "front_back_type": "Front",
     "rarity": 1,
@@ -389,6 +415,7 @@
   },
   "1220": {
     "id": 1220,
+    "character_id": 1220,
     "name": "Feixiao",
     "front_back_type": "Front",
     "rarity": 1,
@@ -402,6 +429,7 @@
   },
   "1221": {
     "id": 1221,
+    "character_id": 1221,
     "name": "Yunli",
     "front_back_type": "Back",
     "rarity": 5,
@@ -418,6 +446,7 @@
   },
   "1222": {
     "id": 1222,
+    "character_id": 1222,
     "name": "Lingsha",
     "front_back_type": "Front",
     "rarity": 2,
@@ -432,6 +461,7 @@
   },
   "1223": {
     "id": 1223,
+    "character_id": 1223,
     "name": "Moze",
     "front_back_type": "Back",
     "rarity": 1,
@@ -448,6 +478,7 @@
   },
   "1225": {
     "id": 1225,
+    "character_id": 1225,
     "name": "Fugue",
     "front_back_type": "Back",
     "rarity": 3,
@@ -463,6 +494,7 @@
   },
   "1301": {
     "id": 1301,
+    "character_id": 1301,
     "name": "Gallagher",
     "front_back_type": "Both",
     "rarity": 1,
@@ -480,6 +512,7 @@
   },
   "1303": {
     "id": 1303,
+    "character_id": 1303,
     "name": "Ruan Mei",
     "front_back_type": "Back",
     "rarity": 2,
@@ -495,6 +528,7 @@
   },
   "1304": {
     "id": 1304,
+    "character_id": 1304,
     "name": "Aventurine",
     "front_back_type": "Front",
     "rarity": 2,
@@ -509,6 +543,7 @@
   },
   "1305": {
     "id": 1305,
+    "character_id": 1305,
     "name": "Dr. Ratio",
     "front_back_type": "Front",
     "rarity": 3,
@@ -523,6 +558,7 @@
   },
   "1306": {
     "id": 1306,
+    "character_id": 1306,
     "name": "Sparkle",
     "front_back_type": "Back",
     "rarity": 2,
@@ -539,6 +575,7 @@
   },
   "1307": {
     "id": 1307,
+    "character_id": 1307,
     "name": "Black Swan",
     "front_back_type": "Back",
     "rarity": 5,
@@ -556,6 +593,7 @@
   },
   "1308": {
     "id": 1308,
+    "character_id": 1308,
     "name": "Acheron",
     "front_back_type": "Front",
     "rarity": 3,
@@ -569,6 +607,7 @@
   },
   "1309": {
     "id": 1309,
+    "character_id": 1309,
     "name": "Robin",
     "front_back_type": "Back",
     "rarity": 4,
@@ -584,6 +623,7 @@
   },
   "1310": {
     "id": 1310,
+    "character_id": 1310,
     "name": "Firefly",
     "front_back_type": "Front",
     "rarity": 5,
@@ -597,6 +637,7 @@
   },
   "1314": {
     "id": 1314,
+    "character_id": 1314,
     "name": "Jade",
     "front_back_type": "Back",
     "rarity": 1,
@@ -612,6 +653,7 @@
   },
   "1315": {
     "id": 1315,
+    "character_id": 1315,
     "name": "Boothill",
     "front_back_type": "Front",
     "rarity": 4,
@@ -625,6 +667,7 @@
   },
   "1317": {
     "id": 1317,
+    "character_id": 1317,
     "name": "Rappa",
     "front_back_type": "Front",
     "rarity": 1,
@@ -638,6 +681,7 @@
   },
   "1401": {
     "id": 1401,
+    "character_id": 1401,
     "name": "The Herta",
     "front_back_type": "Front",
     "rarity": 4,
@@ -651,6 +695,7 @@
   },
   "1402": {
     "id": 1402,
+    "character_id": 1402,
     "name": "Aglaea",
     "front_back_type": "Front",
     "rarity": 1,
@@ -664,6 +709,7 @@
   },
   "1403": {
     "id": 1403,
+    "character_id": 1403,
     "name": "Tribbie",
     "front_back_type": "Both",
     "rarity": 2,
@@ -680,6 +726,7 @@
   },
   "1404": {
     "id": 1404,
+    "character_id": 1404,
     "name": "Mydei",
     "front_back_type": "Both",
     "rarity": 1,
@@ -696,6 +743,7 @@
   },
   "1405": {
     "id": 1405,
+    "character_id": 1405,
     "name": "Anaxa",
     "front_back_type": "Back",
     "rarity": 3,
@@ -711,6 +759,7 @@
   },
   "1407": {
     "id": 1407,
+    "character_id": 1407,
     "name": "Castorice",
     "front_back_type": "Front",
     "rarity": 4,
@@ -724,6 +773,7 @@
   },
   "1408": {
     "id": 1408,
+    "character_id": 1408,
     "name": "Phainon",
     "front_back_type": "Front",
     "rarity": 3,
@@ -736,6 +786,7 @@
   },
   "1409": {
     "id": 1409,
+    "character_id": 1409,
     "name": "Hyacine",
     "front_back_type": "Front",
     "rarity": 2,
@@ -750,6 +801,7 @@
   },
   "1406": {
     "id": 1406,
+    "character_id": 1406,
     "name": "Cipher",
     "front_back_type": "Front",
     "rarity": 1,
@@ -764,6 +816,7 @@
   },
   "1410": {
     "id": 1410,
+    "character_id": 1410,
     "name": "Hysilens",
     "front_back_type": "Front",
     "rarity": 4,
@@ -777,6 +830,7 @@
   },
   "1412": {
     "id": 1412,
+    "character_id": 1412,
     "name": "Cerydra",
     "front_back_type": "Both",
     "rarity": 3,
@@ -793,6 +847,7 @@
   },
   "1413": {
     "id": 1413,
+    "character_id": 1413,
     "name": "Evernight",
     "front_back_type": "Both",
     "rarity": 4,
@@ -809,6 +864,7 @@
   },
   "1414": {
     "id": 1414,
+    "character_id": 1414,
     "name": "Dan Heng \u2022 Permansor Terrae",
     "front_back_type": "Back",
     "rarity": 2,
@@ -822,6 +878,7 @@
   },
   "8007": {
     "id": 8007,
+    "character_id": 8007,
     "name": "{NICKNAME}",
     "front_back_type": "Front",
     "rarity": 4,
@@ -836,6 +893,7 @@
   },
   "11012": {
     "id": 11012,
+    "character_id": 1101,
     "name": "Bronya",
     "front_back_type": "Front",
     "rarity": 5,
@@ -849,6 +907,7 @@
   },
   "1415": {
     "id": 1415,
+    "character_id": 1415,
     "name": "Cyrene",
     "front_back_type": "Front",
     "rarity": 5,
@@ -863,6 +922,7 @@
   },
   "1501": {
     "id": 1501,
+    "character_id": 1501,
     "name": "Sparxie",
     "front_back_type": "Front",
     "rarity": 4,
@@ -877,6 +937,7 @@
   },
   "1502": {
     "id": 1502,
+    "character_id": 1502,
     "name": "Yao Guang",
     "front_back_type": "Both",
     "rarity": 1,
@@ -893,6 +954,7 @@
   },
   "1302": {
     "id": 1302,
+    "character_id": 1302,
     "name": "Argenti",
     "front_back_type": "Both",
     "rarity": 2,
@@ -909,6 +971,7 @@
   },
   "1321": {
     "id": 1321,
+    "character_id": 1321,
     "name": "The Dahlia",
     "front_back_type": "Both",
     "rarity": 1,
@@ -924,6 +987,7 @@
   },
   "8009": {
     "id": 8009,
+    "character_id": 8009,
     "name": "{NICKNAME}",
     "front_back_type": "Back",
     "rarity": 4,
@@ -941,6 +1005,7 @@
   },
   "1504": {
     "id": 1504,
+    "character_id": 1504,
     "name": "Ashveil",
     "front_back_type": "Both",
     "rarity": 2,
@@ -958,6 +1023,7 @@
   },
   "1505": {
     "id": 1505,
+    "character_id": 1505,
     "name": "Evanescia",
     "front_back_type": "Both",
     "rarity": 2,
@@ -975,6 +1041,7 @@
   },
   "1005": {
     "id": 1005,
+    "character_id": 1005,
     "name": "Kafka",
     "front_back_type": "Both",
     "rarity": 2,
@@ -991,6 +1058,7 @@
   },
   "15061": {
     "id": 15061,
+    "character_id": 1506,
     "name": "Silver Wolf LV.<unbreak>999</unbreak>",
     "front_back_type": "Front",
     "rarity": 3,
@@ -1005,6 +1073,7 @@
   },
   "15062": {
     "id": 15062,
+    "character_id": 1506,
     "name": "Silver Wolf LV.<unbreak>999</unbreak>",
     "front_back_type": "Front",
     "rarity": 4,
@@ -1019,6 +1088,7 @@
   },
   "15063": {
     "id": 15063,
+    "character_id": 1506,
     "name": "Silver Wolf LV.<unbreak>999</unbreak>",
     "front_back_type": "Front",
     "rarity": 5,
@@ -1033,6 +1103,7 @@
   },
   "100402": {
     "id": 100402,
+    "character_id": 1004,
     "name": "Welt",
     "front_back_type": "Both",
     "rarity": 1,
@@ -1049,6 +1120,7 @@
   },
   "100502": {
     "id": 100502,
+    "character_id": 1005,
     "name": "Kafka",
     "front_back_type": "Front",
     "rarity": 5,
@@ -1062,6 +1134,7 @@
   },
   "110302": {
     "id": 110302,
+    "character_id": 1103,
     "name": "Serval",
     "front_back_type": "Front",
     "rarity": 4,
@@ -1075,6 +1148,7 @@
   },
   "110502": {
     "id": 110502,
+    "character_id": 1105,
     "name": "Natasha",
     "front_back_type": "Back",
     "rarity": 2,
@@ -1093,6 +1167,7 @@
   },
   "110702": {
     "id": 110702,
+    "character_id": 1107,
     "name": "Clara",
     "front_back_type": "Both",
     "rarity": 5,
@@ -1111,6 +1186,7 @@
   },
   "111202": {
     "id": 111202,
+    "character_id": 1112,
     "name": "Topaz & Numby",
     "front_back_type": "Both",
     "rarity": 1,
@@ -1126,6 +1202,7 @@
   },
   "120302": {
     "id": 120302,
+    "character_id": 1203,
     "name": "Luocha",
     "front_back_type": "Both",
     "rarity": 3,
@@ -1142,6 +1219,7 @@
   },
   "120402": {
     "id": 120402,
+    "character_id": 1204,
     "name": "Jing Yuan",
     "front_back_type": "Both",
     "rarity": 1,
@@ -1159,6 +1237,7 @@
   },
   "120502": {
     "id": 120502,
+    "character_id": 1205,
     "name": "Blade",
     "front_back_type": "Both",
     "rarity": 4,
@@ -1176,6 +1255,7 @@
   },
   "120802": {
     "id": 120802,
+    "character_id": 1208,
     "name": "Fu Xuan",
     "front_back_type": "Back",
     "rarity": 3,
@@ -1193,6 +1273,7 @@
   },
   "121002": {
     "id": 121002,
+    "character_id": 1210,
     "name": "Guinaifen",
     "front_back_type": "Both",
     "rarity": 1,
@@ -1208,6 +1289,7 @@
   },
   "121102": {
     "id": 121102,
+    "character_id": 1211,
     "name": "Bailu",
     "front_back_type": "Back",
     "rarity": 2,
@@ -1225,6 +1307,7 @@
   },
   "121202": {
     "id": 121202,
+    "character_id": 1212,
     "name": "Jingliu",
     "front_back_type": "Both",
     "rarity": 3,
@@ -1241,6 +1324,7 @@
   },
   "121402": {
     "id": 121402,
+    "character_id": 1214,
     "name": "Xueyi",
     "front_back_type": "Front",
     "rarity": 5,
@@ -1254,6 +1338,7 @@
   },
   "121702": {
     "id": 121702,
+    "character_id": 1217,
     "name": "Huohuo",
     "front_back_type": "Back",
     "rarity": 4,
@@ -1272,6 +1357,7 @@
   },
   "121802": {
     "id": 121802,
+    "character_id": 1218,
     "name": "Jiaoqiu",
     "front_back_type": "Front",
     "rarity": 3,
@@ -1285,6 +1371,7 @@
   },
   "122002": {
     "id": 122002,
+    "character_id": 1220,
     "name": "Feixiao",
     "front_back_type": "Front",
     "rarity": 3,
@@ -1298,6 +1385,7 @@
   },
   "122102": {
     "id": 122102,
+    "character_id": 1221,
     "name": "Yunli",
     "front_back_type": "Both",
     "rarity": 2,
@@ -1314,6 +1402,7 @@
   },
   "122202": {
     "id": 122202,
+    "character_id": 1222,
     "name": "Lingsha",
     "front_back_type": "Both",
     "rarity": 1,
@@ -1332,6 +1421,7 @@
   },
   "122402": {
     "id": 122402,
+    "character_id": 1224,
     "name": "March 7th",
     "front_back_type": "Back",
     "rarity": 1,
@@ -1347,6 +1437,7 @@
   },
   "122502": {
     "id": 122502,
+    "character_id": 1225,
     "name": "Fugue",
     "front_back_type": "Both",
     "rarity": 1,
@@ -1362,6 +1453,7 @@
   },
   "130402": {
     "id": 130402,
+    "character_id": 1304,
     "name": "Aventurine",
     "front_back_type": "Both",
     "rarity": 4,
@@ -1380,6 +1472,7 @@
   },
   "130602": {
     "id": 130602,
+    "character_id": 1306,
     "name": "Sparkle",
     "front_back_type": "Front",
     "rarity": 2,
@@ -1394,6 +1487,7 @@
   },
   "130702": {
     "id": 130702,
+    "character_id": 1307,
     "name": "Black Swan",
     "front_back_type": "Back",
     "rarity": 1,
@@ -1410,6 +1504,7 @@
   },
   "130802": {
     "id": 130802,
+    "character_id": 1308,
     "name": "Acheron",
     "front_back_type": "Front",
     "rarity": 4,
@@ -1423,6 +1518,7 @@
   },
   "130902": {
     "id": 130902,
+    "character_id": 1309,
     "name": "Robin",
     "front_back_type": "Front",
     "rarity": 2,
@@ -1436,6 +1532,7 @@
   },
   "131002": {
     "id": 131002,
+    "character_id": 1310,
     "name": "Firefly",
     "front_back_type": "Front",
     "rarity": 2,
@@ -1449,6 +1546,7 @@
   },
   "131302": {
     "id": 131302,
+    "character_id": 1313,
     "name": "Sunday",
     "front_back_type": "Both",
     "rarity": 2,
@@ -1467,6 +1565,7 @@
   },
   "131502": {
     "id": 131502,
+    "character_id": 1315,
     "name": "Boothill",
     "front_back_type": "Front",
     "rarity": 1,
@@ -1480,6 +1579,7 @@
   },
   "131702": {
     "id": 131702,
+    "character_id": 1317,
     "name": "Rappa",
     "front_back_type": "Back",
     "rarity": 3,
@@ -1496,6 +1596,7 @@
   },
   "132102": {
     "id": 132102,
+    "character_id": 1321,
     "name": "The Dahlia",
     "front_back_type": "Both",
     "rarity": 3,
@@ -1512,6 +1613,7 @@
   },
   "140102": {
     "id": 140102,
+    "character_id": 1401,
     "name": "The Herta",
     "front_back_type": "Front",
     "rarity": 2,
@@ -1525,6 +1627,7 @@
   },
   "140202": {
     "id": 140202,
+    "character_id": 1402,
     "name": "Aglaea",
     "front_back_type": "Front",
     "rarity": 5,
@@ -1538,6 +1641,7 @@
   },
   "140302": {
     "id": 140302,
+    "character_id": 1403,
     "name": "Tribbie",
     "front_back_type": "Both",
     "rarity": 4,
@@ -1553,6 +1657,7 @@
   },
   "140402": {
     "id": 140402,
+    "character_id": 1404,
     "name": "Mydei",
     "front_back_type": "Both",
     "rarity": 2,
@@ -1570,6 +1675,7 @@
   },
   "140502": {
     "id": 140502,
+    "character_id": 1405,
     "name": "Anaxa",
     "front_back_type": "Front",
     "rarity": 1,
@@ -1583,6 +1689,7 @@
   },
   "140602": {
     "id": 140602,
+    "character_id": 1406,
     "name": "Cipher",
     "front_back_type": "Back",
     "rarity": 3,
@@ -1600,6 +1707,7 @@
   },
   "140702": {
     "id": 140702,
+    "character_id": 1407,
     "name": "Castorice",
     "front_back_type": "Both",
     "rarity": 3,
@@ -1615,6 +1723,7 @@
   },
   "140802": {
     "id": 140802,
+    "character_id": 1408,
     "name": "Phainon",
     "front_back_type": "Both",
     "rarity": 5,
@@ -1630,6 +1739,7 @@
   },
   "140902": {
     "id": 140902,
+    "character_id": 1409,
     "name": "Hyacine",
     "front_back_type": "Both",
     "rarity": 4,
@@ -1648,6 +1758,7 @@
   },
   "141002": {
     "id": 141002,
+    "character_id": 1410,
     "name": "Hysilens",
     "front_back_type": "Both",
     "rarity": 2,
@@ -1665,6 +1776,7 @@
   },
   "141202": {
     "id": 141202,
+    "character_id": 1412,
     "name": "Cerydra",
     "front_back_type": "Back",
     "rarity": 1,
@@ -1681,6 +1793,7 @@
   },
   "141402": {
     "id": 141402,
+    "character_id": 1414,
     "name": "Dan Heng \u2022 Permansor Terrae",
     "front_back_type": "Back",
     "rarity": 5,
@@ -1693,6 +1806,7 @@
   },
   "141502": {
     "id": 141502,
+    "character_id": 1415,
     "name": "Cyrene",
     "front_back_type": "Front",
     "rarity": 4,
@@ -1708,6 +1822,7 @@
   },
   "150102": {
     "id": 150102,
+    "character_id": 1501,
     "name": "Sparxie",
     "front_back_type": "Both",
     "rarity": 1,
@@ -1722,6 +1837,7 @@
   },
   "150202": {
     "id": 150202,
+    "character_id": 1502,
     "name": "Yao Guang",
     "front_back_type": "Back",
     "rarity": 3,
@@ -1738,6 +1854,7 @@
   },
   "150302": {
     "id": 150302,
+    "character_id": 1503,
     "name": "Pearl",
     "front_back_type": "Back",
     "rarity": 1,
@@ -1755,6 +1872,7 @@
   },
   "150402": {
     "id": 150402,
+    "character_id": 1504,
     "name": "Ashveil",
     "front_back_type": "Back",
     "rarity": 5,
@@ -1773,6 +1891,7 @@
   },
   "150502": {
     "id": 150502,
+    "character_id": 1505,
     "name": "Evanescia",
     "front_back_type": "Both",
     "rarity": 2,
@@ -1790,6 +1909,7 @@
   },
   "150602": {
     "id": 150602,
+    "character_id": 1506,
     "name": "Silver Wolf LV.<unbreak>999</unbreak>",
     "front_back_type": "Front",
     "rarity": 3,
@@ -1804,6 +1924,7 @@
   },
   "150702": {
     "id": 150702,
+    "character_id": 1507,
     "name": "Mortenax Blade",
     "front_back_type": "Both",
     "rarity": 4,
@@ -1822,6 +1943,7 @@
   },
   "151002": {
     "id": 151002,
+    "character_id": 1510,
     "name": "Himeko \u2022 Nova",
     "front_back_type": "Front",
     "rarity": 4,
@@ -1835,6 +1957,7 @@
   },
   "151202": {
     "id": 151202,
+    "character_id": 1512,
     "name": "Robin \u2022 Summeretto",
     "front_back_type": "Both",
     "rarity": 2,
@@ -1853,6 +1976,7 @@
   },
   "151302": {
     "id": 151302,
+    "character_id": 1513,
     "name": "Aventurine \u2022 Waveflair",
     "front_back_type": "Front",
     "rarity": 4,
@@ -1866,6 +1990,7 @@
   },
   "800902": {
     "id": 800902,
+    "character_id": 8009,
     "name": "{NICKNAME}",
     "front_back_type": "Both",
     "rarity": 3,
@@ -1884,6 +2009,7 @@
   },
   "121502": {
     "id": 121502,
+    "character_id": 1215,
     "name": "Hanya",
     "front_back_type": "Back",
     "rarity": 4,
@@ -1900,6 +2026,7 @@
   },
   "131402": {
     "id": 131402,
+    "character_id": 1314,
     "name": "Jade",
     "front_back_type": "Back",
     "rarity": 5,
@@ -1917,6 +2044,7 @@
   },
   "141302": {
     "id": 141302,
+    "character_id": 1413,
     "name": "Evernight",
     "front_back_type": "Both",
     "rarity": 1,
@@ -1934,6 +2062,7 @@
   },
   "1510": {
     "id": 1510,
+    "character_id": 1510,
     "name": "Himeko \u2022 Nova",
     "front_back_type": "Front",
     "rarity": 3,
@@ -1947,6 +2076,7 @@
   },
   "1507": {
     "id": 1507,
+    "character_id": 1507,
     "name": "Mortenax Blade",
     "front_back_type": "Back",
     "rarity": 2,
@@ -1964,6 +2094,7 @@
   },
   "1313": {
     "id": 1313,
+    "character_id": 1313,
     "name": "Sunday",
     "front_back_type": "Both",
     "rarity": 3,
@@ -1982,6 +2113,7 @@
   },
   "1508": {
     "id": 1508,
+    "character_id": 1508,
     "name": "Rin Tohsaka",
     "front_back_type": "Both",
     "rarity": 1,
@@ -1999,6 +2131,7 @@
   },
   "1509": {
     "id": 1509,
+    "character_id": 1509,
     "name": "Gilgamesh",
     "front_back_type": "Both",
     "rarity": 2,
@@ -2016,6 +2149,7 @@
   },
   "121302": {
     "id": 121302,
+    "character_id": 1213,
     "name": "Dan Heng \u2022 Imbibitor Lunae",
     "front_back_type": "Front",
     "rarity": 5,
@@ -2030,6 +2164,7 @@
   },
   "604202": {
     "id": 604202,
+    "character_id": null,
     "name": null,
     "front_back_type": "Back",
     "rarity": 5,
@@ -2046,6 +2181,7 @@
   },
   "151112": {
     "id": 151112,
+    "character_id": 1511,
     "name": "Aeon \u2605 Aha",
     "front_back_type": "Front",
     "rarity": 4,
@@ -2059,6 +2195,7 @@
   },
   "151122": {
     "id": 151122,
+    "character_id": 1511,
     "name": "Aeon \u2605 Aha",
     "front_back_type": "Front",
     "rarity": 5,
@@ -2072,6 +2209,7 @@
   },
   "151132": {
     "id": 151132,
+    "character_id": 1511,
     "name": "Aeon \u2605 Aha",
     "front_back_type": "Front",
     "rarity": 5,

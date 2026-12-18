@@ -7,7 +7,7 @@ from shutil import copy, copytree, make_archive, rmtree
 from sys import path as sys_path
 
 sys_path.append("../")
-from comp_rates_config import ENDGAME_INFO, RECENT_PHASE
+from comp_rates_config import CW_RESULT_PATH, ENDGAME_INFO, RECENT_PHASE
 from utils.copy_json_files import copy_json_files
 
 
@@ -30,6 +30,10 @@ if ENDGAME_INFO:
     copy_json_files(
         Path(f"../../results/all_results/{RECENT_PHASE}"),
         Path("../../results/web_results"),
+    )
+    copy_json_files(
+        Path(f"../../{CW_RESULT_PATH}"),
+        Path("../../results/web_results/cw"),
     )
 
     copy("../../data/versions/config.json", "../../results/final_results/config.json")

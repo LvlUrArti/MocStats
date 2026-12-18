@@ -6,10 +6,12 @@ from csv import DictReader
 from csv import reader as csvreader
 from csv import writer as csvwriter
 from dataclasses import dataclass
+from json import loads
 from os import makedirs, path
 from pickle import dump as pickle_dump
 from pickle import load as pickle_load
 from time import time
+from typing import cast
 
 from comp_rates_config import (
     BASE_RESULT_PATH,
@@ -17,16 +19,19 @@ from comp_rates_config import (
     CHAR_NAME_REPLACE,
     CHAR_RESULT_PATH,
     COMP_RESULT_PATH,
+    CW_RESULT_PATH,
     DUOS_RESULT_PATH,
     RECENT_PHASE,
     RECENT_PHASE_PF,
     aa_mode,
+    cw_mode,
     pf_filename,
     pf_mode,
     skip_random,
     skip_self,
 )
 from composition import Composition, Stage
+from cw_data import CWDamage, CWPickleData, CWRoleUse, CWRun, CWSpotLight
 from player_phase import OwnedChars, PlayerPhase
 
 all_players: dict[str, PlayerPhase] = {}
@@ -74,10 +79,146 @@ def load_pickle_data(filename: str) -> PickleData:
         return pickle_load(f)
 
 
+def save_cw_pickle_data(filename: str, data: CWPickleData) -> None:
+    """Save Currency Wars data to a pickle file."""
+    with open(filename, "wb") as f:
+        pickle_dump(data, f)
+
+
+def load_cw_pickle_data(filename: str) -> CWPickleData:
+    """Load Currency Wars data from a pickle file."""
+    with open(filename, "rb") as f:
+        return pickle_load(f)
+
+
+def as_object_list(value: object) -> list[object]:
+    """Return the value as a list of objects, or an empty list."""
+    if isinstance(value, list):
+        return cast("list[object]", value)
+    return []
+
+
+def as_dict_list(value: object) -> list[dict[str, object]]:
+    """Return the value as a list of dicts, ignoring non-dict items."""
+    return [
+        cast("dict[str, object]", item)
+        for item in as_object_list(value)
+        if isinstance(item, dict)
+    ]
+
+
+def parse_cw_role_uses(raw_roles: list[dict[str, object]]) -> list[CWRoleUse]:
+    """Parse front/back role entries from a Currency Wars run."""
+    return [
+        CWRoleUse(
+            role_id=int(str(raw_role["role_id"])),
+            star=int(str(raw_role["star"])),
+            is_trial=bool(raw_role.get("is_trial", False)),
+            is_upgrade=bool(raw_role.get("is_upgrade", False)),
+            pos=int(str(raw_role.get("pos", 0))),
+            equip_ids=[
+                int(str(equip_id))
+                for equip_id in as_object_list(raw_role.get("equip_ids", []))
+            ],
+        )
+        for raw_role in raw_roles
+    ]
+
+
+def parse_cw_damage(raw_damage: list[dict[str, object]]) -> CWDamage:
+    """Parse damage entries from a Currency Wars run."""
+    damage = CWDamage(role={}, trait={}, augment={})
+    for entry in raw_damage:
+        damage_type = entry.get("damage_type")
+        damage_id = int(str(entry["id"]))
+        damage_value = float(str(entry.get("damage", 0.0)))
+        if damage_type == "DamageTypeRole":
+            damage.role[damage_id] = damage_value
+        elif damage_type == "DamageTypeTrait":
+            damage.trait[damage_id] = damage_value
+        elif damage_type == "DamageTypeAugment":
+            damage.augment[damage_id] = damage_value
+    return damage
+
+
+def parse_cw_run(raw_line: str) -> CWRun:
+    """Parse one Currency Wars JSONL row."""
+    line: dict[str, object] = loads(raw_line)
+    raw_brief = line.get("brief")
+    brief = cast("dict[str, object]", raw_brief) if isinstance(raw_brief, dict) else {}
+    front_roles = as_dict_list(line.get("front_roles", []))
+    back_roles = as_dict_list(line.get("back_roles", []))
+    portal_ids = as_object_list(line.get("portal_ids", []))
+    augment_ids = as_object_list(line.get("augment_ids", []))
+    raw_traits = line.get("traits")
+    raw_trait_ids = line.get("trait_ids")
+    raw_damage = line.get("damage", [])
+    raw_spot_lights = line.get("spot_lights", [])
+
+    traits: list[tuple[int, int]] | None = None
+    if isinstance(raw_traits, list):
+        traits = [
+            (int(str(trait["id"])), int(str(trait["count"])))
+            for trait in as_dict_list(cast("list[object]", raw_traits))
+        ]
+
+    trait_ids: list[int] | None = None
+    if isinstance(raw_trait_ids, list):
+        trait_ids = [
+            int(str(trait_id))
+            for trait_id in as_object_list(cast("list[object]", raw_trait_ids))
+        ]
+
+    spot_lights = [
+        CWSpotLight(
+            spot_light_id=int(str(spot_light["spot_light_id"])),
+            role_id=int(str(spot_light["role_id"])),
+        )
+        for spot_light in as_dict_list(raw_spot_lights)
+    ]
+
+    return CWRun(
+        uid=str(line["uid"]),
+        archive_time_ts=int(str(line.get("archive_time_ts", 0))),
+        remain_hp=int(float(str(brief.get("remain_hp", 0)))),
+        total_coin=int(float(str(brief.get("total_coin", 0)))),
+        lineup_coin=int(float(str(brief.get("lineup_coin", 0)))),
+        front_roles=parse_cw_role_uses(front_roles),
+        back_roles=parse_cw_role_uses(back_roles),
+        portal_ids=[int(str(portal_id)) for portal_id in portal_ids],
+        augment_ids=[int(str(augment_id)) for augment_id in augment_ids],
+        traits=traits,
+        trait_ids=trait_ids,
+        damage=parse_cw_damage(as_dict_list(raw_damage)),
+        spot_lights=spot_lights,
+    )
+
+
+def convert_cw_data() -> None:
+    """Convert Currency Wars JSONL data to pickle."""
+    start_time = time()
+    raw_path = f"../data/raw_csvs_real/{RECENT_PHASE}_cw.jsonl"
+    if not path.isfile(raw_path):
+        raw_path = f"../data/raw_csvs/{RECENT_PHASE}_cw.jsonl"
+
+    with open(raw_path, encoding="utf-8") as f:
+        runs = [parse_cw_run(raw_line) for raw_line in f if raw_line.strip()]
+
+    save_cw_pickle_data("../data/pickle/data_cw.pkl", CWPickleData(runs=runs))
+    print("done cw pickle:", len(runs), "runs in", round(time() - start_time, 2), "s")
+
+
 def main() -> None:
     """Compile data."""
     start_time = time()
     print("start")
+
+    if cw_mode:
+        for make_path in [f"../{CW_RESULT_PATH}", "../data/pickle"]:
+            if not path.exists(make_path):
+                makedirs(make_path)
+        convert_cw_data()
+        return
 
     for make_path in [
         f"../{COMP_RESULT_PATH}",

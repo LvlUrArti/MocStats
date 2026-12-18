@@ -31,6 +31,8 @@ from numpy import percentile
 from scipy.stats import skew, trim_mean
 
 if TYPE_CHECKING:
+    from collections.abc import Sequence
+
     from composition import Composition
     from player_phase import PlayerPhase
 
@@ -77,7 +79,7 @@ class CharApp(RoundApp):
         self.cons_freq = {i: RoundApp() for i in range(7)}
 
 
-def robust_round_mean(round_list: list[int], *, can_trim: bool) -> float:
+def robust_round_mean(round_list: Sequence[float], *, can_trim: bool) -> float:
     """Mean of rounds, using the trimmed mean when the data is skewed."""
     if can_trim and abs(skew(round_list)) > SKEW_LIMIT:
         q1, q3 = percentile(round_list, [TRIM_PERCENT, 100 - TRIM_PERCENT])

@@ -87,6 +87,7 @@ def main(add_args: list[str] | None = None) -> None:
             [exe, "csv_to_pickle.py", "-m", "pf", *add_args],
             [exe, "csv_to_pickle.py", "-m", "aa", *add_args],
             [exe, "csv_to_pickle.py", "-m", "as", *add_args],
+            [exe, "csv_to_pickle.py", "-m", "cw", *add_args],
         ],
         cwd=SCRIPTS_DIR,
     )
@@ -99,6 +100,7 @@ def main(add_args: list[str] | None = None) -> None:
             [exe, "comp_rates.py", "-gw", "-m", "moc", *add_args],
             [exe, "comp_rates.py", "-f", "-m", "moc", *add_args],
             [exe, "comp_rates.py", "-a", "-m", "moc", *add_args],
+            [exe, "cw_rates.py", "-m", "cw", *add_args],
         ],
         cwd=SCRIPTS_DIR,
     )
@@ -174,6 +176,7 @@ def main(add_args: list[str] | None = None) -> None:
                 [exe, "copyfiles.py", "-m", "pf", *add_args],
                 [exe, "copyfiles.py", "-m", "as", *add_args],
                 [exe, "copyfiles.py", "-m", "aa", *add_args],
+                [exe, "copyfiles.py", "-m", "cw", *add_args],
             ],
             cwd=COMPILE_RESULT_DIR,
         )
