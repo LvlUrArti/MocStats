@@ -244,7 +244,7 @@
   "35100001": {
     "type": "Equipment",
     "name": "Day: Light Speed Propeller",
-    "desc": "During combat, for every <unbreak>#3[i]</unbreak> SPD the wearer has, they gain <unbreak>#4[i]%</unbreak> On-Field Strength and <unbreak>#5[i]%</unbreak> Off-Field Strength.\\nCan only be equipped on \"Day Demigod\" Bond squad mates.",
+    "desc": "During combat, for every <unbreak>10</unbreak> SPD the wearer has, they gain <unbreak>2%</unbreak> On-Field Strength and <unbreak>1%</unbreak> Off-Field Strength.\\nCan only be equipped on \"Day Demigod\" Bond squad mates.",
     "param_list": [
       0.1,
       0.25,
@@ -277,7 +277,7 @@
   "35100002": {
     "type": "Equipment",
     "name": "Day: Weapon Master",
-    "desc": "Increases ally squad's on-field/off-field strength by <unbreak>#2[i]%</unbreak>.\\nCan only be equipped by \"Day Demigod\" Bond squad mates.",
+    "desc": "Increases ally squad's on-field/off-field strength by <unbreak>25%</unbreak>.\\nCan only be equipped by \"Day Demigod\" Bond squad mates.",
     "param_list": [
       0.2,
       0.25,
@@ -306,7 +306,7 @@
   "35100003": {
     "type": "Equipment",
     "name": "Day: Decapitation Operation",
-    "desc": "Increases the wearer's DMG Amplification against Elite and Boss targets by <unbreak>#3[i]%</unbreak> and boosts Weakness Break Efficiency by <unbreak>#4[i]%</unbreak>.\\nCan only be equipped by \"Day Demigod\" Bond squad mates.",
+    "desc": "Increases the wearer's DMG Amplification against Elite and Boss targets by <unbreak>40%</unbreak> and boosts Weakness Break Efficiency by <unbreak>25%</unbreak>.\\nCan only be equipped by \"Day Demigod\" Bond squad mates.",
     "param_list": [
       0.2,
       0.25,
@@ -348,7 +348,7 @@
   "35100011": {
     "type": "Equipment",
     "name": "Ultimate, Day, Light Speed Propeller",
-    "desc": "During combat, for every <unbreak>#3[i]</unbreak> SPD the wearer has, they gain <unbreak>#4[i]%</unbreak> On-Field Strength, <unbreak>#5[i]%</unbreak> Off-Field Strength, and <unbreak>#6[i]%</unbreak> DMG Amplification.\\nCan only be equipped by \"Day Demigod\" Bond squad mates.",
+    "desc": "During combat, for every <unbreak>10</unbreak> SPD the wearer has, they gain <unbreak>4%</unbreak> On-Field Strength, <unbreak>2%</unbreak> Off-Field Strength, and <unbreak>1%</unbreak> DMG Amplification.\\nCan only be equipped by \"Day Demigod\" Bond squad mates.",
     "param_list": [
       0.2,
       0.5,
@@ -381,7 +381,7 @@
   "35100012": {
     "type": "Equipment",
     "name": "Ultimate, Day, Weapon Master",
-    "desc": "Increases ally squad's on-field/off-field strength by <unbreak>#2[i]%</unbreak> and DMG Amplification by <unbreak>#3[i]%</unbreak>.\\nCan only be equipped by \"Day Demigod\" Bond squad mates.",
+    "desc": "Increases ally squad's on-field/off-field strength by <unbreak>50%</unbreak> and DMG Amplification by <unbreak>10%</unbreak>.\\nCan only be equipped by \"Day Demigod\" Bond squad mates.",
     "param_list": [
       0.4,
       0.5,
@@ -410,7 +410,7 @@
   "35100013": {
     "type": "Equipment",
     "name": "Ultimate, Day, Decapitation Operation",
-    "desc": "Increases the wearer's DMG Amplification against Elite and Boss targets by <unbreak>#3[i]%</unbreak> and boosts Weakness Break Efficiency by <unbreak>#4[i]%</unbreak>.\\nCan only be equipped by \"Day Demigod\" Bond squad mates.",
+    "desc": "Increases the wearer's DMG Amplification against Elite and Boss targets by <unbreak>100%</unbreak> and boosts Weakness Break Efficiency by <unbreak>75%</unbreak>.\\nCan only be equipped by \"Day Demigod\" Bond squad mates.",
     "param_list": [
       0.4,
       0.5,
@@ -480,7 +480,7 @@
   "350701": {
     "type": "Equipment",
     "name": "Wealth Gem",
-    "desc": "Owning a Gem increases the team size limit by 1, regardless of whether it's equipped by a character. The wearer provides <unbreak>#2[i]</unbreak> Gold Coin(s) every <unbreak>#1[i]</unbreak> preparation phase(s).\\n\\n<color=#b4b4b4><i>\"Owning a Wealth Gem is owning the strongest superpower \u2014 the power to make money.\"</i></color>",
+    "desc": "Owning a Gem increases the team size limit by 1, regardless of whether it's equipped by a character. The wearer provides <unbreak>1</unbreak> Gold Coin(s) every <unbreak>3</unbreak> preparation phase(s).\\n\\n<color=#b4b4b4><i>\"Owning a Wealth Gem is owning the strongest superpower \u2014 the power to make money.\"</i></color>",
     "param_list": [
       3,
       1
@@ -713,7 +713,7 @@
   "35052001": {
     "type": "Equipment",
     "name": "Follow-Up ATK Emblem",
-    "desc": "Grants wearer the \"Follow-Up ATK\" Bond. All DMG dealt counts as Follow-Up ATK DMG, and action advances by <unbreak>#1[i]%</unbreak> after the wearer takes action.",
+    "desc": "Grants wearer the \"Follow-Up ATK\" Bond. All DMG dealt counts as Follow-Up ATK DMG, and action advances by <unbreak>10%</unbreak> after the wearer takes action.",
     "param_list": [
       0.1
     ],
@@ -739,7 +739,7 @@
   "35052002": {
     "type": "Equipment",
     "name": "Break Emblem",
-    "desc": "Grants wearer the \"Break\" Bond and increases Break Effect by <unbreak>#2[i]%</unbreak>.",
+    "desc": "Grants wearer the \"Break\" Bond and increases Break Effect by <unbreak>150%</unbreak>.",
     "param_list": [
       0.25,
       1.5
@@ -771,7 +771,7 @@
   "35052003": {
     "type": "Equipment",
     "name": "AoE Emblem",
-    "desc": "Grants wearer the \"AoE ATK\" Bond. For each enemy on the field, increases the wearer's on-field/off-field strength by <unbreak>#1[i]%</unbreak>.",
+    "desc": "Grants wearer the \"AoE ATK\" Bond. For each enemy on the field, increases the wearer's on-field/off-field strength by <unbreak>8%</unbreak>.",
     "param_list": [
       0.08
     ],
@@ -797,7 +797,7 @@
   "35052004": {
     "type": "Equipment",
     "name": "Energy Emblem",
-    "desc": "Grants wearer the \"Energy\" Bond. All DMG dealt counts as Ultimate DMG, and regenerates <unbreak>#1[i]</unbreak> fixed Energy after the wearer uses Ultimate.",
+    "desc": "Grants wearer the \"Energy\" Bond. All DMG dealt counts as Ultimate DMG, and regenerates <unbreak>10</unbreak> fixed Energy after the wearer uses Ultimate.",
     "param_list": [
       10
     ],
@@ -823,7 +823,7 @@
   "35052005": {
     "type": "Equipment",
     "name": "Healing Emblem",
-    "desc": "Grants the wearer the \"Healing\" Bond. When taking action, heals all on-field allies for <unbreak>#1[i]%</unbreak> of the wearer's Max HP.",
+    "desc": "Grants the wearer the \"Healing\" Bond. When taking action, heals all on-field allies for <unbreak>10%</unbreak> of the wearer's Max HP.",
     "param_list": [
       0.1
     ],
@@ -846,7 +846,7 @@
   "35052006": {
     "type": "Equipment",
     "name": "Bloodflame Emblem",
-    "desc": "Grants the wearer the \"Bloodflame\" Bond. When attacking, consumes <unbreak>#1[i]%</unbreak> of current HP and gains <unbreak>#2[i]%</unbreak> on-field/off-field strength until the end of this attack.",
+    "desc": "Grants the wearer the \"Bloodflame\" Bond. When attacking, consumes <unbreak>20%</unbreak> of current HP and gains <unbreak>40%</unbreak> on-field/off-field strength until the end of this attack.",
     "param_list": [
       0.2,
       0.4
@@ -873,7 +873,7 @@
   "35052007": {
     "type": "Equipment",
     "name": "Debuff Emblem",
-    "desc": "Grants the wearer the \"Debuff\" Bond. For each debuff the enemy has, the wearer's DMG against them increases by <unbreak>#1[i]%</unbreak>, up to <unbreak>#2[i]</unbreak> stack(s).",
+    "desc": "Grants the wearer the \"Debuff\" Bond. For each debuff the enemy has, the wearer's DMG against them increases by <unbreak>5%</unbreak>, up to <unbreak>5</unbreak> stack(s).",
     "param_list": [
       0.05,
       5
@@ -900,7 +900,7 @@
   "35052008": {
     "type": "Equipment",
     "name": "DoT Emblem",
-    "desc": "Grants the wearer the \"DoT\" Bond. Attacks inflict \"Hellfire,\" dealing Fire DoT equal to <unbreak>#1[i]%</unbreak> of the wearer's ATK to the target at the start of each turn.",
+    "desc": "Grants the wearer the \"DoT\" Bond. Attacks inflict \"Hellfire,\" dealing Fire DoT equal to <unbreak>300%</unbreak> of the wearer's ATK to the target at the start of each turn.",
     "param_list": [
       3
     ],
@@ -926,7 +926,7 @@
   "35052009": {
     "type": "Equipment",
     "name": "Quantum Resonance Emblem",
-    "desc": "Grants the wearer the \"Quantum Resonance\" Bond. Each point of \"Synchronized Frequency\" additionally provides <unbreak>#1[i]%</unbreak> Quantum PEN.",
+    "desc": "Grants the wearer the \"Quantum Resonance\" Bond. Each point of \"Synchronized Frequency\" additionally provides <unbreak>10%</unbreak> Quantum PEN.",
     "param_list": [
       0.1
     ],
@@ -949,7 +949,7 @@
   "35052010": {
     "type": "Equipment",
     "name": "Shield Emblem",
-    "desc": "Grants the wearer the \"Shield\" Bond. At the start of combat, provides a Shield equal to <unbreak>#1[i]%</unbreak> of the wearer's DEF to all on-field allies.",
+    "desc": "Grants the wearer the \"Shield\" Bond. At the start of combat, provides a Shield equal to <unbreak>100%</unbreak> of the wearer's DEF to all on-field allies.",
     "param_list": [
       1
     ],
@@ -972,7 +972,7 @@
   "35052011": {
     "type": "Equipment",
     "name": "Skill Point Emblem",
-    "desc": "Grants the wearer the \"Skill Point\" Bond. When dealing DMG by Skill or Basic ATK, ignores <unbreak>#1[i]%</unbreak> of the enemy's DEF.",
+    "desc": "Grants the wearer the \"Skill Point\" Bond. When dealing DMG by Skill or Basic ATK, ignores <unbreak>20%</unbreak> of the enemy's DEF.",
     "param_list": [
       0.2
     ],
@@ -998,7 +998,7 @@
   "99999": {
     "type": "Forge",
     "name": "Basic Weapon Box",
-    "desc": "{LAYOUT_MOBILE#Tap}{LAYOUT_CONTROLLER#Press}{LAYOUT_KEYBOARD#Click} to open a Basic Weapon Box and select one of four basic weapons to obtain it.\\nThis item will disappear after use.",
+    "desc": "Click to open a Basic Weapon Box and select one of four basic weapons to obtain it.\\nThis item will disappear after use.",
     "param_list": [
       1
     ],
@@ -1010,7 +1010,7 @@
   "99998": {
     "type": "Forge",
     "name": "Advanced Weapon Box",
-    "desc": "{LAYOUT_MOBILE#Tap}{LAYOUT_CONTROLLER#Press}{LAYOUT_KEYBOARD#Click} to open an Ascension Weapon Box and select one of four ascension weapons to obtain it.\\nThis item will disappear after use.",
+    "desc": "Click to open an Ascension Weapon Box and select one of four ascension weapons to obtain it.\\nThis item will disappear after use.",
     "param_list": [
       2
     ],
@@ -1022,7 +1022,7 @@
   "99997": {
     "type": "Forge",
     "name": "Privilege Weapon Box",
-    "desc": "{LAYOUT_MOBILE#Tap}{LAYOUT_CONTROLLER#Press}{LAYOUT_KEYBOARD#Click} to open the Privilege Weapon Box and select one of four privileged equipment to obtain it.\\nThis item will disappear after use.",
+    "desc": "Click to open the Privilege Weapon Box and select one of four privileged equipment to obtain it.\\nThis item will disappear after use.",
     "param_list": [
       7
     ],
@@ -1034,7 +1034,7 @@
   "99996": {
     "type": "Forge",
     "name": "Employment Contract: Cost 1",
-    "desc": "{LAYOUT_MOBILE#Tap}{LAYOUT_CONTROLLER#Press}{LAYOUT_KEYBOARD#Click} to recruit a character. Select one from four <color=#b4b4b4>1-cost characters</color> to obtain them.\\nThis item will disappear after use.",
+    "desc": "Click to recruit a character. Select one from four <color=#b4b4b4>1-cost characters</color> to obtain them.\\nThis item will disappear after use.",
     "param_list": [
       1,
       1
@@ -1047,7 +1047,7 @@
   "99995": {
     "type": "Forge",
     "name": "Employment Contract: Cost 2",
-    "desc": "{LAYOUT_MOBILE#Tap}{LAYOUT_CONTROLLER#Press}{LAYOUT_KEYBOARD#Click} to recruit a character. Select one from four <color=#6cce9f>2-cost characters</color> to obtain them.\\nThis item will disappear after use.",
+    "desc": "Click to recruit a character. Select one from four <color=#6cce9f>2-cost characters</color> to obtain them.\\nThis item will disappear after use.",
     "param_list": [
       2,
       1
@@ -1060,7 +1060,7 @@
   "99994": {
     "type": "Forge",
     "name": "Employment Contract: Cost 3",
-    "desc": "{LAYOUT_MOBILE#Tap}{LAYOUT_CONTROLLER#Press}{LAYOUT_KEYBOARD#Click} to recruit a character. Select one from four <color=#7196ff>3-cost characters</color> to obtain them.\\nThis item will disappear after use.",
+    "desc": "Click to recruit a character. Select one from four <color=#7196ff>3-cost characters</color> to obtain them.\\nThis item will disappear after use.",
     "param_list": [
       3,
       1
@@ -1073,7 +1073,7 @@
   "99993": {
     "type": "Forge",
     "name": "Employment Contract: Cost 4",
-    "desc": "{LAYOUT_MOBILE#Tap}{LAYOUT_CONTROLLER#Press}{LAYOUT_KEYBOARD#Click} to recruit a character. Select one from four <color=#927fe7>4-cost characters</color> to obtain them.\\nThis item will disappear after use.",
+    "desc": "Click to recruit a character. Select one from four <color=#927fe7>4-cost characters</color> to obtain them.\\nThis item will disappear after use.",
     "param_list": [
       4,
       1
@@ -1086,7 +1086,7 @@
   "99992": {
     "type": "Forge",
     "name": "Employment Contract: Cost 5",
-    "desc": "{LAYOUT_MOBILE#Tap}{LAYOUT_CONTROLLER#Press}{LAYOUT_KEYBOARD#Click} to recruit a character. Select one from four <color=#ffd471>5-cost characters</color> to obtain them.\\nThis item will disappear after use.",
+    "desc": "Click to recruit a character. Select one from four <color=#ffd471>5-cost characters</color> to obtain them.\\nThis item will disappear after use.",
     "param_list": [
       5,
       1
@@ -1099,7 +1099,7 @@
   "99991": {
     "type": "Forge",
     "name": "Emblem Codex",
-    "desc": "{LAYOUT_MOBILE#Tap}{LAYOUT_CONTROLLER#Press}{LAYOUT_KEYBOARD#Click} to open the Emblem Codex and select one of four emblems to obtain.\\nThis item will disappear after use.",
+    "desc": "Click to open the Emblem Codex and select one of four emblems to obtain.\\nThis item will disappear after use.",
     "param_list": [
       3
     ],
@@ -1227,7 +1227,7 @@
   "99990": {
     "type": "Forge",
     "name": "Expert Invitation",
-    "desc": "{LAYOUT_MOBILE#Tap}{LAYOUT_CONTROLLER#Press}{LAYOUT_KEYBOARD#Click} to open an Expert Invitation and select one reward from up to four \"Expert Advisors\" or \"Gold Coins.\"\\nThis item disappears after use.",
+    "desc": "Click to open an Expert Invitation and select one reward from up to four \"Expert Advisors\" or \"Gold Coins.\"\\nThis item disappears after use.",
     "param_list": [
       4,
       4
@@ -1240,7 +1240,7 @@
   "35052012": {
     "type": "Equipment",
     "name": "Elation Emblem",
-    "desc": "Grants the wearer the \"Elation\" Bond. Gains <unbreak>#1[i]%</unbreak> of \"Aha's\" stats increase.\\nObtains the \"Euphoric Maelstrom\" Elation Skill, which deals Elation DMG equal to <unbreak>#2[i]%</unbreak> of the wearer's stats to all enemies.",
+    "desc": "Grants the wearer the \"Elation\" Bond. Gains <unbreak>20%</unbreak> of \"Aha's\" stats increase.\\nObtains the \"Euphoric Maelstrom\" Elation Skill, which deals Elation DMG equal to <unbreak>100%</unbreak> of the wearer's stats to all enemies.",
     "param_list": [
       0.2,
       1
@@ -1267,7 +1267,7 @@
   "352301": {
     "type": "Equipment",
     "name": "Data Copier",
-    "desc": "For every #1 battle(s) the wearer participates in, obtain a 1-star copy of the wearer.\\nThere is also a <unbreak>#3[i]%</unbreak> chance to gain a 1-star copy of the wearer whenever the wearer is obtained through any means.\\nWhen the wearer is 2/3-star, DMG amplification increases by <unbreak>#2[i]%</unbreak>/<unbreak>#4[i]%</unbreak>.",
+    "desc": "For every 3 battle(s) the wearer participates in, obtain a 1-star copy of the wearer.\\nThere is also a <unbreak>30%</unbreak> chance to gain a 1-star copy of the wearer whenever the wearer is obtained through any means.\\nWhen the wearer is 2/3-star, DMG amplification increases by <unbreak>20%</unbreak>/<unbreak>50%</unbreak>.",
     "param_list": [
       3,
       0.2,
@@ -1292,7 +1292,7 @@
   "352302": {
     "type": "Equipment",
     "name": "Virus Firewall",
-    "desc": "All enemies are inflicted with \"Fragility\": DMG taken increases by <unbreak>#1[i]%</unbreak>.",
+    "desc": "All enemies are inflicted with \"Fragility\": DMG taken increases by <unbreak>35%</unbreak>.",
     "param_list": [
       0.35
     ],
@@ -1314,7 +1314,7 @@
   "352303": {
     "type": "Equipment",
     "name": "Cracking Chip",
-    "desc": "When equipping this gear for the first time, multiple Nodes will enter a Weakened state: Enemy Max HP is reduced by <unbreak>#2[i]%</unbreak>, DMG is reduced by <unbreak>#3[i]%</unbreak>, and SPD is reduced by <unbreak>#4[i]%</unbreak>.",
+    "desc": "When equipping this gear for the first time, multiple Nodes will enter a Weakened state: Enemy Max HP is reduced by <unbreak>10%</unbreak>, DMG is reduced by <unbreak>20%</unbreak>, and SPD is reduced by <unbreak>10%</unbreak>.",
     "param_list": [
       5,
       0.1,
@@ -1339,7 +1339,7 @@
   "352401": {
     "type": "Equipment",
     "name": "Data Copier Pro",
-    "desc": "For every #1 battle(s) the wearer participates in, obtain a 1-star copy of the wearer.\\nThere is also a <unbreak>#3[i]%</unbreak> chance to gain a 1-star copy of the wearer whenever the wearer is obtained through any means.\\nWhen the wearer is 2/3-star, DMG amplification increases by <unbreak>#2[i]%</unbreak>/<unbreak>#4[i]%</unbreak>.",
+    "desc": "For every 3 battle(s) the wearer participates in, obtain a 1-star copy of the wearer.\\nThere is also a <unbreak>30%</unbreak> chance to gain a 1-star copy of the wearer whenever the wearer is obtained through any means.\\nWhen the wearer is 2/3-star, DMG amplification increases by <unbreak>20%</unbreak>/<unbreak>50%</unbreak>.",
     "param_list": [
       3,
       0.2,
@@ -1404,7 +1404,7 @@
   "352405": {
     "type": "Equipment",
     "name": "Clone Sunglasses",
-    "desc": "Unlocks and grants 1-star Expert \"Silver Wolf\" upon acquisition. \"Silver Wolf LV.<unbreak>999</unbreak>\" and \"Silver Wolf\" gain <unbreak>#1[i]%</unbreak> SPD Amplification and <unbreak>#2[i]%</unbreak> DMG Amplification when they are both on the field.",
+    "desc": "Unlocks and grants 1-star Expert \"Silver Wolf\" upon acquisition. \"Silver Wolf LV.<unbreak>999</unbreak>\" and \"Silver Wolf\" gain <unbreak>20%</unbreak> SPD Amplification and <unbreak>20%</unbreak> DMG Amplification when they are both on the field.",
     "param_list": [
       0.2,
       0.2
@@ -1449,7 +1449,7 @@
   "352501": {
     "type": "Equipment",
     "name": "Data Copier Max",
-    "desc": "Immediately grants 1 <color=#ffd471>Silver Wolf LV.<unbreak>999</unbreak></color>. After every #1 battles the wearer participates in, obtain a 1-star copy of this unit.\\nFor every wearer obtained in any way, there is also a <unbreak>#3[i]%</unbreak> chance to obtain a 1-star copy of this unit.\\nDMG Amplification increases by <unbreak>#2[i]%</unbreak>.",
+    "desc": "Immediately grants 1 <color=#ffd471>Silver Wolf LV.<unbreak>999</unbreak></color>. After every 2 battles the wearer participates in, obtain a 1-star copy of this unit.\\nFor every wearer obtained in any way, there is also a <unbreak>30%</unbreak> chance to obtain a 1-star copy of this unit.\\nDMG Amplification increases by <unbreak>50%</unbreak>.",
     "param_list": [
       2,
       0.5,
@@ -1473,7 +1473,7 @@
   "352502": {
     "type": "Equipment",
     "name": "Elation Cartridge Max",
-    "desc": "The wearer joins the Elation Bond. If the wearer is already part of the Elation Bond, Elation Bond tally +1. When \"Silver Wolf LV.<unbreak>999</unbreak>\" equips this, Amplification of the DMG dealt by Elation Skill increases by <unbreak>#1[i]%</unbreak>, and stat boosts from Aha increase by <unbreak>#2[i]%</unbreak>.",
+    "desc": "The wearer joins the Elation Bond. If the wearer is already part of the Elation Bond, Elation Bond tally +1. When \"Silver Wolf LV.<unbreak>999</unbreak>\" equips this, Amplification of the DMG dealt by Elation Skill increases by <unbreak>50%</unbreak>, and stat boosts from Aha increase by <unbreak>50%</unbreak>.",
     "param_list": [
       0.5,
       0.5
@@ -1516,7 +1516,7 @@
   "352504": {
     "type": "Equipment",
     "name": "Clone Sunglasses Max",
-    "desc": "Unlocks and grants 2-star Expert \"Silver Wolf\" upon acquisition. \"Silver Wolf LV.<unbreak>999</unbreak>\" and \"Silver Wolf\" gain <unbreak>#1[i]%</unbreak> SPD Amplification and <unbreak>#2[i]%</unbreak> DMG Amplification when they are both on the field.",
+    "desc": "Unlocks and grants 2-star Expert \"Silver Wolf\" upon acquisition. \"Silver Wolf LV.<unbreak>999</unbreak>\" and \"Silver Wolf\" gain <unbreak>30%</unbreak> SPD Amplification and <unbreak>30%</unbreak> DMG Amplification when they are both on the field.",
     "param_list": [
       0.3,
       0.3
@@ -1539,7 +1539,7 @@
   "352505": {
     "type": "Equipment",
     "name": "Virus Firewall Max",
-    "desc": "All enemies become inflicted with \"Super Fragility\" and \"Super Weaken\": The DMG they receive increases by <unbreak>#1[i]%</unbreak>, and the DMG they deal decreases by <unbreak>#2[i]%</unbreak>.",
+    "desc": "All enemies become inflicted with \"Super Fragility\" and \"Super Weaken\": The DMG they receive increases by <unbreak>60%</unbreak>, and the DMG they deal decreases by <unbreak>30%</unbreak>.",
     "param_list": [
       0.6,
       0.3
@@ -1658,7 +1658,7 @@
   "35030101": {
     "type": "Equipment",
     "name": "Anti-Grav Boots",
-    "desc": "At the start of the wearer's turn, SPD Amplification increases by <unbreak>#2[i]%</unbreak>. This effect is stackable.",
+    "desc": "At the start of the wearer's turn, SPD Amplification increases by <unbreak>15%</unbreak>. This effect is stackable.",
     "param_list": [
       0.2,
       0.15
@@ -1685,7 +1685,7 @@
   "35030102": {
     "type": "Equipment",
     "name": "Firestorm Surge",
-    "desc": "After each attack by the wearer, their on-field/off-field strength increases by <unbreak>#3[i]%</unbreak>. This effect is stackable.",
+    "desc": "After each attack by the wearer, their on-field/off-field strength increases by <unbreak>8%</unbreak>. This effect is stackable.",
     "param_list": [
       0.1,
       0.2,
@@ -1723,7 +1723,7 @@
   "35030103": {
     "type": "Equipment",
     "name": "Electromagnetic Catapult",
-    "desc": "If the wearer is positioned off-field, their action advances by <unbreak>#3[i]%</unbreak> at the start of combat.",
+    "desc": "If the wearer is positioned off-field, their action advances by <unbreak>50%</unbreak> at the start of combat.",
     "param_list": [
       0.2,
       0.3,
@@ -1756,7 +1756,7 @@
   "35030104": {
     "type": "Equipment",
     "name": "Chasing Stars",
-    "desc": "After attacking, the wearer inflicts \"Fragility\" on the target, increasing their DMG taken by <unbreak>#3[i]%</unbreak> for <unbreak>#4[i]</unbreak> turn(s).",
+    "desc": "After attacking, the wearer inflicts \"Fragility\" on the target, increasing their DMG taken by <unbreak>35%</unbreak> for <unbreak>2</unbreak> turn(s).",
     "param_list": [
       0.1,
       0.1,
@@ -1797,7 +1797,7 @@
   "35030105": {
     "type": "Equipment",
     "name": "Blossom to the Stride",
-    "desc": "During combat, if the wearer is on-field and their current HP is above <unbreak>#4[i]%</unbreak> of their Max HP, DMG Amplification increases by <unbreak>#5[i]%</unbreak>.",
+    "desc": "During combat, if the wearer is on-field and their current HP is above <unbreak>70%</unbreak> of their Max HP, DMG Amplification increases by <unbreak>30%</unbreak>.",
     "param_list": [
       0.1,
       0.1,
@@ -1837,7 +1837,7 @@
   "35030106": {
     "type": "Equipment",
     "name": "Meteor Wings",
-    "desc": "After the wearer uses Ultimate, recovers <unbreak>#5[i]</unbreak> Skill Point(s) and increases all allies' SPD Amplification by <unbreak>#3[i]%</unbreak> for <unbreak>#4[i]</unbreak> turn(s).",
+    "desc": "After the wearer uses Ultimate, recovers <unbreak>1</unbreak> Skill Point(s) and increases all allies' SPD Amplification by <unbreak>15%</unbreak> for <unbreak>2</unbreak> turn(s).",
     "param_list": [
       0.15,
       0.1,
@@ -1872,7 +1872,7 @@
   "35030107": {
     "type": "Equipment",
     "name": "Light Speed Propeller",
-    "desc": "During combat, for every <unbreak>#3[i]</unbreak> SPD the wearer has, they gain <unbreak>#4[i]%</unbreak> On-Field Strength and <unbreak>#5[i]%</unbreak> Off-Field Strength.",
+    "desc": "During combat, for every <unbreak>10</unbreak> SPD the wearer has, they gain <unbreak>2%</unbreak> On-Field Strength and <unbreak>1%</unbreak> Off-Field Strength.",
     "param_list": [
       0.1,
       0.25,
@@ -1913,7 +1913,7 @@
   "35030108": {
     "type": "Equipment",
     "name": "Lightning Boots",
-    "desc": "At the start of the wearer's turn, regenerates a fixed amount of Energy equal to <unbreak>#3[i]%</unbreak> of Max Energy. (Unique)",
+    "desc": "At the start of the wearer's turn, regenerates a fixed amount of Energy equal to <unbreak>10%</unbreak> of Max Energy. (Unique)",
     "param_list": [
       0.25,
       30,
@@ -1977,7 +1977,7 @@
   "35030203": {
     "type": "Equipment",
     "name": "Weapon Master",
-    "desc": "Increases ally squad's on-field/off-field strength by <unbreak>#2[i]%</unbreak>.",
+    "desc": "Increases ally squad's on-field/off-field strength by <unbreak>25%</unbreak>.",
     "param_list": [
       0.2,
       0.25
@@ -2015,7 +2015,7 @@
   "35030204": {
     "type": "Equipment",
     "name": "High-frequency Chainsaw",
-    "desc": "At the start of the battle, if the wearer is on-field, increases their Lucky Strike DMG by <unbreak>#3[i]%</unbreak>.",
+    "desc": "At the start of the battle, if the wearer is on-field, increases their Lucky Strike DMG by <unbreak>10%</unbreak>.",
     "param_list": [
       0.3,
       0.3,
@@ -2055,7 +2055,7 @@
   "35030205": {
     "type": "Equipment",
     "name": "Bloodthirsty",
-    "desc": "After the wearer defeats <unbreak>#3[i]</unbreak> enemies, DMG Amplification increases by <unbreak>#4[i]%</unbreak>.",
+    "desc": "After the wearer defeats <unbreak>1</unbreak> enemies, DMG Amplification increases by <unbreak>25%</unbreak>.",
     "param_list": [
       0.3,
       0.1,
@@ -2094,7 +2094,7 @@
   "35030206": {
     "type": "Equipment",
     "name": "Confidence Injector",
-    "desc": "When the wearer uses an ability on an ally target, increases their On-Field Strength by <unbreak>#3[i]%</unbreak> and grants <unbreak>#4[i]%</unbreak> DMG Mitigation for <unbreak>#5[i]</unbreak> turn(s).",
+    "desc": "When the wearer uses an ability on an ally target, increases their On-Field Strength by <unbreak>30%</unbreak> and grants <unbreak>10%</unbreak> DMG Mitigation for <unbreak>2</unbreak> turn(s).",
     "param_list": [
       0.3,
       0.1,
@@ -2136,7 +2136,7 @@
   "35030207": {
     "type": "Equipment",
     "name": "Momentum Edge",
-    "desc": "When the wearer's turn starts, recovers 1 Skill Point. After consuming Skill Point(s), the wearer gains 1 Skill Point. This effect can recover up to <unbreak>#3[i]</unbreak> Skill Points per turn.",
+    "desc": "When the wearer's turn starts, recovers 1 Skill Point. After consuming Skill Point(s), the wearer gains 1 Skill Point. This effect can recover up to <unbreak>3</unbreak> Skill Points per turn.",
     "param_list": [
       0.4,
       0.25,
@@ -2169,7 +2169,7 @@
   "35030208": {
     "type": "Equipment",
     "name": "Codex of Combat",
-    "desc": "Each star in the wearer's rating grants <unbreak>#3[i]%</unbreak> SPD Amplification and <unbreak>#4[i]%</unbreak> DMG Amplification.",
+    "desc": "Each star in the wearer's rating grants <unbreak>10%</unbreak> SPD Amplification and <unbreak>10%</unbreak> DMG Amplification.",
     "param_list": [
       0.2,
       20,
@@ -2240,7 +2240,7 @@
   "35030304": {
     "type": "Equipment",
     "name": "Starfall Sniper",
-    "desc": "At the start of the battle, if the wearer is off-field, increases their Lucky Strike DMG by <unbreak>#3[i]%</unbreak>.",
+    "desc": "At the start of the battle, if the wearer is off-field, increases their Lucky Strike DMG by <unbreak>10%</unbreak>.",
     "param_list": [
       0.3,
       0.3,
@@ -2280,7 +2280,7 @@
   "35030305": {
     "type": "Equipment",
     "name": "Bastion Projector",
-    "desc": "At the start of the wearer's turn, provides a Shield equal to <unbreak>#3[i]%</unbreak> of the wearer's Max HP to all on-field allies for <unbreak>#4[i]</unbreak> turn(s).",
+    "desc": "At the start of the wearer's turn, provides a Shield equal to <unbreak>30%</unbreak> of the wearer's Max HP to all on-field allies for <unbreak>2</unbreak> turn(s).",
     "param_list": [
       0.2,
       0.1,
@@ -2325,7 +2325,7 @@
   "35030306": {
     "type": "Equipment",
     "name": "Adaptive Exoskeleton",
-    "desc": "At the start of combat, if the wearer is on-field, they gain <unbreak>#3[i]%</unbreak> DMG Mitigation and have a higher chance to be attacked.\\nIf the wearer is off-field, their Off-Field Strength increases by <unbreak>#5[i]%</unbreak> and SPD Amplification increases by <unbreak>#6[i]%</unbreak>.",
+    "desc": "At the start of combat, if the wearer is on-field, they gain <unbreak>25%</unbreak> DMG Mitigation and have a higher chance to be attacked.\\nIf the wearer is off-field, their Off-Field Strength increases by <unbreak>20%</unbreak> and SPD Amplification increases by <unbreak>20%</unbreak>.",
     "param_list": [
       0.2,
       0.1,
@@ -2366,7 +2366,7 @@
   "35030307": {
     "type": "Equipment",
     "name": "Decapitation Operation",
-    "desc": "Increases the wearer's DMG dealt to Elite and Boss targets by <unbreak>#3[i]%</unbreak> and boosts Weakness Break Efficiency by <unbreak>#4[i]%</unbreak>.",
+    "desc": "Increases the wearer's DMG dealt to Elite and Boss targets by <unbreak>40%</unbreak> and boosts Weakness Break Efficiency by <unbreak>25%</unbreak>.",
     "param_list": [
       0.2,
       0.25,
@@ -2411,7 +2411,7 @@
   "35030308": {
     "type": "Equipment",
     "name": "Charging Sail",
-    "desc": "The wearer regenerates <unbreak>#4[i]</unbreak> Energy for each action value spent. (Unique)",
+    "desc": "The wearer regenerates <unbreak>2</unbreak> Energy for each action value spent. (Unique)",
     "param_list": [
       0.3,
       0.3,
@@ -2487,7 +2487,7 @@
   "35030405": {
     "type": "Equipment",
     "name": "Fist of Fury",
-    "desc": "While the wearer's Max HP exceeds <unbreak>#3[i]</unbreak>, every <unbreak>1000</unbreak> HP increases Lucky Strike Rate by <unbreak>#4[i]%</unbreak>, up to <unbreak>#5[i]%</unbreak>.",
+    "desc": "While the wearer's Max HP exceeds <unbreak>5000</unbreak>, every <unbreak>1000</unbreak> HP increases Lucky Strike Rate by <unbreak>2%</unbreak>, up to <unbreak>60%</unbreak>.",
     "param_list": [
       0.1,
       0.1,
@@ -2529,7 +2529,7 @@
   "35030406": {
     "type": "Equipment",
     "name": "Chassis of Retribution",
-    "desc": "At the start of combat, all on-field allies gain a Shield equal to <unbreak>#5[i]%</unbreak> of the wearer's DEF. When the wearer is attacked, deals Physical DMG to the attacker equal to <unbreak>#4[i]%</unbreak> of the Shield Effect before the attack. This DMG cannot defeat enemy targets.",
+    "desc": "At the start of combat, all on-field allies gain a Shield equal to <unbreak>300%</unbreak> of the wearer's DEF. When the wearer is attacked, deals Physical DMG to the attacker equal to <unbreak>250%</unbreak> of the Shield Effect before the attack. This DMG cannot defeat enemy targets.",
     "param_list": [
       0.2,
       0.1,
@@ -2569,7 +2569,7 @@
   "35030407": {
     "type": "Equipment",
     "name": "Victory Banner",
-    "desc": "Increases ally squad's Lucky Strike Rate by <unbreak>#3[i]%</unbreak> and resists <unbreak>#4[i]</unbreak> instance(s) of Crowd Control debuffs. This effect is stackable.",
+    "desc": "Increases ally squad's Lucky Strike Rate by <unbreak>12%</unbreak> and resists <unbreak>4</unbreak> instance(s) of Crowd Control debuffs. This effect is stackable.",
     "param_list": [
       0.1,
       0.25,
@@ -2610,7 +2610,7 @@
   "35030408": {
     "type": "Equipment",
     "name": "Pun Generator",
-    "desc": "Using ultimate increases the wearer's Lucky Strike Rate by <unbreak>#3[i]%</unbreak>, stacking up to <unbreak>#4[i]</unbreak> times.",
+    "desc": "Using ultimate increases the wearer's Lucky Strike Rate by <unbreak>10%</unbreak>, stacking up to <unbreak>5</unbreak> times.",
     "param_list": [
       0.1,
       60,
@@ -2644,7 +2644,7 @@
   "35030505": {
     "type": "Equipment",
     "name": "Ring of Life",
-    "desc": "Increases ally squad's Max HP by <unbreak>#3[i]%</unbreak>.",
+    "desc": "Increases ally squad's Max HP by <unbreak>15%</unbreak>.",
     "param_list": [
       0.15,
       0.2,
@@ -2684,7 +2684,7 @@
   "35030506": {
     "type": "Equipment",
     "name": "Analgesia Chip",
-    "desc": "After the wearer heals an ally target or grants a Shield to them, grants them <unbreak>#4[i]%</unbreak> DMG Mitigation for <unbreak>#5[i]</unbreak> turn(s).",
+    "desc": "After the wearer heals an ally target or grants a Shield to them, grants them <unbreak>15%</unbreak> DMG Mitigation for <unbreak>2</unbreak> turn(s).",
     "param_list": [
       0.1,
       0.2,
@@ -2731,7 +2731,7 @@
   "35030507": {
     "type": "Equipment",
     "name": "Molecular Solvent",
-    "desc": "The wearer's first attack each turn deals True DMG to one random target equal to <unbreak>#8[i]%</unbreak> of their Max HP.",
+    "desc": "The wearer's first attack each turn deals True DMG to one random target equal to <unbreak>3%</unbreak> of their Max HP.",
     "param_list": [
       0.1,
       0.25,
@@ -2778,7 +2778,7 @@
   "35030508": {
     "type": "Equipment",
     "name": "Caloric Overload",
-    "desc": "When ally squad takes action, restore HP equal to <unbreak>#3[i]%</unbreak> of the wearer's Max HP. After the wearer uses Ultimate, regenerate <unbreak>#4[i]</unbreak> Energy. (Unique)",
+    "desc": "When ally squad takes action, restore HP equal to <unbreak>20%</unbreak> of the wearer's Max HP. After the wearer uses Ultimate, regenerate <unbreak>10</unbreak> Energy. (Unique)",
     "param_list": [
       0.15,
       20,
@@ -2812,7 +2812,7 @@
   "35030606": {
     "type": "Equipment",
     "name": "Sturdy Plate",
-    "desc": "The ally squad gains <unbreak>#2[i]%</unbreak> DMG Mitigation.",
+    "desc": "The ally squad gains <unbreak>18%</unbreak> DMG Mitigation.",
     "param_list": [
       0.2,
       0.18
@@ -2846,7 +2846,7 @@
   "35030607": {
     "type": "Equipment",
     "name": "Flash Grenade",
-    "desc": "After entering combat, enemies become \"Weakened,\" reducing their DMG dealt by <unbreak>#3[i]%</unbreak>.",
+    "desc": "After entering combat, enemies become \"Weakened,\" reducing their DMG dealt by <unbreak>20%</unbreak>.",
     "param_list": [
       0.1,
       0.25,
@@ -2892,7 +2892,7 @@
   "35030608": {
     "type": "Equipment",
     "name": "Photon Shield",
-    "desc": "When an on-field ally's HP drops below <unbreak>#4[i]%</unbreak> of their Max HP, the wearer provides a Shield equal to <unbreak>#5[i]%</unbreak> of their DEF that lasts for <unbreak>#6[i]</unbreak> turn(s). This effect can be triggered up to <unbreak>#7[i]</unbreak> time(s). When on-field allies have Shield, they are immune to the action delay effects.",
+    "desc": "When an on-field ally's HP drops below <unbreak>50%</unbreak> of their Max HP, the wearer provides a Shield equal to <unbreak>300%</unbreak> of their DEF that lasts for <unbreak>2</unbreak> turn(s). This effect can be triggered up to <unbreak>5</unbreak> time(s). When on-field allies have Shield, they are immune to the action delay effects.",
     "param_list": [
       0.1,
       0.2,
@@ -2937,7 +2937,7 @@
   "35030707": {
     "type": "Equipment",
     "name": "Wormhole Drill",
-    "desc": "Greatly increases Weakness Break Efficiency. Increases Break Effect by <unbreak>#2[i]%</unbreak>.\\n\\n<color=#b4b4b4><i>\"His drill is the drill that will pierce the heavens!\"</i></color>",
+    "desc": "Greatly increases Weakness Break Efficiency. Increases Break Effect by <unbreak>250%</unbreak>.\\n\\n<color=#b4b4b4><i>\"His drill is the drill that will pierce the heavens!\"</i></color>",
     "param_list": [
       0.5,
       2.5
@@ -2975,7 +2975,7 @@
   "35030708": {
     "type": "Equipment",
     "name": "Planetary Drill",
-    "desc": "After attacking, the wearer inflicts \"Fragility\" on the target, increasing their DMG taken by <unbreak>#3[i]%</unbreak> for <unbreak>#4[i]</unbreak> turn(s).",
+    "desc": "After attacking, the wearer inflicts \"Fragility\" on the target, increasing their DMG taken by <unbreak>35%</unbreak> for <unbreak>2</unbreak> turn(s).",
     "param_list": [
       0.25,
       20,
@@ -3016,7 +3016,7 @@
   "35030808": {
     "type": "Equipment",
     "name": "Perpetual Engine",
-    "desc": "When entering combat, activates the wearer's Ultimate. After using <unbreak>#1[i]</unbreak> Ultimates, activates their Ultimate again. Ultimates activated by equipment will not count towards the number of uses.",
+    "desc": "When entering combat, activates the wearer's Ultimate. After using <unbreak>3</unbreak> Ultimates, activates their Ultimate again. Ultimates activated by equipment will not count towards the number of uses.",
     "param_list": [
       3,
       0.2
@@ -3054,7 +3054,7 @@
   "35040101": {
     "type": "Equipment",
     "name": "Anti-Grav Boots: Privilege",
-    "desc": "At the start of the wearer's turn, SPD Amplification increases by <unbreak>#2[i]%</unbreak>. This effect is stackable.",
+    "desc": "At the start of the wearer's turn, SPD Amplification increases by <unbreak>30%</unbreak>. This effect is stackable.",
     "param_list": [
       0.4,
       0.3,
@@ -3083,7 +3083,7 @@
   "35040102": {
     "type": "Equipment",
     "name": "Firestorm Surge: Privilege",
-    "desc": "After each attack by the wearer, their on-field/off-field strength increases by <unbreak>#3[i]%</unbreak>. This effect is stackable.",
+    "desc": "After each attack by the wearer, their on-field/off-field strength increases by <unbreak>16%</unbreak>. This effect is stackable.",
     "param_list": [
       0.2,
       0.4,
@@ -3122,7 +3122,7 @@
   "35040103": {
     "type": "Equipment",
     "name": "Electromagnetic Catapult: Privilege",
-    "desc": "If the wearer is positioned off-field, their action advances by <unbreak>#3[i]%</unbreak> at the start of combat.",
+    "desc": "If the wearer is positioned off-field, their action advances by <unbreak>50%</unbreak> at the start of combat.",
     "param_list": [
       0.4,
       0.6,
@@ -3156,7 +3156,7 @@
   "35040104": {
     "type": "Equipment",
     "name": "Chasing Stars: Privilege",
-    "desc": "After attacking, the wearer inflicts \"Fragility\" on the target, increasing their DMG taken by <unbreak>#3[i]%</unbreak> for <unbreak>#4[i]</unbreak> turn(s).",
+    "desc": "After attacking, the wearer inflicts \"Fragility\" on the target, increasing their DMG taken by <unbreak>70%</unbreak> for <unbreak>2</unbreak> turn(s).",
     "param_list": [
       0.2,
       0.2,
@@ -3197,7 +3197,7 @@
   "35040105": {
     "type": "Equipment",
     "name": "Blossom to the Stride: Privileges",
-    "desc": "During combat, if the wearer is on-field and their current HP is above <unbreak>#4[i]%</unbreak> of their Max HP, DMG Amplification increases by <unbreak>#5[i]%</unbreak>.",
+    "desc": "During combat, if the wearer is on-field and their current HP is above <unbreak>50%</unbreak> of their Max HP, DMG Amplification increases by <unbreak>60%</unbreak>.",
     "param_list": [
       0.2,
       0.2,
@@ -3236,7 +3236,7 @@
   "35040106": {
     "type": "Equipment",
     "name": "Meteor Wings: Privilege",
-    "desc": "After the wearer uses Ultimate, recovers <unbreak>#5[i]</unbreak> Skill Point(s) and increases all allies' SPD Amplification by <unbreak>#3[i]%</unbreak> for <unbreak>#4[i]</unbreak> turn(s).",
+    "desc": "After the wearer uses Ultimate, recovers <unbreak>2</unbreak> Skill Point(s) and increases all allies' SPD Amplification by <unbreak>30%</unbreak> for <unbreak>2</unbreak> turn(s).",
     "param_list": [
       0.3,
       0.2,
@@ -3270,7 +3270,7 @@
   "35040107": {
     "type": "Equipment",
     "name": "Light Speed Propeller: Privilege",
-    "desc": "During combat, for every <unbreak>#3[i]</unbreak> SPD the wearer has, they gain <unbreak>#4[i]%</unbreak> On-Field Strength and <unbreak>#5[i]%</unbreak> Off-Field Strength.",
+    "desc": "During combat, for every <unbreak>10</unbreak> SPD the wearer has, they gain <unbreak>4%</unbreak> On-Field Strength and <unbreak>2%</unbreak> Off-Field Strength.",
     "param_list": [
       0.2,
       0.5,
@@ -3311,7 +3311,7 @@
   "35040108": {
     "type": "Equipment",
     "name": "Lightning Boots: Privilege",
-    "desc": "At the start of the wearer's turn, regenerates a fixed amount of Energy equal to <unbreak>#3[i]%</unbreak> of Max Energy. (Unique)",
+    "desc": "At the start of the wearer's turn, regenerates a fixed amount of Energy equal to <unbreak>20%</unbreak> of Max Energy. (Unique)",
     "param_list": [
       0.5,
       60,
@@ -3378,7 +3378,7 @@
   "35040203": {
     "type": "Equipment",
     "name": "Weapon Master: Privilege",
-    "desc": "Increases ally squad's on-field/off-field strength by <unbreak>#2[i]%</unbreak>.",
+    "desc": "Increases ally squad's on-field/off-field strength by <unbreak>50%</unbreak>.",
     "param_list": [
       0.4,
       0.5,
@@ -3418,7 +3418,7 @@
   "35040204": {
     "type": "Equipment",
     "name": "High-frequency Chainsaw: Privilege",
-    "desc": "At the start of the battle, if the wearer is on-field, increases their Lucky Strike DMG by <unbreak>#3[i]%</unbreak>.",
+    "desc": "At the start of the battle, if the wearer is on-field, increases their Lucky Strike DMG by <unbreak>20%</unbreak>.",
     "param_list": [
       0.6,
       0.6,
@@ -3459,7 +3459,7 @@
   "35040205": {
     "type": "Equipment",
     "name": "Bloodthirsty: Privilege",
-    "desc": "After the wearer defeats <unbreak>#3[i]</unbreak> enemies, DMG Amplification increases by <unbreak>#4[i]%</unbreak>.",
+    "desc": "After the wearer defeats <unbreak>1</unbreak> enemies, DMG Amplification increases by <unbreak>50%</unbreak>.",
     "param_list": [
       0.6,
       0.2,
@@ -3498,7 +3498,7 @@
   "35040206": {
     "type": "Equipment",
     "name": "Confidence Injector: Privilege",
-    "desc": "When the wearer uses an ability on an ally target, increases their On-Field Strength by <unbreak>#3[i]%</unbreak> and grants <unbreak>#4[i]%</unbreak> DMG Mitigation for <unbreak>#5[i]</unbreak> turn(s).",
+    "desc": "When the wearer uses an ability on an ally target, increases their On-Field Strength by <unbreak>60%</unbreak> and grants <unbreak>20%</unbreak> DMG Mitigation for <unbreak>2</unbreak> turn(s).",
     "param_list": [
       0.6,
       0.2,
@@ -3539,7 +3539,7 @@
   "35040207": {
     "type": "Equipment",
     "name": "Momentum Edge: Privilege",
-    "desc": "When the wearer's turn starts, recovers 1 Skill Point. After consuming Skill Point(s), the wearer gains 1 Skill Point. This effect can recover up to <unbreak>#3[i]</unbreak> Skill Points per turn.",
+    "desc": "When the wearer's turn starts, recovers 1 Skill Point. After consuming Skill Point(s), the wearer gains 1 Skill Point. This effect can recover up to <unbreak>6</unbreak> Skill Points per turn.",
     "param_list": [
       0.8,
       0.5,
@@ -3573,7 +3573,7 @@
   "35040208": {
     "type": "Equipment",
     "name": "Codex of Combat: Privilege",
-    "desc": "Each star in the wearer's rating grants <unbreak>#3[i]%</unbreak> SPD Amplification and <unbreak>#4[i]%</unbreak> DMG Amplification.",
+    "desc": "Each star in the wearer's rating grants <unbreak>20%</unbreak> SPD Amplification and <unbreak>20%</unbreak> DMG Amplification.",
     "param_list": [
       0.4,
       40,
@@ -3646,7 +3646,7 @@
   "35040304": {
     "type": "Equipment",
     "name": "Starfall Sniper: Privilege",
-    "desc": "At the start of the battle, if the wearer is off-field, increases their Lucky Strike DMG by <unbreak>#3[i]%</unbreak>.",
+    "desc": "At the start of the battle, if the wearer is off-field, increases their Lucky Strike DMG by <unbreak>20%</unbreak>.",
     "param_list": [
       0.6,
       0.6,
@@ -3687,7 +3687,7 @@
   "35040305": {
     "type": "Equipment",
     "name": "Bastion Projector: Privilege",
-    "desc": "At the start of the wearer's turn, provides a Shield equal to <unbreak>#3[i]%</unbreak> of the wearer's Max HP to all on-field allies for <unbreak>#4[i]</unbreak> turn(s).",
+    "desc": "At the start of the wearer's turn, provides a Shield equal to <unbreak>60%</unbreak> of the wearer's Max HP to all on-field allies for <unbreak>2</unbreak> turn(s).",
     "param_list": [
       0.4,
       0.2,
@@ -3732,7 +3732,7 @@
   "35040306": {
     "type": "Equipment",
     "name": "Adaptive Exoskeleton: Privilege",
-    "desc": "At the start of combat, if the wearer is on-field, they gain <unbreak>#3[i]%</unbreak> DMG Mitigation and have a higher chance to be attacked.\\nIf the wearer is off-field, their Off-Field Strength increases by <unbreak>#5[i]%</unbreak> and SPD Amplification increases by <unbreak>#6[i]%</unbreak>.",
+    "desc": "At the start of combat, if the wearer is on-field, they gain <unbreak>50%</unbreak> DMG Mitigation and have a higher chance to be attacked.\\nIf the wearer is off-field, their Off-Field Strength increases by <unbreak>40%</unbreak> and SPD Amplification increases by <unbreak>40%</unbreak>.",
     "param_list": [
       0.4,
       0.2,
@@ -3771,7 +3771,7 @@
   "35040307": {
     "type": "Equipment",
     "name": "Decapitation Operation: Privilege",
-    "desc": "Increases the wearer's DMG dealt to Elite and Boss targets by <unbreak>#3[i]%</unbreak> and boosts Weakness Break Efficiency by <unbreak>#4[i]%</unbreak>.",
+    "desc": "Increases the wearer's DMG dealt to Elite and Boss targets by <unbreak>80%</unbreak> and boosts Weakness Break Efficiency by <unbreak>50%</unbreak>.",
     "param_list": [
       0.4,
       0.5,
@@ -3815,7 +3815,7 @@
   "35040308": {
     "type": "Equipment",
     "name": "Charging Sail: Privilege",
-    "desc": "The wearer regenerates <unbreak>#4[i]</unbreak> Energy for each action value spent. (Unique)",
+    "desc": "The wearer regenerates <unbreak>4</unbreak> Energy for each action value spent. (Unique)",
     "param_list": [
       0.6,
       0.6,
@@ -3893,7 +3893,7 @@
   "35040405": {
     "type": "Equipment",
     "name": "Fist of Fury: Privilege",
-    "desc": "While the wearer's Max HP exceeds <unbreak>#3[i]</unbreak>, every <unbreak>1000</unbreak> HP increases Lucky Strike Rate by <unbreak>#4[i]%</unbreak>, up to <unbreak>#5[i]%</unbreak>.",
+    "desc": "While the wearer's Max HP exceeds <unbreak>5000</unbreak>, every <unbreak>1000</unbreak> HP increases Lucky Strike Rate by <unbreak>4%</unbreak>, up to <unbreak>100%</unbreak>.",
     "param_list": [
       0.2,
       0.2,
@@ -3934,7 +3934,7 @@
   "35040406": {
     "type": "Equipment",
     "name": "Chassis of Retribution: Privilege",
-    "desc": "At the start of combat, all on-field allies gain a Shield equal to <unbreak>#5[i]%</unbreak> of the wearer's DEF. When the wearer is attacked, deals Physical DMG to the attacker equal to <unbreak>#4[i]%</unbreak> of the Shield Effect before the attack. This DMG cannot defeat enemy targets.",
+    "desc": "At the start of combat, all on-field allies gain a Shield equal to <unbreak>600%</unbreak> of the wearer's DEF. When the wearer is attacked, deals Physical DMG to the attacker equal to <unbreak>500%</unbreak> of the Shield Effect before the attack. This DMG cannot defeat enemy targets.",
     "param_list": [
       0.4,
       0.2,
@@ -3973,7 +3973,7 @@
   "35040407": {
     "type": "Equipment",
     "name": "Victory Banner: Privilege",
-    "desc": "Increases ally squad's Lucky Strike Rate by <unbreak>#3[i]%</unbreak> and resists <unbreak>#4[i]</unbreak> instance(s) of Crowd Control debuffs. This effect is stackable.",
+    "desc": "Increases ally squad's Lucky Strike Rate by <unbreak>24%</unbreak> and resists <unbreak>8</unbreak> instance(s) of Crowd Control debuffs. This effect is stackable.",
     "param_list": [
       0.2,
       0.5,
@@ -4014,7 +4014,7 @@
   "35040408": {
     "type": "Equipment",
     "name": "Pun Generator: Privilege",
-    "desc": "Using ultimate increases the wearer's Lucky Strike Rate by <unbreak>#3[i]%</unbreak>, stacking up to <unbreak>#4[i]</unbreak> times.",
+    "desc": "Using ultimate increases the wearer's Lucky Strike Rate by <unbreak>20%</unbreak>, stacking up to <unbreak>5</unbreak> times.",
     "param_list": [
       0.2,
       120,
@@ -4048,7 +4048,7 @@
   "35040505": {
     "type": "Equipment",
     "name": "Ring of Life: Privilege",
-    "desc": "Increases ally squad's Max HP by <unbreak>#3[i]%</unbreak>.",
+    "desc": "Increases ally squad's Max HP by <unbreak>30%</unbreak>.",
     "param_list": [
       0.3,
       0.4,
@@ -4089,7 +4089,7 @@
   "35040506": {
     "type": "Equipment",
     "name": "Analgesia Chip: Privilege",
-    "desc": "After the wearer heals an ally target or grants a Shield to them, grants them <unbreak>#4[i]%</unbreak> DMG Mitigation for <unbreak>#5[i]</unbreak> turn(s).",
+    "desc": "After the wearer heals an ally target or grants a Shield to them, grants them <unbreak>30%</unbreak> DMG Mitigation for <unbreak>2</unbreak> turn(s).",
     "param_list": [
       0.2,
       0.4,
@@ -4135,7 +4135,7 @@
   "35040507": {
     "type": "Equipment",
     "name": "Molecular Solvent: Privilege",
-    "desc": "The wearer's first attack each turn deals True DMG to one random target equal to <unbreak>#8[i]%</unbreak> of their Max HP.",
+    "desc": "The wearer's first attack each turn deals True DMG to one random target equal to <unbreak>6%</unbreak> of their Max HP.",
     "param_list": [
       0.2,
       0.5,
@@ -4179,7 +4179,7 @@
   "35040508": {
     "type": "Equipment",
     "name": "Caloric Overload: Privilege",
-    "desc": "When ally squad takes action, restore HP equal to <unbreak>#3[i]%</unbreak> of the wearer's Max HP. After the wearer uses Ultimate, regenerate <unbreak>#4[i]</unbreak> Energy. (Unique)",
+    "desc": "When ally squad takes action, restore HP equal to <unbreak>40%</unbreak> of the wearer's Max HP. After the wearer uses Ultimate, regenerate <unbreak>20</unbreak> Energy. (Unique)",
     "param_list": [
       0.3,
       40,
@@ -4213,7 +4213,7 @@
   "35040606": {
     "type": "Equipment",
     "name": "Sturdy Plate: Privilege",
-    "desc": "The ally squad gains <unbreak>#2[i]%</unbreak> DMG Mitigation.",
+    "desc": "The ally squad gains <unbreak>36%</unbreak> DMG Mitigation.",
     "param_list": [
       0.4,
       0.36,
@@ -4249,7 +4249,7 @@
   "35040607": {
     "type": "Equipment",
     "name": "Flash Grenade: Privilege",
-    "desc": "After entering combat, enemies become \"Weakened,\" reducing their DMG dealt by <unbreak>#3[i]%</unbreak>.",
+    "desc": "After entering combat, enemies become \"Weakened,\" reducing their DMG dealt by <unbreak>40%</unbreak>.",
     "param_list": [
       0.2,
       0.5,
@@ -4294,7 +4294,7 @@
   "35040608": {
     "type": "Equipment",
     "name": "Photon Shield: Privilege",
-    "desc": "When an on-field ally's HP drops below <unbreak>#4[i]%</unbreak> of their Max HP, the wearer provides a Shield equal to <unbreak>#5[i]%</unbreak> of their DEF that lasts for <unbreak>#6[i]</unbreak> turn(s). This effect can be triggered up to <unbreak>#7[i]</unbreak> time(s). When on-field allies have Shield, they are immune to the action delay effects.",
+    "desc": "When an on-field ally's HP drops below <unbreak>50%</unbreak> of their Max HP, the wearer provides a Shield equal to <unbreak>600%</unbreak> of their DEF that lasts for <unbreak>2</unbreak> turn(s). This effect can be triggered up to <unbreak>10</unbreak> time(s). When on-field allies have Shield, they are immune to the action delay effects.",
     "param_list": [
       0.2,
       0.4,
@@ -4336,7 +4336,7 @@
   "35040707": {
     "type": "Equipment",
     "name": "Wormhole Drill: Privilege",
-    "desc": "Greatly increases Weakness Break Efficiency. Increases Break Effect by <unbreak>#2[i]%</unbreak>.\\n\\n<color=#b4b4b4><i>\"His drill is the drill that will pierce the heavens!\"</i></color>",
+    "desc": "Greatly increases Weakness Break Efficiency. Increases Break Effect by <unbreak>500%</unbreak>.\\n\\n<color=#b4b4b4><i>\"His drill is the drill that will pierce the heavens!\"</i></color>",
     "param_list": [
       1,
       5,
@@ -4376,7 +4376,7 @@
   "35040708": {
     "type": "Equipment",
     "name": "Planetary Drill: Privilege",
-    "desc": "After attacking, the wearer inflicts \"Fragility\" on the target, increasing their DMG taken by <unbreak>#3[i]%</unbreak> for <unbreak>#4[i]</unbreak> turn(s).",
+    "desc": "After attacking, the wearer inflicts \"Fragility\" on the target, increasing their DMG taken by <unbreak>70%</unbreak> for <unbreak>2</unbreak> turn(s).",
     "param_list": [
       0.5,
       40,
@@ -4417,7 +4417,7 @@
   "35040808": {
     "type": "Equipment",
     "name": "Perpetual Engine: Privilege",
-    "desc": "When entering combat, activates the wearer's Ultimate. After using <unbreak>#1[i]</unbreak> Ultimates, activates their Ultimate again. Ultimates activated by equipment will not count towards the number of uses.",
+    "desc": "When entering combat, activates the wearer's Ultimate. After using <unbreak>3</unbreak> Ultimates, activates their Ultimate again. Ultimates activated by equipment will not count towards the number of uses.",
     "param_list": [
       3,
       0.4,
@@ -4457,7 +4457,7 @@
   "352601": {
     "type": "Equipment",
     "name": "Jeweled Sword Zelretch",
-    "desc": "For every piece of Emblem/Diamond equipment equipped by the wearer, increases the ally squad's On/Off-Field Strength by <unbreak>#1[i]%</unbreak>.\\nWhen equipped by \"Rin Tohsaka,\" increases the ally squad's On/Off-Field Strength by <unbreak>#2[i]%</unbreak> instead.",
+    "desc": "For every piece of Emblem/Diamond equipment equipped by the wearer, increases the ally squad's On/Off-Field Strength by <unbreak>20%</unbreak>.\\nWhen equipped by \"Rin Tohsaka,\" increases the ally squad's On/Off-Field Strength by <unbreak>30%</unbreak> instead.",
     "param_list": [
       0.2,
       0.3
@@ -4485,7 +4485,7 @@
   "352602": {
     "type": "Equipment",
     "name": "Enuma Elish",
-    "desc": "For every 1 \"Star\" possessed, the wearer gains <unbreak>#1[i]%</unbreak> DMG Amplification.\\nWhen equipped by \"Gilgamesh,\" gains <unbreak>#2[i]%</unbreak> DMG Amplification instead.\\nCurrent \"Star\" count: <variable name=GP_Avatar_Gilgamesh_01>\\n\\n<color=#b4b4b4><i>Different missions provide \"Star\" in different ways.</i></color>",
+    "desc": "For every 1 \"Star\" possessed, the wearer gains <unbreak>1%</unbreak> DMG Amplification.\\nWhen equipped by \"Gilgamesh,\" gains <unbreak>2%</unbreak> DMG Amplification instead.\\nCurrent \"Star\" count: x\\n\\n<color=#b4b4b4><i>Different missions provide \"Star\" in different ways.</i></color>",
     "param_list": [
       0.01,
       0.02
@@ -4513,7 +4513,7 @@
   "352603": {
     "type": "Equipment",
     "name": "Avalon",
-    "desc": "Gains a <unbreak>#1[i]%</unbreak> Ultimate DMG Amplification, regenerates <unbreak>#2[i]%</unbreak> Energy at the start of the wearer's turn. When the wearer takes DMG or consumes HP, their current HP can be reduced to a minimum of 1.\\nWhen equipped by \"Saber,\" gains <unbreak>#3[i]%</unbreak> Ultimate DMG Amplification and regenerates <unbreak>#4[i]%</unbreak> Energy at the start of the turn instead.",
+    "desc": "Gains a <unbreak>30%</unbreak> Ultimate DMG Amplification, regenerates <unbreak>10%</unbreak> Energy at the start of the wearer's turn. When the wearer takes DMG or consumes HP, their current HP can be reduced to a minimum of 1.\\nWhen equipped by \"Saber,\" gains <unbreak>60%</unbreak> Ultimate DMG Amplification and regenerates <unbreak>12%</unbreak> Energy at the start of the turn instead.",
     "param_list": [
       0.3,
       0.1,
@@ -4667,7 +4667,7 @@
   "352607": {
     "type": "Equipment",
     "name": "G\u00e1e Bolg",
-    "desc": "Summons \"G\u00e1e Bolg\" with a SPD of <unbreak>#1[i]</unbreak>. When it takes action, it deals Physical DMG equal to the ally squad's total Lucky Strike Rate \u00d7 <unbreak>#2[i]%</unbreak> of base DMG to the enemy target with the highest current HP.",
+    "desc": "Summons \"G\u00e1e Bolg\" with a SPD of <unbreak>400</unbreak>. When it takes action, it deals Physical DMG equal to the ally squad's total Lucky Strike Rate \u00d7 <unbreak>2000%</unbreak> of base DMG to the enemy target with the highest current HP.",
     "param_list": [
       400,
       20
@@ -4690,7 +4690,7 @@
   "352701": {
     "type": "Equipment",
     "name": "Curse: Jeweled Sword Zelretch",
-    "desc": "For every piece of Emblem/Diamond equipment equipped by the wearer, increases the ally squad's On/Off-Field Strength by <unbreak>#1[i]%</unbreak>.\\nWhen equipped by \"Rin Tohsaka,\" increases the ally squad's On/Off-Field Strength by <unbreak>#2[i]%</unbreak> instead.\\n<color=#eb4d3dff>Team size is reduced by 1 regardless if equipped or not.</color>",
+    "desc": "For every piece of Emblem/Diamond equipment equipped by the wearer, increases the ally squad's On/Off-Field Strength by <unbreak>20%</unbreak>.\\nWhen equipped by \"Rin Tohsaka,\" increases the ally squad's On/Off-Field Strength by <unbreak>30%</unbreak> instead.\\n<color=#eb4d3dff>Team size is reduced by 1 regardless if equipped or not.</color>",
     "param_list": [
       0.2,
       0.3
@@ -4718,7 +4718,7 @@
   "352702": {
     "type": "Equipment",
     "name": "Curse: Enuma Elish",
-    "desc": "For every 1 \"Star\" possessed, the wearer gains <unbreak>#1[i]%</unbreak> DMG Amplification.\\nWhen equipped by \"Gilgamesh,\" gains <unbreak>#2[i]%</unbreak> DMG Amplification instead.\\nCurrent \"Star\" count: <variable name=GP_Avatar_Gilgamesh_01>\\n<color=#eb4d3dff>Before entering combat, the wearer's star rating is temporarily reduced to 1.</color>\\n\\n<color=#b4b4b4><i>Different missions provide \"Star\" in different ways.</i></color>",
+    "desc": "For every 1 \"Star\" possessed, the wearer gains <unbreak>1%</unbreak> DMG Amplification.\\nWhen equipped by \"Gilgamesh,\" gains <unbreak>2%</unbreak> DMG Amplification instead.\\nCurrent \"Star\" count: x\\n<color=#eb4d3dff>Before entering combat, the wearer's star rating is temporarily reduced to 1.</color>\\n\\n<color=#b4b4b4><i>Different missions provide \"Star\" in different ways.</i></color>",
     "param_list": [
       0.01,
       0.02
@@ -4746,7 +4746,7 @@
   "352703": {
     "type": "Equipment",
     "name": "Curse: Avalon",
-    "desc": "Gains a <unbreak>#1[i]%</unbreak> Ultimate DMG Amplification, regenerates <unbreak>#2[i]%</unbreak> Energy at the start of the wearer's turn. When the wearer takes DMG or consumes HP, their current HP can be reduced to a minimum of 1.\\nWhen equipped by \"Saber,\" gains <unbreak>#3[i]%</unbreak> Ultimate DMG Amplification and regenerates <unbreak>#4[i]%</unbreak> Energy at the start of the turn instead.\\n<color=#eb4d3dff>When combat resolves, lose <unbreak>#5[i]</unbreak> squad HP, regardless of whether it is equipped by a character.</color>",
+    "desc": "Gains a <unbreak>30%</unbreak> Ultimate DMG Amplification, regenerates <unbreak>10%</unbreak> Energy at the start of the wearer's turn. When the wearer takes DMG or consumes HP, their current HP can be reduced to a minimum of 1.\\nWhen equipped by \"Saber,\" gains <unbreak>60%</unbreak> Ultimate DMG Amplification and regenerates <unbreak>12%</unbreak> Energy at the start of the turn instead.\\n<color=#eb4d3dff>When combat resolves, lose <unbreak>6</unbreak> squad HP, regardless of whether it is equipped by a character.</color>",
     "param_list": [
       0.3,
       0.1,
@@ -4777,7 +4777,7 @@
   "352704": {
     "type": "Equipment",
     "name": "Curse: Kanshou and Bakuya",
-    "desc": "At the start of combat, Traces a random piece of advanced equipment for all characters.\\nWhen equipped by \"Archer,\" this equipment will be selected from the character's recommended list.\\n<color=#eb4d3dff>Before entering combat, temporarily turns <unbreak>#1[i]</unbreak> random piece(s) of equipment into basic equipment, regardless equipped by a character or not.</color>",
+    "desc": "At the start of combat, Traces a random piece of advanced equipment for all characters.\\nWhen equipped by \"Archer,\" this equipment will be selected from the character's recommended list.\\n<color=#eb4d3dff>Before entering combat, temporarily turns <unbreak>3</unbreak> random piece(s) of equipment into basic equipment, regardless equipped by a character or not.</color>",
     "param_list": [
       3
     ],
@@ -4799,7 +4799,7 @@
   "352801": {
     "type": "Equipment",
     "name": "Ultimate: Jeweled Sword Zelretch",
-    "desc": "For every piece of Emblem/Diamond equipment equipped by the wearer, increases the ally squad's On/Off-Field Strength by <unbreak>#1[i]%</unbreak>.\\nWhen equipped by \"Rin Tohsaka,\" increases the ally squad's On/Off-Field Strength by <unbreak>#2[i]%</unbreak> instead.\\n<color=#f29e38ff>Upon obtaining this Noble Phantasm, receives \"Wealth Gem.\"</color>",
+    "desc": "For every piece of Emblem/Diamond equipment equipped by the wearer, increases the ally squad's On/Off-Field Strength by <unbreak>40%</unbreak>.\\nWhen equipped by \"Rin Tohsaka,\" increases the ally squad's On/Off-Field Strength by <unbreak>60%</unbreak> instead.\\n<color=#f29e38ff>Upon obtaining this Noble Phantasm, receives \"Wealth Gem.\"</color>",
     "param_list": [
       0.4,
       0.6
@@ -4827,7 +4827,7 @@
   "352802": {
     "type": "Equipment",
     "name": "Ultimate: Enuma Elish",
-    "desc": "For every 1 \"Star\" possessed, the wearer gains <unbreak>#1[i]%</unbreak> DMG Amplification.\\nWhen equipped by \"Gilgamesh,\" gains <unbreak>#2[i]%</unbreak> DMG Amplification instead.\\nCurrent \"Star\" count: <variable name=GP_Avatar_Gilgamesh_01>\\n<color=#f29e38ff>Upon obtaining this Noble Phantasm, gains <unbreak>#3[i]</unbreak> \"Star\" count.</color>\\n\\n<color=#b4b4b4><i>Different missions provide \"Star\" in different ways.</i></color>",
+    "desc": "For every 1 \"Star\" possessed, the wearer gains <unbreak>2%</unbreak> DMG Amplification.\\nWhen equipped by \"Gilgamesh,\" gains <unbreak>4%</unbreak> DMG Amplification instead.\\nCurrent \"Star\" count: x\\n<color=#f29e38ff>Upon obtaining this Noble Phantasm, gains <unbreak>200</unbreak> \"Star\" count.</color>\\n\\n<color=#b4b4b4><i>Different missions provide \"Star\" in different ways.</i></color>",
     "param_list": [
       0.02,
       0.04,
@@ -4856,7 +4856,7 @@
   "352803": {
     "type": "Equipment",
     "name": "Ultimate: Avalon",
-    "desc": "Gains a <unbreak>#1[i]%</unbreak> Ultimate DMG Amplification, regenerates <unbreak>#2[i]%</unbreak> Energy at the start of the wearer's turn. When the wearer takes DMG or consumes HP, their current HP can be reduced to a minimum of 1.\\nWhen equipped by \"Saber,\" gains <unbreak>#3[i]%</unbreak> Ultimate DMG Amplification and regenerates <unbreak>#4[i]%</unbreak> Energy at the start of the turn instead.\\n<color=#f29e38ff>Upon obtaining this Noble Phantasm, gains <unbreak>#5[i]</unbreak> squad HP.</color>",
+    "desc": "Gains a <unbreak>60%</unbreak> Ultimate DMG Amplification, regenerates <unbreak>20%</unbreak> Energy at the start of the wearer's turn. When the wearer takes DMG or consumes HP, their current HP can be reduced to a minimum of 1.\\nWhen equipped by \"Saber,\" gains <unbreak>120%</unbreak> Ultimate DMG Amplification and regenerates <unbreak>24%</unbreak> Energy at the start of the turn instead.\\n<color=#f29e38ff>Upon obtaining this Noble Phantasm, gains <unbreak>50</unbreak> squad HP.</color>",
     "param_list": [
       0.6,
       0.2,
@@ -4887,7 +4887,7 @@
   "352804": {
     "type": "Equipment",
     "name": "Ultimate: Kanshou and Bakuya",
-    "desc": "At the start of combat, Traces a random piece of advanced equipment for all characters, with a <unbreak>#1[i]%</unbreak> chance to Trace <color=#f29e38ff>privileged equipment</color> instead.\\nWhen equipped by \"Archer,\" this equipment will be selected from the character's recommended list.",
+    "desc": "At the start of combat, Traces a random piece of advanced equipment for all characters, with a <unbreak>70%</unbreak> chance to Trace <color=#f29e38ff>privileged equipment</color> instead.\\nWhen equipped by \"Archer,\" this equipment will be selected from the character's recommended list.",
     "param_list": [
       0.7
     ],
@@ -4909,7 +4909,7 @@
   "352608": {
     "type": "Equipment",
     "name": "Wealth",
-    "desc": "Grants <unbreak>#1[i]</unbreak> Gold Coin(s) upon entering a new Node.",
+    "desc": "Grants <unbreak>4</unbreak> Gold Coin(s) upon entering a new Node.",
     "param_list": [
       4
     ],
@@ -5081,7 +5081,7 @@
   "35130999": {
     "type": "Equipment",
     "name": "Coin of Whimsy",
-    "desc": "After an enemy target is defeated, gain <unbreak>#1[i]</unbreak> \"Coin of Whimsy\" Charge to increase the DMG Record multiplier for \"Cipher\". Upon entering a Boss Node, gain <unbreak>#5[i]</unbreak> Gold Coin(s) for every <unbreak>#4[i]</unbreak> Charge possessed.",
+    "desc": "After an enemy target is defeated, gain <unbreak>1</unbreak> \"Coin of Whimsy\" Charge to increase the DMG Record multiplier for \"Cipher\". Upon entering a Boss Node, gain <unbreak>1</unbreak> Gold Coin(s) for every <unbreak>15</unbreak> Charge possessed.",
     "param_list": [
       1,
       10,
@@ -5200,7 +5200,7 @@
   "355100902": {
     "type": "Equipment",
     "name": "Little Giant Emblem",
-    "desc": "Grants the wearer the \"Little Giant\" Bond. Increases the wearer's On/Off-Field Strength by <unbreak>#1[i]%</unbreak> for every point of \"Height.\"",
+    "desc": "Grants the wearer the \"Little Giant\" Bond. Increases the wearer's On/Off-Field Strength by <unbreak>20%</unbreak> for every point of \"Height.\"",
     "param_list": [
       0.2
     ],
@@ -5410,7 +5410,7 @@
   "355200102": {
     "type": "Equipment",
     "name": "Follow-Up ATK Emblem",
-    "desc": "Grants the wearer the \"Follow-Up ATK\" Bond. After attacking, deals Additional DMG equal to <unbreak>#1[i]%</unbreak> of ATK. After defeating an enemy target, their action advances by <unbreak>#2[i]%</unbreak>.",
+    "desc": "Grants the wearer the \"Follow-Up ATK\" Bond. After attacking, deals Additional DMG equal to <unbreak>100%</unbreak> of ATK. After defeating an enemy target, their action advances by <unbreak>50%</unbreak>.",
     "param_list": [
       1,
       0.5
@@ -5442,7 +5442,7 @@
   "355200402": {
     "type": "Equipment",
     "name": "Combo Emblem",
-    "desc": "Grants the wearer the \"Combo\" Bond. Gains <unbreak>#1[i]%</unbreak> base \"Combo Rate\", and DMG dealt in the extra turn from Combo increases by <unbreak>#2[i]%</unbreak>.",
+    "desc": "Grants the wearer the \"Combo\" Bond. Gains <unbreak>20%</unbreak> base \"Combo Rate\", and DMG dealt in the extra turn from Combo increases by <unbreak>50%</unbreak>.",
     "param_list": [
       0.2,
       0.5
@@ -5476,7 +5476,7 @@
   "355200802": {
     "type": "Equipment",
     "name": "Counter Emblem",
-    "desc": "Grants the wearer the \"Counter\" Bond.\\nWhen combat begins, if the wearer is on-field: After being attacked by an enemy target, their action advances by <unbreak>#1[i]%</unbreak> and DMG dealt increases by <unbreak>#2[i]%</unbreak>, lasting for <unbreak>#3[i]</unbreak> turn(s) and stackable up to <unbreak>#4[i]</unbreak> time(s).\\nIf the wearer is off-field: Causes \"Counter King\" to ignore <unbreak>#5[i]%</unbreak> of the enemy target's DEF when attacking.",
+    "desc": "Grants the wearer the \"Counter\" Bond.\\nWhen combat begins, if the wearer is on-field: After being attacked by an enemy target, their action advances by <unbreak>10%</unbreak> and DMG dealt increases by <unbreak>20%</unbreak>, lasting for <unbreak>1</unbreak> turn(s) and stackable up to <unbreak>10</unbreak> time(s).\\nIf the wearer is off-field: Causes \"Counter King\" to ignore <unbreak>30%</unbreak> of the enemy target's DEF when attacking.",
     "param_list": [
       0.1,
       0.2,
@@ -5511,7 +5511,7 @@
   "355200302": {
     "type": "Equipment",
     "name": "AoE Emblem",
-    "desc": "Grants the wearer the \"AoE ATK\" Bond. After using an attack, for each enemy target hit by this attack, On/Off-Field Strength increases by <unbreak>#1[i]%</unbreak>. This effect can stack up to <unbreak>#2[i]</unbreak> time(s).",
+    "desc": "Grants the wearer the \"AoE ATK\" Bond. After using an attack, for each enemy target hit by this attack, On/Off-Field Strength increases by <unbreak>2%</unbreak>. This effect can stack up to <unbreak>50</unbreak> time(s).",
     "param_list": [
       0.02,
       50
@@ -5543,7 +5543,7 @@
   "355200602": {
     "type": "Equipment",
     "name": "Summon Emblem",
-    "desc": "Grants the wearer the \"Summon\" Bond. For every 1 ally target, DMG dealt by the wearer and their memosprite increases by <unbreak>#1[i]%</unbreak>.",
+    "desc": "Grants the wearer the \"Summon\" Bond. For every 1 ally target, DMG dealt by the wearer and their memosprite increases by <unbreak>8%</unbreak>.",
     "param_list": [
       0.08
     ],
@@ -5576,7 +5576,7 @@
   "355200202": {
     "type": "Equipment",
     "name": "DoT Emblem",
-    "desc": "Grants the wearer the \"DoT\" Bond. After attacking, inflicts \"Freeze\" on the attack target: DEF decreases by <unbreak>#2[i]%</unbreak>, and deals Ice DoT equal to <unbreak>#1[i]%</unbreak> of the wearer's ATK at the start of this unit's turn.",
+    "desc": "Grants the wearer the \"DoT\" Bond. After attacking, inflicts \"Freeze\" on the attack target: DEF decreases by <unbreak>20%</unbreak>, and deals Ice DoT equal to <unbreak>200%</unbreak> of the wearer's ATK at the start of this unit's turn.",
     "param_list": [
       2,
       0.2
@@ -5608,7 +5608,7 @@
   "355200502": {
     "type": "Equipment",
     "name": "Break Emblem",
-    "desc": "Grants the wearer the \"Break\" Bond. Break Effect increases by <unbreak>#1[i]%</unbreak>. When an enemy target is Weakness Broken by the wearer for the first time, they take True DMG equal to <unbreak>#2[i]%</unbreak> of their Max HP.",
+    "desc": "Grants the wearer the \"Break\" Bond. Break Effect increases by <unbreak>100%</unbreak>. When an enemy target is Weakness Broken by the wearer for the first time, they take True DMG equal to <unbreak>8%</unbreak> of their Max HP.",
     "param_list": [
       1,
       0.08
@@ -5639,7 +5639,7 @@
   "355200902": {
     "type": "Equipment",
     "name": "Energy Emblem",
-    "desc": "Grants the wearer the \"Energy\" Bond. After using Ultimate, regenerates Energy for all allies equal to <unbreak>#1[i]%</unbreak> of their respective Max Energy. After this effect is triggered, <unbreak>#2[i]</unbreak> action value must pass before it can be triggered again.",
+    "desc": "Grants the wearer the \"Energy\" Bond. After using Ultimate, regenerates Energy for all allies equal to <unbreak>20%</unbreak> of their respective Max Energy. After this effect is triggered, <unbreak>100</unbreak> action value must pass before it can be triggered again.",
     "param_list": [
       0.2,
       100
@@ -5673,7 +5673,7 @@
   "355200702": {
     "type": "Equipment",
     "name": "Elation Emblem",
-    "desc": "Grants the wearer the \"Elation\" Bond. When entering combat, grants the ally squad <unbreak>#1[i]%</unbreak> Elation.\\nObtains the \"Euphoric Maelstrom\" Elation Skill, which deals Elation DMG equal to <unbreak>#2[i]%</unbreak> of the wearer's stats to all enemies.",
+    "desc": "Grants the wearer the \"Elation\" Bond. When entering combat, grants the ally squad <unbreak>25%</unbreak> Elation.\\nObtains the \"Euphoric Maelstrom\" Elation Skill, which deals Elation DMG equal to <unbreak>100%</unbreak> of the wearer's stats to all enemies.",
     "param_list": [
       0.25,
       1
@@ -5704,7 +5704,7 @@
   "355201102": {
     "type": "Equipment",
     "name": "Defender Emblem",
-    "desc": "Grants the wearer the \"Defender\" Bond. At the start of combat, provides all on-field allies with a Shield equal to <unbreak>#1[i]%</unbreak> of the wearer's DEF. During combat, the wearer gains DMG Amplification equal to this unit's Shield effect \u00d7 <unbreak>#2[f1]%</unbreak>.",
+    "desc": "Grants the wearer the \"Defender\" Bond. At the start of combat, provides all on-field allies with a Shield equal to <unbreak>200%</unbreak> of the wearer's DEF. During combat, the wearer gains DMG Amplification equal to this unit's Shield effect \u00d7 <unbreak>0.2%</unbreak>.",
     "param_list": [
       2,
       0.002
@@ -5733,7 +5733,7 @@
   "355201002": {
     "type": "Equipment",
     "name": "Healing Emblem",
-    "desc": "Grants the wearer the \"Heal\" Bond. When taking action, restores HP for all on-field allies by an amount equal to <unbreak>#1[i]%</unbreak> of the wearer's Max HP.",
+    "desc": "Grants the wearer the \"Heal\" Bond. When taking action, restores HP for all on-field allies by an amount equal to <unbreak>10%</unbreak> of the wearer's Max HP.",
     "param_list": [
       0.1
     ],
@@ -5760,7 +5760,7 @@
   "350110": {
     "type": "Consumable",
     "name": "Astropolis Privilege Card",
-    "desc": "Drag onto a piece of advanced equipment to use it, turning it into the corresponding privileged equipment. It initially has a set number of uses.\\nGrants 1 additional use for every <unbreak>#2[i]</unbreak> Store refresh(es).\\n<color=#b4b4b4><i>\"Sorry, having privileges really means you can do whatever you want.\"</i></color>",
+    "desc": "Drag onto a piece of advanced equipment to use it, turning it into the corresponding privileged equipment. It initially has a set number of uses.\\nGrants 1 additional use for every <unbreak>15</unbreak> Store refresh(es).\\n<color=#b4b4b4><i>\"Sorry, having privileges really means you can do whatever you want.\"</i></color>",
     "param_list": [
       1,
       15
@@ -5786,7 +5786,7 @@
   "47030103": {
     "type": "Equipment",
     "name": "Electromagnetic Catapult",
-    "desc": "At the start of the battle, the wearer's action advances by <unbreak>#3[i]%</unbreak>.",
+    "desc": "At the start of the battle, the wearer's action advances by <unbreak>100%</unbreak>.",
     "param_list": [
       0.2,
       0.3,
@@ -5830,7 +5830,7 @@
   "47030105": {
     "type": "Equipment",
     "name": "Anti-Spiral Step",
-    "desc": "Each time the wearer uses a Basic ATK or Skill, DMG Amplification increases by <unbreak>#4[i]%</unbreak>. This effect is stackable.",
+    "desc": "Each time the wearer uses a Basic ATK or Skill, DMG Amplification increases by <unbreak>5%</unbreak>. This effect is stackable.",
     "param_list": [
       0.1,
       0.1,
@@ -5877,7 +5877,7 @@
   "47030106": {
     "type": "Equipment",
     "name": "Meteor Wings",
-    "desc": "Increases all allies' SPD Amplification by <unbreak>#3[i]%</unbreak>. After the wearer uses their Ultimate, recovers <unbreak>#4[i]</unbreak> Skill Point(s).",
+    "desc": "Increases all allies' SPD Amplification by <unbreak>15%</unbreak>. After the wearer uses their Ultimate, recovers <unbreak>1</unbreak> Skill Point(s).",
     "param_list": [
       0.15,
       0.1,
@@ -5918,7 +5918,7 @@
   "47030202": {
     "type": "Equipment",
     "name": "Starcleaver Blade",
-    "desc": "Greatly increases On-Field Strength. DMG dealt by the wearer becomes <unbreak>#2[i]%</unbreak> of the original DMG.\\n\\n<color=#b4b4b4><i>\"A blade this big has a thirst that only battle can quench.\"</i></color>",
+    "desc": "Greatly increases On-Field Strength. DMG dealt by the wearer becomes <unbreak>115%</unbreak> of the original DMG.\\n\\n<color=#b4b4b4><i>\"A blade this big has a thirst that only battle can quench.\"</i></color>",
     "param_list": [
       0.6,
       1.15
@@ -5952,7 +5952,7 @@
   "47030205": {
     "type": "Equipment",
     "name": "Bloodthirsty",
-    "desc": "After the wearer defeats an enemy, gains <unbreak>#6[i]</unbreak> stack(s) of \"Red Eye\": DMG Amplification increases by <unbreak>#3[i]%</unbreak> and HP Amplification increases by <unbreak>#4[i]%</unbreak>. In each battle, starts with <unbreak>#5[i]</unbreak> stack(s) of \"Red Eye.\"",
+    "desc": "After the wearer defeats an enemy, gains <unbreak>1</unbreak> stack(s) of \"Red Eye\": DMG Amplification increases by <unbreak>8%</unbreak> and HP Amplification increases by <unbreak>4%</unbreak>. In each battle, starts with <unbreak>3</unbreak> stack(s) of \"Red Eye.\"",
     "param_list": [
       0.3,
       0.1,
@@ -5995,7 +5995,7 @@
   "47030207": {
     "type": "Equipment",
     "name": "Momentum Edge",
-    "desc": "At the start of the wearer's turn, recovers <unbreak>#4[i]</unbreak> Skill Point(s). For every 1 Skill Point consumed by the wearer, DMG Amplification increases by <unbreak>#3[i]%</unbreak>.",
+    "desc": "At the start of the wearer's turn, recovers <unbreak>2</unbreak> Skill Point(s). For every 1 Skill Point consumed by the wearer, DMG Amplification increases by <unbreak>2%</unbreak>.",
     "param_list": [
       0.4,
       0.25,
@@ -6032,7 +6032,7 @@
   "47030208": {
     "type": "Equipment",
     "name": "Codex of Combat",
-    "desc": "The wearer gains <unbreak>#3[i]%</unbreak> SPD Amplification and <unbreak>#4[i]%</unbreak> DMG Amplification. When the wearer is 2/3-star or higher, these amplifications respectively increase to <unbreak>#5[i]</unbreak>/<unbreak>#6[i]</unbreak> times their original values.\\n\\n<color=#b4b4b4><i>\"Battle wears a person down, yet it also polishes them.\"</i></color>",
+    "desc": "The wearer gains <unbreak>7%</unbreak> SPD Amplification and <unbreak>7%</unbreak> DMG Amplification. When the wearer is 2/3-star or higher, these amplifications respectively increase to <unbreak>3</unbreak>/<unbreak>6</unbreak> times their original values.\\n\\n<color=#b4b4b4><i>\"Battle wears a person down, yet it also polishes them.\"</i></color>",
     "param_list": [
       0.2,
       20,
@@ -6080,7 +6080,7 @@
   "47030303": {
     "type": "Equipment",
     "name": "Orbital Railgun",
-    "desc": "Greatly increases Off-Field Strength. DMG dealt by the wearer is <unbreak>#2[i]%</unbreak> of the original DMG.\\n\\n<color=#b4b4b4><i>\"Took out an archer of the Antimatter Legion from <unbreak>800</unbreak> Light-Years away.\"</i></color>",
+    "desc": "Greatly increases Off-Field Strength. DMG dealt by the wearer is <unbreak>115%</unbreak> of the original DMG.\\n\\n<color=#b4b4b4><i>\"Took out an archer of the Antimatter Legion from <unbreak>800</unbreak> Light-Years away.\"</i></color>",
     "param_list": [
       0.6,
       1.15
@@ -6114,7 +6114,7 @@
   "47030306": {
     "type": "Equipment",
     "name": "Uncalled Mask",
-    "desc": "The wearer gains bonuses based on their Path:\\nRemembrance: The On/Off-Field Strength of the wearer and their memosprite increases by <unbreak>#3[i]%</unbreak>.\\nElation: Elation increases by <unbreak>#4[i]%</unbreak> and Elation DMG Amplification increases by <unbreak>#5[i]%</unbreak>.\\nOthers: <unbreak>#6[i]%</unbreak> DMG Mitigation.\\n(Unique Equipment)",
+    "desc": "The wearer gains bonuses based on their Path:\\nRemembrance: The On/Off-Field Strength of the wearer and their memosprite increases by <unbreak>80%</unbreak>.\\nElation: Elation increases by <unbreak>60%</unbreak> and Elation DMG Amplification increases by <unbreak>40%</unbreak>.\\nOthers: <unbreak>35%</unbreak> DMG Mitigation.\\n(Unique Equipment)",
     "param_list": [
       0.2,
       0.1,
@@ -6160,7 +6160,7 @@
   "47030307": {
     "type": "Equipment",
     "name": "Decapitation Operation",
-    "desc": "The wearer's DMG Amplification increases by <unbreak>#3[i]%</unbreak>, and they gain an additional <unbreak>#4[i]%</unbreak> in Encounter and Boss Nodes.",
+    "desc": "The wearer's DMG Amplification increases by <unbreak>30%</unbreak>, and they gain an additional <unbreak>30%</unbreak> in Encounter and Boss Nodes.",
     "param_list": [
       0.2,
       0.25,
@@ -6212,7 +6212,7 @@
   "47030406": {
     "type": "Equipment",
     "name": "Colossal Imagenated Armor",
-    "desc": "After the wearer is attacked by an enemy target or consumes HP, gains <unbreak>#3[i]%</unbreak> On/Off-Field Strength. This effect is stackable and can only be triggered 1 time per action.",
+    "desc": "After the wearer is attacked by an enemy target or consumes HP, gains <unbreak>6%</unbreak> On/Off-Field Strength. This effect is stackable and can only be triggered 1 time per action.",
     "param_list": [
       0.2,
       0.1,
@@ -6251,7 +6251,7 @@
   "47030408": {
     "type": "Equipment",
     "name": "Pun Generator",
-    "desc": "Every time the wearer uses their Ultimate, increases the wearer's Lucky Strike Rate by <unbreak>#3[i]%</unbreak>. After increasing <unbreak>#5[i]</unbreak> time(s), subsequent uses instead increase Lucky Strike DMG by <unbreak>#4[i]%</unbreak>.",
+    "desc": "Every time the wearer uses their Ultimate, increases the wearer's Lucky Strike Rate by <unbreak>10%</unbreak>. After increasing <unbreak>5</unbreak> time(s), subsequent uses instead increase Lucky Strike DMG by <unbreak>8%</unbreak>.",
     "param_list": [
       0.1,
       60,
@@ -6335,7 +6335,7 @@
   "47040103": {
     "type": "Equipment",
     "name": "Electromagnetic Catapult: Privilege",
-    "desc": "At the start of the battle, the wearer's action advances by <unbreak>#3[i]%</unbreak>.",
+    "desc": "At the start of the battle, the wearer's action advances by <unbreak>100%</unbreak>.",
     "param_list": [
       0.4,
       0.6,
@@ -6377,7 +6377,7 @@
   "47040105": {
     "type": "Equipment",
     "name": "Anti-Spiral Step: Privilege",
-    "desc": "Each time the wearer uses a Basic ATK or Skill, DMG Amplification increases by <unbreak>#4[i]%</unbreak>. This effect is stackable.",
+    "desc": "Each time the wearer uses a Basic ATK or Skill, DMG Amplification increases by <unbreak>10%</unbreak>. This effect is stackable.",
     "param_list": [
       0.2,
       0.2,
@@ -6421,7 +6421,7 @@
   "47040106": {
     "type": "Equipment",
     "name": "Meteor Wings: Privilege",
-    "desc": "Increases all allies' SPD Amplification by <unbreak>#3[i]%</unbreak>. After the wearer uses their Ultimate, recovers <unbreak>#4[i]</unbreak> Skill Point(s).",
+    "desc": "Increases all allies' SPD Amplification by <unbreak>30%</unbreak>. After the wearer uses their Ultimate, recovers <unbreak>1</unbreak> Skill Point(s).",
     "param_list": [
       0.3,
       0.2,
@@ -6459,7 +6459,7 @@
   "47040202": {
     "type": "Equipment",
     "name": "Starcleaver Blade: Privilege",
-    "desc": "Greatly increases On-Field Strength. DMG dealt by the wearer becomes <unbreak>#2[i]%</unbreak> of the original DMG.\\n\\n<color=#b4b4b4><i>\"A blade this big has a thirst that only battle can quench.\"</i></color>",
+    "desc": "Greatly increases On-Field Strength. DMG dealt by the wearer becomes <unbreak>130%</unbreak> of the original DMG.\\n\\n<color=#b4b4b4><i>\"A blade this big has a thirst that only battle can quench.\"</i></color>",
     "param_list": [
       1.2,
       1.3
@@ -6490,7 +6490,7 @@
   "47040205": {
     "type": "Equipment",
     "name": "Bloodthirsty: Privilege",
-    "desc": "After the wearer defeats an enemy, gains <unbreak>#6[i]</unbreak> stack(s) of \"Red Eye\": DMG Amplification increases by <unbreak>#3[i]%</unbreak> and HP Amplification increases by <unbreak>#4[i]%</unbreak>. In each battle, starts with <unbreak>#5[i]</unbreak> stack(s) of \"Red Eye.\"",
+    "desc": "After the wearer defeats an enemy, gains <unbreak>1</unbreak> stack(s) of \"Red Eye\": DMG Amplification increases by <unbreak>16%</unbreak> and HP Amplification increases by <unbreak>8%</unbreak>. In each battle, starts with <unbreak>3</unbreak> stack(s) of \"Red Eye.\"",
     "param_list": [
       0.6,
       0.2,
@@ -6530,7 +6530,7 @@
   "47040207": {
     "type": "Equipment",
     "name": "Momentum Edge: Privilege",
-    "desc": "At the start of the wearer's turn, recovers <unbreak>#4[i]</unbreak> Skill Point(s). For every 1 Skill Point consumed by the wearer, DMG Amplification increases by <unbreak>#3[i]%</unbreak>.",
+    "desc": "At the start of the wearer's turn, recovers <unbreak>3</unbreak> Skill Point(s). For every 1 Skill Point consumed by the wearer, DMG Amplification increases by <unbreak>4%</unbreak>.",
     "param_list": [
       0.8,
       0.5,
@@ -6564,7 +6564,7 @@
   "47040208": {
     "type": "Equipment",
     "name": "Codex of Combat: Privilege",
-    "desc": "The wearer gains <unbreak>#3[i]%</unbreak> SPD Amplification and <unbreak>#4[i]%</unbreak> DMG Amplification. When the wearer is 2/3-star or higher, these amplifications respectively increase to <unbreak>#5[i]</unbreak>/<unbreak>#6[i]</unbreak> times their original values.\\n\\n<color=#b4b4b4><i>\"Battle wears a person down, yet it also polishes them.\"</i></color>",
+    "desc": "The wearer gains <unbreak>14%</unbreak> SPD Amplification and <unbreak>14%</unbreak> DMG Amplification. When the wearer is 2/3-star or higher, these amplifications respectively increase to <unbreak>3</unbreak>/<unbreak>6</unbreak> times their original values.\\n\\n<color=#b4b4b4><i>\"Battle wears a person down, yet it also polishes them.\"</i></color>",
     "param_list": [
       0.4,
       40,
@@ -6609,7 +6609,7 @@
   "47040303": {
     "type": "Equipment",
     "name": "Orbital Railgun: Privilege",
-    "desc": "Greatly increases Off-Field Strength. DMG dealt by the wearer is <unbreak>#2[i]%</unbreak> of the original DMG.\\n\\n<color=#b4b4b4><i>\"Took out an archer of the Antimatter Legion from <unbreak>800</unbreak> Light-Years away.\"</i></color>",
+    "desc": "Greatly increases Off-Field Strength. DMG dealt by the wearer is <unbreak>130%</unbreak> of the original DMG.\\n\\n<color=#b4b4b4><i>\"Took out an archer of the Antimatter Legion from <unbreak>800</unbreak> Light-Years away.\"</i></color>",
     "param_list": [
       1.2,
       1.3
@@ -6640,7 +6640,7 @@
   "47040306": {
     "type": "Equipment",
     "name": "Uncalled Mask: Privilege",
-    "desc": "The wearer gains bonuses based on their Path:\\nRemembrance: The On/Off-Field Strength of the wearer and their memosprite increases by <unbreak>#3[i]%</unbreak>.\\nElation: Elation increases by <unbreak>#4[i]%</unbreak> and Elation DMG Amplification increases by <unbreak>#5[i]%</unbreak>.\\nOthers: <unbreak>#6[i]%</unbreak> DMG Mitigation.\\n(Unique Equipment)",
+    "desc": "The wearer gains bonuses based on their Path:\\nRemembrance: The On/Off-Field Strength of the wearer and their memosprite increases by <unbreak>160%</unbreak>.\\nElation: Elation increases by <unbreak>120%</unbreak> and Elation DMG Amplification increases by <unbreak>80%</unbreak>.\\nOthers: <unbreak>60%</unbreak> DMG Mitigation.\\n(Unique Equipment)",
     "param_list": [
       0.4,
       0.2,
@@ -6684,7 +6684,7 @@
   "47040307": {
     "type": "Equipment",
     "name": "Decapitation Operation: Privilege",
-    "desc": "The wearer's DMG Amplification increases by <unbreak>#3[i]%</unbreak>, and they gain an additional <unbreak>#4[i]%</unbreak> in Encounter and Boss Nodes.",
+    "desc": "The wearer's DMG Amplification increases by <unbreak>60%</unbreak>, and they gain an additional <unbreak>60%</unbreak> in Encounter and Boss Nodes.",
     "param_list": [
       0.4,
       0.5,
@@ -6733,7 +6733,7 @@
   "47040406": {
     "type": "Equipment",
     "name": "Colossal Imagenated Armor: Privilege",
-    "desc": "After the wearer is attacked by an enemy target or consumes HP, gains <unbreak>#3[i]%</unbreak> On/Off-Field Strength. This effect is stackable and can only be triggered 1 time per action.",
+    "desc": "After the wearer is attacked by an enemy target or consumes HP, gains <unbreak>12%</unbreak> On/Off-Field Strength. This effect is stackable and can only be triggered 1 time per action.",
     "param_list": [
       0.4,
       0.2,
@@ -6771,7 +6771,7 @@
   "47040408": {
     "type": "Equipment",
     "name": "Pun Generator: Privilege",
-    "desc": "Every time the wearer uses their Ultimate, increases the wearer's Lucky Strike Rate by <unbreak>#3[i]%</unbreak>. After increasing <unbreak>#5[i]</unbreak> time(s), subsequent uses instead increase Lucky Strike DMG by <unbreak>#4[i]%</unbreak>.",
+    "desc": "Every time the wearer uses their Ultimate, increases the wearer's Lucky Strike Rate by <unbreak>20%</unbreak>. After increasing <unbreak>5</unbreak> time(s), subsequent uses instead increase Lucky Strike DMG by <unbreak>16%</unbreak>.",
     "param_list": [
       0.2,
       120,
@@ -6810,7 +6810,7 @@
   "353001": {
     "type": "Equipment",
     "name": "Component: Starcleaver Blade",
-    "desc": "Greatly increases On-Field Strength. DMG dealt by the wearer becomes <unbreak>#2[i]%</unbreak> of the original DMG.\\n\\n<color=#b4b4b4><i>\"A blade this big has a thirst that only battle can quench.\"</i></color>",
+    "desc": "Greatly increases On-Field Strength. DMG dealt by the wearer becomes <unbreak>115%</unbreak> of the original DMG.\\n\\n<color=#b4b4b4><i>\"A blade this big has a thirst that only battle can quench.\"</i></color>",
     "param_list": [
       0.6,
       1.15
@@ -6833,7 +6833,7 @@
   "353002": {
     "type": "Equipment",
     "name": "Component: Orbital Railgun",
-    "desc": "Greatly increases Off-Field Strength. DMG dealt by the wearer is <unbreak>#2[i]%</unbreak> of the original DMG.\\n\\n<color=#b4b4b4><i>\"Took out an archer of the Antimatter Legion from <unbreak>800</unbreak> Light-Years away.\"</i></color>",
+    "desc": "Greatly increases Off-Field Strength. DMG dealt by the wearer is <unbreak>115%</unbreak> of the original DMG.\\n\\n<color=#b4b4b4><i>\"Took out an archer of the Antimatter Legion from <unbreak>800</unbreak> Light-Years away.\"</i></color>",
     "param_list": [
       0.6,
       1.15
@@ -6856,7 +6856,7 @@
   "353003": {
     "type": "Equipment",
     "name": "Component: Anti-Grav Boots",
-    "desc": "At the start of each of the wearer's turns, SPD Amplification increases by <unbreak>#2[i]%</unbreak>. This effect is stackable.",
+    "desc": "At the start of each of the wearer's turns, SPD Amplification increases by <unbreak>12%</unbreak>. This effect is stackable.",
     "param_list": [
       0.25,
       0.12
@@ -6909,7 +6909,7 @@
   "99989": {
     "type": "Forge",
     "name": "Aha Basic Weapon Box",
-    "desc": "{LAYOUT_MOBILE#Tap}{LAYOUT_CONTROLLER#Press}{LAYOUT_KEYBOARD#Click} to open an Aha Basic Weapon Box and select one of four pieces of Aha basic equipment to obtain.\\nThis item will disappear after use.",
+    "desc": "Click to open an Aha Basic Weapon Box and select one of four pieces of Aha basic equipment to obtain.\\nThis item will disappear after use.",
     "param_list": [
       1
     ],
@@ -6921,7 +6921,7 @@
   "47030108": {
     "type": "Equipment",
     "name": "Starfaring Boots",
-    "desc": "Greatly increases SPD Amplification. At the start of each of the wearer's turns, regenerates a fixed amount of Energy equal to <unbreak>#3[i]%</unbreak> of Max Energy. (Unique)",
+    "desc": "Greatly increases SPD Amplification. At the start of each of the wearer's turns, regenerates a fixed amount of Energy equal to <unbreak>10%</unbreak> of Max Energy. (Unique)",
     "param_list": [
       0.6,
       30,
@@ -6961,7 +6961,7 @@
   "47040108": {
     "type": "Equipment",
     "name": "Starfaring Boots: Privilege",
-    "desc": "Greatly increases SPD Amplification. At the start of each of the wearer's turns, regenerates a fixed amount of Energy equal to <unbreak>#3[i]%</unbreak> of Max Energy. (Unique)",
+    "desc": "Greatly increases SPD Amplification. At the start of each of the wearer's turns, regenerates a fixed amount of Energy equal to <unbreak>20%</unbreak> of Max Energy. (Unique)",
     "param_list": [
       1.2,
       60,
@@ -7022,7 +7022,7 @@
   "353101": {
     "type": "Equipment",
     "name": "Braised Meatballs",
-    "desc": "After the wearer is attacked or consumes HP, this equipment provides an additional <unbreak>#2[i]</unbreak> permanent Max HP. This can take effect at most <unbreak>#4[i]</unbreak> times per battle.\\nThe wearer's Basic ATK/Skill DMG Amplification increases by <unbreak>#3[i]%</unbreak> \u00d7 \"Restaurant Star Rating.\"\\n\\n<textswitch cond=traitlayer param=101202,4 type=graytohighlight>(4) The Grand Restaurant: Permanent Growth HP is doubled, and the currently obtained Growth value is also doubled.</textswitch>\\n\\n\"Restaurant Star Rating\": <variable name=Trait101202_SavedValue03 format=i>",
+    "desc": "After the wearer is attacked or consumes HP, this equipment provides an additional <unbreak>5</unbreak> permanent Max HP. This can take effect at most <unbreak>20</unbreak> times per battle.\\nThe wearer's Basic ATK/Skill DMG Amplification increases by <unbreak>8%</unbreak> \u00d7 \"Restaurant Star Rating.\"\\n\\n\\n\\n\"Restaurant Star Rating\": x",
     "param_list": [
       0.2,
       5,
@@ -7050,7 +7050,7 @@
   "353102": {
     "type": "Equipment",
     "name": "Butterfly Pea Cake",
-    "desc": "The wearer and their memosprite gain <unbreak>#2[i]%</unbreak> + \"Restaurant Star Rating\" \u00d7 <unbreak>#3[i]%</unbreak> DMG Amplification. After defeating an enemy target, restores HP for on-field allies equal to <unbreak>#4[i]%</unbreak> of this unit's Max HP.\\n\\n<textswitch cond=traitlayer param=101202,4 type=graytohighlight>(4) The Grand Restaurant: Additional <unbreak>#5[i]%</unbreak> DMG Amplification and <unbreak>#6[i]%</unbreak> of Max HP restoration.</textswitch>\\n\\n\"Restaurant Star Rating\": <variable name=Trait101202_SavedValue03 format=i>",
+    "desc": "The wearer and their memosprite gain <unbreak>20%</unbreak> + \"Restaurant Star Rating\" \u00d7 <unbreak>6%</unbreak> DMG Amplification. After defeating an enemy target, restores HP for on-field allies equal to <unbreak>25%</unbreak> of this unit's Max HP.\\n\\n\\n\\n\"Restaurant Star Rating\": x",
     "param_list": [
       0.2,
       0.2,
@@ -7084,7 +7084,7 @@
   "353103": {
     "type": "Equipment",
     "name": "Maze Roasted Sweet Potato",
-    "desc": "When entering a new Node, take 1 bite of sweet potato to gain <unbreak>#2[i]</unbreak> Experience and restore <unbreak>#3[i]</unbreak> squad HP. Can take up to <unbreak>#4[i]</unbreak> bite(s), resetting when entering a Reward Node.\\nIn combat, when the wearer and their memosprite use an ability on an ally target, the target gains a DMG Amplification of <unbreak>#5[i]%</unbreak> + <unbreak>#6[i]%</unbreak> \u00d7 \"Restaurant Star Rating,\" lasting for <unbreak>#9[i]</unbreak> turn(s).\\n\\n<textswitch cond=traitlayer param=101202,4 type=graytohighlight>(4) The Grand Restaurant: Gain <unbreak>#7[i]</unbreak> Experience and restore <unbreak>#8[i]</unbreak> squad HP instead, and the sweet potato can be eaten endlessly!</textswitch>\\n\\n\"Restaurant Star Rating\": <variable name=Trait101202_SavedValue03 format=i>",
+    "desc": "When entering a new Node, take 1 bite of sweet potato to gain <unbreak>2</unbreak> Experience and restore <unbreak>2</unbreak> squad HP. Can take up to <unbreak>3</unbreak> bite(s), resetting when entering a Reward Node.\\nIn combat, when the wearer and their memosprite use an ability on an ally target, the target gains a DMG Amplification of <unbreak>20%</unbreak> + <unbreak>4%</unbreak> \u00d7 \"Restaurant Star Rating,\" lasting for <unbreak>3</unbreak> turn(s).\\n\\n\\n\\n\"Restaurant Star Rating\": x",
     "param_list": [
       0.2,
       2,
@@ -7117,7 +7117,7 @@
   "353104": {
     "type": "Equipment",
     "name": "World-Saving Braised Noodles",
-    "desc": "When the wearer is on-field, they gain <unbreak>#2[i]%</unbreak> + \"Restaurant Star Rating\" \u00d7 <unbreak>#3[i]%</unbreak> On-Field Strength.\\nWhen the wearer is off-field, they provide the ally squad with <unbreak>#4[i]%</unbreak> + \"Restaurant Star Rating\" \u00d7 <unbreak>#5[i]%</unbreak> DMG Amplification.\\n\\n<textswitch cond=traitlayer param=101202,4 type=graytohighlight>(4) The Grand Restaurant: The equipment effect is multiplied by an amount equal to the wearer's cost.</textswitch>\\n\\n\"Restaurant Star Rating\": <variable name=Trait101202_SavedValue03 format=i>",
+    "desc": "When the wearer is on-field, they gain <unbreak>20%</unbreak> + \"Restaurant Star Rating\" \u00d7 <unbreak>6%</unbreak> On-Field Strength.\\nWhen the wearer is off-field, they provide the ally squad with <unbreak>8%</unbreak> + \"Restaurant Star Rating\" \u00d7 <unbreak>2%</unbreak> DMG Amplification.\\n\\n\\n\\n\"Restaurant Star Rating\": x",
     "param_list": [
       0.2,
       0.2,
@@ -7146,7 +7146,7 @@
   "353105": {
     "type": "Equipment",
     "name": "Celebrity SoulGlad",
-    "desc": "The wearer gains <unbreak>#2[i]%</unbreak> + <unbreak>#3[i]%</unbreak> \u00d7 \"Restaurant Star Rating\" of DMG Amplification.\\nIf the wearer is a 1/2-Cost character, they have a <unbreak>#4[i]%</unbreak> chance to obtain a 1-star copy of this unit when entering a new Node.\\n\\n<textswitch cond=traitlayer param=101202,4 type=graytohighlight>(4) The Grand Restaurant: If the wearer is a 3-star character, they gain <unbreak>#5[i]%</unbreak> DMG Amplification.</textswitch>\\n\\n\"Restaurant Star Rating\": <variable name=Trait101202_SavedValue03 format=i>",
+    "desc": "The wearer gains <unbreak>20%</unbreak> + <unbreak>6%</unbreak> \u00d7 \"Restaurant Star Rating\" of DMG Amplification.\\nIf the wearer is a 1/2-Cost character, they have a <unbreak>50%</unbreak> chance to obtain a 1-star copy of this unit when entering a new Node.\\n\\n\\n\\n\"Restaurant Star Rating\": x",
     "param_list": [
       0.2,
       0.2,
@@ -7175,7 +7175,7 @@
   "353106": {
     "type": "Equipment",
     "name": "Party Combo",
-    "desc": "The wearer gains <unbreak>#2[i]%</unbreak> Lucky Strike Rate, and the ally squad gains <unbreak>#3[f1]%</unbreak> \u00d7 \"Restaurant Star Rating\" of Lucky Strike Rate.\\n\\n<textswitch cond=traitlayer param=101202,4 type=graytohighlight>(4) The Grand Restaurant: Ally characters of Bonds with 4 or more characters activated gain <unbreak>#4[i]%</unbreak> Lucky Strike DMG.</textswitch>\\n\\n\"Restaurant Star Rating\": <variable name=Trait101202_SavedValue03 format=i>",
+    "desc": "The wearer gains <unbreak>20%</unbreak> Lucky Strike Rate, and the ally squad gains <unbreak>2.5%</unbreak> \u00d7 \"Restaurant Star Rating\" of Lucky Strike Rate.\\n\\n\\n\\n\"Restaurant Star Rating\": x",
     "param_list": [
       0.2,
       0.2,
@@ -7206,7 +7206,7 @@
   "47030101": {
     "type": "Equipment",
     "name": "Anti-Grav Boots",
-    "desc": "At the start of each of the wearer's turns, SPD Amplification increases by <unbreak>#2[i]%</unbreak>. This effect is stackable.",
+    "desc": "At the start of each of the wearer's turns, SPD Amplification increases by <unbreak>12%</unbreak>. This effect is stackable.",
     "param_list": [
       0.25,
       0.12
@@ -7239,7 +7239,7 @@
   "47030102": {
     "type": "Equipment",
     "name": "Firestorm Surge",
-    "desc": "After each attack by the wearer, their on-field/off-field strength increases by <unbreak>#3[i]%</unbreak>. This effect is stackable.",
+    "desc": "After each attack by the wearer, their on-field/off-field strength increases by <unbreak>6%</unbreak>. This effect is stackable.",
     "param_list": [
       0.1,
       0.25,
@@ -7284,7 +7284,7 @@
   "47030508": {
     "type": "Equipment",
     "name": "Caloric Overload",
-    "desc": "When ally squad takes action, restore HP equal to <unbreak>#3[i]%</unbreak> of the wearer's Max HP. After the wearer uses Ultimate, regenerate <unbreak>#4[i]</unbreak> Energy. (Unique)",
+    "desc": "When ally squad takes action, restore HP equal to <unbreak>12%</unbreak> of the wearer's Max HP. After the wearer uses Ultimate, regenerate <unbreak>10</unbreak> Energy. (Unique)",
     "param_list": [
       0.15,
       20,
@@ -7325,7 +7325,7 @@
   "47040101": {
     "type": "Equipment",
     "name": "Anti-Grav Boots: Privilege",
-    "desc": "At the start of each of the wearer's turns, SPD Amplification increases by <unbreak>#2[i]%</unbreak>. This effect is stackable.",
+    "desc": "At the start of each of the wearer's turns, SPD Amplification increases by <unbreak>24%</unbreak>. This effect is stackable.",
     "param_list": [
       0.5,
       0.24,
@@ -7360,7 +7360,7 @@
   "47040102": {
     "type": "Equipment",
     "name": "Firestorm Surge: Privilege",
-    "desc": "After each attack by the wearer, their on-field/off-field strength increases by <unbreak>#3[i]%</unbreak>. This effect is stackable.",
+    "desc": "After each attack by the wearer, their on-field/off-field strength increases by <unbreak>12%</unbreak>. This effect is stackable.",
     "param_list": [
       0.2,
       0.5,
@@ -7406,7 +7406,7 @@
   "47040508": {
     "type": "Equipment",
     "name": "Caloric Overload: Privilege",
-    "desc": "When ally squad takes action, restore HP equal to <unbreak>#3[i]%</unbreak> of the wearer's Max HP. After the wearer uses Ultimate, regenerate <unbreak>#4[i]</unbreak> Energy. (Unique)",
+    "desc": "When ally squad takes action, restore HP equal to <unbreak>24%</unbreak> of the wearer's Max HP. After the wearer uses Ultimate, regenerate <unbreak>20</unbreak> Energy. (Unique)",
     "param_list": [
       0.3,
       40,
@@ -7447,7 +7447,7 @@
   "353004": {
     "type": "Equipment",
     "name": "Skill Point Ticket",
-    "desc": "When consuming Skill Points, this character randomly gains one of the following effects:\\n1. Gains a <unbreak>#1[i]%</unbreak> Basic ATK/Skill DMG Amplification, lasting until the start of their next turn.\\n2. Gains a <unbreak>#2[i]%</unbreak> Basic ATK/Skill DMG Amplification, lasting until the start of their next turn.\\n3. Recovers <unbreak>#7[i]</unbreak> Skill Point(s) and gains 1 extra turn.\\n4. Gains 1 Gold Coin.",
+    "desc": "When consuming Skill Points, this character randomly gains one of the following effects:\\n1. Gains a <unbreak>8%</unbreak> Basic ATK/Skill DMG Amplification, lasting until the start of their next turn.\\n2. Gains a <unbreak>20%</unbreak> Basic ATK/Skill DMG Amplification, lasting until the start of their next turn.\\n3. Recovers <unbreak>2</unbreak> Skill Point(s) and gains 1 extra turn.\\n4. Gains 1 Gold Coin.",
     "param_list": [
       0.08,
       0.2,
@@ -7469,7 +7469,7 @@
   "353005": {
     "type": "Equipment",
     "name": "Imploding Singularity",
-    "desc": "Provides a massive stat boost. After achieving a Perfect Clear in combat, increases the stat bonus by <unbreak>#7[i]%</unbreak>. After failing in combat, reduces the stat bonus by <unbreak>#8[i]%</unbreak>.",
+    "desc": "Provides a massive stat boost. After achieving a Perfect Clear in combat, increases the stat bonus by <unbreak>2%</unbreak>. After failing in combat, reduces the stat bonus by <unbreak>5%</unbreak>.",
     "param_list": [
       0.1,
       0.1,
@@ -7492,7 +7492,7 @@
   "353201": {
     "type": "Equipment",
     "name": "Overload Energy Module",
-    "desc": "Can only be equipped by King Pom-Pom. The proportion of the DMG record used to deal True DMG increases by <unbreak>#2[i]%</unbreak>, and regenerates <unbreak>#3[i]</unbreak> Energy after taking action.\\nUpon entering a new Node, gain <unbreak>#4[i]</unbreak>/<unbreak>#5[i]</unbreak>/<unbreak>#6[i]</unbreak> \"Trailblaze Power\" based on the star rating of \"King Pom-Pom.\"",
+    "desc": "Can only be equipped by King Pom-Pom. The proportion of the DMG record used to deal True DMG increases by <unbreak>20%</unbreak>, and regenerates <unbreak>10</unbreak> Energy after taking action.\\nUpon entering a new Node, gain <unbreak>10</unbreak>/<unbreak>20</unbreak>/<unbreak>100</unbreak> \"Trailblaze Power\" based on the star rating of \"King Pom-Pom.\"",
     "param_list": [
       0.2,
       0.2,
@@ -7546,7 +7546,7 @@
   "353203": {
     "type": "Equipment",
     "name": "Navigator's Banner",
-    "desc": "The wearer gains <unbreak>#2[i]%</unbreak> Skill/Ultimate DMG Amplification. After using a Skill, the wearer's Ultimate DMG Amplification increases by <unbreak>#3[i]%</unbreak>, stacking up to <unbreak>#4[i]</unbreak> time(s). This effect resets after using an Ultimate.",
+    "desc": "The wearer gains <unbreak>30%</unbreak> Skill/Ultimate DMG Amplification. After using a Skill, the wearer's Ultimate DMG Amplification increases by <unbreak>10%</unbreak>, stacking up to <unbreak>6</unbreak> time(s). This effect resets after using an Ultimate.",
     "param_list": [
       0.2,
       0.3,
@@ -7574,7 +7574,7 @@
   "353204": {
     "type": "Equipment",
     "name": "Cloud-Piercer Thunder",
-    "desc": "The wearer gains <unbreak>#2[i]%</unbreak> Basic ATK DMG Amplification. For every 1 Skill Point consumed, the next Basic ATK additionally deals <unbreak>#3[i]%</unbreak> Lucky Strike DMG, up to a maximum of <unbreak>#4[i]%</unbreak>.",
+    "desc": "The wearer gains <unbreak>30%</unbreak> Basic ATK DMG Amplification. For every 1 Skill Point consumed, the next Basic ATK additionally deals <unbreak>10%</unbreak> Lucky Strike DMG, up to a maximum of <unbreak>30%</unbreak>.",
     "param_list": [
       0.2,
       0.3,
@@ -7602,7 +7602,7 @@
   "353205": {
     "type": "Equipment",
     "name": "Nameless Proof",
-    "desc": "Greatly increases On/Off-Field Strength. The wearer's attacks can \"Execute\" enemy targets whose HP percentage is lower than <unbreak>#2[i]%</unbreak>.",
+    "desc": "Greatly increases On/Off-Field Strength. The wearer's attacks can \"Execute\" enemy targets whose HP percentage is lower than <unbreak>12%</unbreak>.",
     "param_list": [
       0.5,
       0.12
@@ -7636,7 +7636,7 @@
   "353206": {
     "type": "Equipment",
     "name": "Trailblaze's Whistle",
-    "desc": "After the wearer uses their Ultimate, summons the \"Astral Express\" to strike all enemy targets, dealing DMG based on the current Express level.\\n\"Light Rail\": Increases the ally squad's On/Off-Field Strength by <unbreak>#3[i]%</unbreak>.\\nActivates the \"Light Rail\" mechanic: Provides 1 stack of \"Light Rail\" after an Express collision. Increases the max stack limit of \"Light Rail\" by <unbreak>#2[i]</unbreak>. This limit can stack with effects of the same type.",
+    "desc": "After the wearer uses their Ultimate, summons the \"Astral Express\" to strike all enemy targets, dealing DMG based on the current Express level.\\n\"Light Rail\": Increases the ally squad's On/Off-Field Strength by <unbreak>30%</unbreak>.\\nActivates the \"Light Rail\" mechanic: Provides 1 stack of \"Light Rail\" after an Express collision. Increases the max stack limit of \"Light Rail\" by <unbreak>2</unbreak>. This limit can stack with effects of the same type.",
     "param_list": [
       0.1,
       2,
@@ -7666,7 +7666,7 @@
   "353301": {
     "type": "Equipment",
     "name": "Data Copier Lv. 1",
-    "desc": "For every #1 battle(s) the wearer participates in, obtain a 1-star copy of this unit.\\nThere is also a <unbreak>#3[i]%</unbreak> chance to gain a 1-star copy of this unit whenever the wearer is obtained through any means.",
+    "desc": "For every 3 battle(s) the wearer participates in, obtain a 1-star copy of this unit.\\nThere is also a <unbreak>30%</unbreak> chance to gain a 1-star copy of this unit whenever the wearer is obtained through any means.",
     "param_list": [
       3,
       0,
@@ -7693,7 +7693,7 @@
   "353302": {
     "type": "Equipment",
     "name": "Virus Firewall Lv. 1",
-    "desc": "All enemies are inflicted with \"Fragility\": DMG taken increases by <unbreak>#1[i]%</unbreak>.",
+    "desc": "All enemies are inflicted with \"Fragility\": DMG taken increases by <unbreak>35%</unbreak>.",
     "param_list": [
       0.35
     ],
@@ -7718,7 +7718,7 @@
   "353303": {
     "type": "Equipment",
     "name": "Cracking Chip Lv. 1",
-    "desc": "For every 2 battles the wearer participates in, 1 random subsequent non-Reward Node enters the Weakened state: Enemy Max HP is reduced by <unbreak>#2[i]%</unbreak>, DMG is reduced by <unbreak>#3[i]%</unbreak>, and SPD is reduced by <unbreak>#4[i]%</unbreak>.\\nThis effect can activate 2 times.",
+    "desc": "For every 2 battles the wearer participates in, 1 random subsequent non-Reward Node enters the Weakened state: Enemy Max HP is reduced by <unbreak>8%</unbreak>, DMG is reduced by <unbreak>8%</unbreak>, and SPD is reduced by <unbreak>8%</unbreak>.\\nThis effect can activate 2 times.",
     "param_list": [
       1,
       0.08,
@@ -7746,7 +7746,7 @@
   "353304": {
     "type": "Equipment",
     "name": "Awesome Shades Lv. 1",
-    "desc": "Unlocks a higher \"Hidden MMR\" rank cap. When \"Hidden MMR\" reaches #1/<unbreak>#2[i]</unbreak> point(s), DMG Amplification increases by <unbreak>#4[i]%</unbreak>/<unbreak>#5[i]%</unbreak>.",
+    "desc": "Unlocks a higher \"Hidden MMR\" rank cap. When \"Hidden MMR\" reaches 180/<unbreak>240</unbreak> point(s), DMG Amplification increases by <unbreak>15%</unbreak>/<unbreak>30%</unbreak>.",
     "param_list": [
       180,
       240,
@@ -7775,7 +7775,7 @@
   "353401": {
     "type": "Equipment",
     "name": "Data Copier Lv. 2",
-    "desc": "For every #1 battle(s) the wearer participates in, obtain a 1-star copy of this unit.\\nThere is also a <unbreak>#3[i]%</unbreak> chance to gain a 1-star copy of this unit whenever the wearer is obtained through any means.",
+    "desc": "For every 3 battle(s) the wearer participates in, obtain a 1-star copy of this unit.\\nThere is also a <unbreak>45%</unbreak> chance to gain a 1-star copy of this unit whenever the wearer is obtained through any means.",
     "param_list": [
       3,
       0.2,
@@ -7807,7 +7807,7 @@
   "353402": {
     "type": "Equipment",
     "name": "Virus Firewall Lv. 2",
-    "desc": "All enemies are inflicted with \"Super Fragility\": DMG taken increases by <unbreak>#1[i]%</unbreak>.",
+    "desc": "All enemies are inflicted with \"Super Fragility\": DMG taken increases by <unbreak>50%</unbreak>.",
     "param_list": [
       0.5
     ],
@@ -7832,7 +7832,7 @@
   "353403": {
     "type": "Equipment",
     "name": "Cracking Chip Lv. 2",
-    "desc": "For every 2 battles the wearer participates in, 1 random subsequent non-Reward Node enters the Weakened state: Enemy Max HP is reduced by <unbreak>#2[i]%</unbreak>, DMG is reduced by <unbreak>#3[i]%</unbreak>, and SPD is reduced by <unbreak>#4[i]%</unbreak>.",
+    "desc": "For every 2 battles the wearer participates in, 1 random subsequent non-Reward Node enters the Weakened state: Enemy Max HP is reduced by <unbreak>12%</unbreak>, DMG is reduced by <unbreak>12%</unbreak>, and SPD is reduced by <unbreak>12%</unbreak>.",
     "param_list": [
       1,
       0.12,
@@ -7860,7 +7860,7 @@
   "353404": {
     "type": "Equipment",
     "name": "Awesome Shades Lv. 2",
-    "desc": "Unlocks a higher \"Hidden MMR\" rank cap. When \"Hidden MMR\" reaches #1/#2/<unbreak>#3[i]</unbreak> point(s), DMG Amplification increases by <unbreak>#4[i]%</unbreak>/<unbreak>#5[i]%</unbreak>/<unbreak>#6[i]%</unbreak>.",
+    "desc": "Unlocks a higher \"Hidden MMR\" rank cap. When \"Hidden MMR\" reaches 180/240/<unbreak>300</unbreak> point(s), DMG Amplification increases by <unbreak>20%</unbreak>/<unbreak>40%</unbreak>/<unbreak>60%</unbreak>.",
     "param_list": [
       180,
       240,
@@ -7889,7 +7889,7 @@
   "353501": {
     "type": "Equipment",
     "name": "Data Copier Lv. 3",
-    "desc": "For every #1 battle(s) the wearer participates in, obtain a 1-star duplicate of a random teammate at #3-cost and below.",
+    "desc": "For every 1 battle(s) the wearer participates in, obtain a 1-star duplicate of a random teammate at 4-cost and below.",
     "param_list": [
       1,
       0.4,
@@ -7921,7 +7921,7 @@
   "353502": {
     "type": "Equipment",
     "name": "Virus Firewall Lv. 3",
-    "desc": "All enemies are inflicted with \"Super Fragility\" and \"Super Weaken\": DMG taken increases by <unbreak>#1[i]%</unbreak>, and DMG dealt decreases by <unbreak>#2[i]%</unbreak>.",
+    "desc": "All enemies are inflicted with \"Super Fragility\" and \"Super Weaken\": DMG taken increases by <unbreak>50%</unbreak>, and DMG dealt decreases by <unbreak>30%</unbreak>.",
     "param_list": [
       0.5,
       0.3
@@ -7947,7 +7947,7 @@
   "353503": {
     "type": "Equipment",
     "name": "Cracking Chip Lv. 3",
-    "desc": "When this Component is equipped, all Nodes become Weakened: Enemy Max HP is reduced by <unbreak>#2[i]%</unbreak>, DMG is reduced by <unbreak>#3[i]%</unbreak>, and SPD is reduced by <unbreak>#4[i]%</unbreak>.",
+    "desc": "When this Component is equipped, all Nodes become Weakened: Enemy Max HP is reduced by <unbreak>16%</unbreak>, DMG is reduced by <unbreak>16%</unbreak>, and SPD is reduced by <unbreak>16%</unbreak>.",
     "param_list": [
       1,
       0.16,
@@ -7975,7 +7975,7 @@
   "353504": {
     "type": "Equipment",
     "name": "Awesome Shades Lv. 3",
-    "desc": "Unlocks a higher \"Hidden MMR\" rank cap. When \"Hidden MMR\" reaches #1/#2/<unbreak>#3[i]</unbreak> point(s), DMG Amplification increases by <unbreak>#4[i]%</unbreak>/<unbreak>#5[i]%</unbreak>/<unbreak>#6[i]%</unbreak>.",
+    "desc": "Unlocks a higher \"Hidden MMR\" rank cap. When \"Hidden MMR\" reaches 180/240/<unbreak>300</unbreak> point(s), DMG Amplification increases by <unbreak>25%</unbreak>/<unbreak>50%</unbreak>/<unbreak>75%</unbreak>.",
     "param_list": [
       180,
       240,
@@ -8084,7 +8084,7 @@
   "353406": {
     "type": "Equipment",
     "name": "Elation Cartridge",
-    "desc": "Elation increases by <unbreak>#1[i]%</unbreak> and Elation DMG Amplification increases by <unbreak>#2[i]%</unbreak>.",
+    "desc": "Elation increases by <unbreak>40%</unbreak> and Elation DMG Amplification increases by <unbreak>20%</unbreak>.",
     "param_list": [
       0.4,
       0.2
@@ -8129,7 +8129,7 @@
   "353408": {
     "type": "Equipment",
     "name": "Stellaron Hunter Cartridge",
-    "desc": "For every 1 piece of \"Script Equipment\" equipped by the squad, Silver Wolf gains <unbreak>#1[i]%</unbreak> On-Field Strength.",
+    "desc": "For every 1 piece of \"Script Equipment\" equipped by the squad, Silver Wolf gains <unbreak>12%</unbreak> On-Field Strength.",
     "param_list": [
       0.12
     ],
@@ -8176,7 +8176,7 @@
   "353506": {
     "type": "Equipment",
     "name": "Elation Cartridge+",
-    "desc": "Elation Bond +1. Elation increases by <unbreak>#1[i]%</unbreak>, and Elation DMG Amplification increases by <unbreak>#2[i]%</unbreak>.",
+    "desc": "Elation Bond +1. Elation increases by <unbreak>60%</unbreak>, and Elation DMG Amplification increases by <unbreak>30%</unbreak>.",
     "param_list": [
       0.6,
       0.3
@@ -8221,7 +8221,7 @@
   "353508": {
     "type": "Equipment",
     "name": "Stellaron Hunter Cartridge+",
-    "desc": "Stellaron Hunters Bond +1. For every 1 piece of \"Script Equipment\" equipped by the squad, Silver Wolf gains <unbreak>#1[i]%</unbreak> On-Field Strength.",
+    "desc": "Stellaron Hunters Bond +1. For every 1 piece of \"Script Equipment\" equipped by the squad, Silver Wolf gains <unbreak>18%</unbreak> On-Field Strength.",
     "param_list": [
       0.18
     ],

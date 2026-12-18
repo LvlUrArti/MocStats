@@ -2,7 +2,7 @@
   "101": {
     "id": 101,
     "name": "Scent of Gunpowder",
-    "desc": "Starts with #1 Basic Weapon Box(es).",
+    "desc": "Starts with 2 Basic Weapon Box(es).",
     "icon_path": "SpriteOutput/GridFight/Portal/101.png",
     "param_list": [
       2
@@ -21,7 +21,7 @@
   "102": {
     "id": 102,
     "name": "Privileged Class",
-    "desc": "Gains #1 Privilege Weapon Box(es) at the start of the Second Plane.",
+    "desc": "Gains 1 Privilege Weapon Box(es) at the start of the Second Plane.",
     "icon_path": "SpriteOutput/GridFight/Portal/102.png",
     "param_list": [
       1
@@ -31,7 +31,7 @@
   "103": {
     "id": 103,
     "name": "Print More Money",
-    "desc": "Gains a crystal ore worth #1/#2/#3 Gold Coin(s) at the start of Plane 1/2/3 respectively.",
+    "desc": "Gains a crystal ore worth 6/8/12 Gold Coin(s) at the start of Plane 1/2/3 respectively.",
     "icon_path": "SpriteOutput/GridFight/Portal/103.png",
     "param_list": [
       6,
@@ -43,7 +43,7 @@
   "104": {
     "id": 104,
     "name": "The Sunken Arena",
-    "desc": "Obtain a \"Wealth Gem\" upon achieving the first #1-win streak in this round.",
+    "desc": "Obtain a \"Wealth Gem\" upon achieving the first 5-win streak in this round.",
     "icon_path": "SpriteOutput/GridFight/Portal/104.png",
     "param_list": [
       5
@@ -61,7 +61,7 @@
   "106": {
     "id": 106,
     "name": "Second-Hand Market",
-    "desc": "After the Store refreshes #1 time(s), obtain #2 Gold Coin(s) and a \"Staff Projector.\"",
+    "desc": "After the Store refreshes 20 time(s), obtain 30 Gold Coin(s) and a \"Staff Projector.\"",
     "icon_path": "SpriteOutput/GridFight/Portal/106.png",
     "param_list": [
       20,
@@ -90,7 +90,7 @@
   "109": {
     "id": 109,
     "name": "Talent Recruitment",
-    "desc": "Start with #1 random <color=#927fe7>4-cost character(s)</color>.",
+    "desc": "Start with 1 random <color=#927fe7>4-cost character(s)</color>.",
     "icon_path": "SpriteOutput/GridFight/Portal/109.png",
     "param_list": [
       1
@@ -124,7 +124,7 @@
   "113": {
     "id": 113,
     "name": "Blue Ocean",
-    "desc": "Enter a random investment environment and gain #1 Gold Coin(s) at the start.",
+    "desc": "Enter a random investment environment and gain 6 Gold Coin(s) at the start.",
     "icon_path": "SpriteOutput/GridFight/Portal/113.png",
     "param_list": [
       6
@@ -186,7 +186,7 @@
   "120": {
     "id": 120,
     "name": "Long-Term Gains",
-    "desc": "After refreshing #1 time(s) by spending Gold Coins, receives #2 Gold Coins. Afterwards, refreshing only costs 1 Gold Coin in this run.",
+    "desc": "After refreshing 30 time(s) by spending Gold Coins, receives 20 Gold Coins. Afterwards, refreshing only costs 1 Gold Coin in this run.",
     "icon_path": "SpriteOutput/GridFight/Portal/120.png",
     "param_list": [
       30,
@@ -242,7 +242,7 @@
   "126": {
     "id": 126,
     "name": "IPC Contract",
-    "desc": "Obtains <color=#b4b4b4>\"Jade\"</color> and <color=#6cce9f>\"Aventurine\"</color>. After gaining a total interest of <unbreak>#1[i]</unbreak>, obtains <color=#ffd471>\"Topaz & Numby\"</color>.",
+    "desc": "Obtains <color=#b4b4b4>\"Jade\"</color> and <color=#6cce9f>\"Aventurine\"</color>. After gaining a total interest of <unbreak>40</unbreak>, obtains <color=#ffd471>\"Topaz & Numby\"</color>.",
     "icon_path": "SpriteOutput/GridFight/Portal/126.png",
     "param_list": [
       40,
@@ -265,7 +265,7 @@
   "127": {
     "id": 127,
     "name": "DoT Contract",
-    "desc": "Obtains <color=#b4b4b4>\"Jiaoqiu\"</color> and <color=#6cce9f>\"Kafka\"</color>. When an enemy is defeated, gains 1 tally for each different DoT state inflicted. When the tally reaches <unbreak>#1[i]</unbreak>, obtains <color=#ffd471>\"Black Swan\"</color>.",
+    "desc": "Obtains <color=#b4b4b4>\"Jiaoqiu\"</color> and <color=#6cce9f>\"Kafka\"</color>. When an enemy is defeated, gains 1 tally for each different DoT state inflicted. When the tally reaches <unbreak>180</unbreak>, obtains <color=#ffd471>\"Black Swan\"</color>.",
     "icon_path": "SpriteOutput/GridFight/Portal/127.png",
     "param_list": [
       180
@@ -286,7 +286,7 @@
   "128": {
     "id": 128,
     "name": "Skill Point Contract",
-    "desc": "Obtain <color=#6cce9f>\"Dan Heng \u2022 Imbibitor Lunae\"</color> and <color=#6cce9f>\"Sparkle\"</color>. After opening #1 crystal ore(s), obtain <color=#927fe7>\"Sparxie\"</color> and 1 random Skill Point Bond character. Afterward, repeating the character reward for every #2 crystal ore(s) opened.",
+    "desc": "Obtain <color=#6cce9f>\"Dan Heng \u2022 Imbibitor Lunae\"</color> and <color=#6cce9f>\"Sparkle\"</color>. After opening 20 crystal ore(s), obtain <color=#927fe7>\"Sparxie\"</color> and 1 random Skill Point Bond character. Afterward, repeating the character reward for every 10 crystal ore(s) opened.",
     "icon_path": "SpriteOutput/GridFight/Portal/128.png",
     "param_list": [
       20,
@@ -308,7 +308,7 @@
   "129": {
     "id": 129,
     "name": "Stellaron Hunter Contract",
-    "desc": "Obtain <color=#6cce9f>\"Kafka\"</color>. After <color=#b4b4b4>\"Blade\"</color> or <color=#6cce9f>\"Mortenax Blade\"</color>, <color=#6cce9f>\"Kafka\"</color>, and <color=#7196ff>\"Silver Wolf LV.<unbreak>999</unbreak>\"</color> or <color=#927fe7>\"Silver Wolf\"</color> fight together in a battle, obtain <color=#ffd471>\"Firefly\"</color> who can only be deployed after #1 Node(s).",
+    "desc": "Obtain <color=#6cce9f>\"Kafka\"</color>. After <color=#b4b4b4>\"Blade\"</color> or <color=#6cce9f>\"Mortenax Blade\"</color>, <color=#6cce9f>\"Kafka\"</color>, and <color=#7196ff>\"Silver Wolf LV.<unbreak>999</unbreak>\"</color> or <color=#927fe7>\"Silver Wolf\"</color> fight together in a battle, obtain <color=#ffd471>\"Firefly\"</color> who can only be deployed after 2 Node(s).",
     "icon_path": "SpriteOutput/GridFight/Portal/129.png",
     "param_list": [
       2
@@ -978,7 +978,7 @@
   "1201": {
     "id": 1201,
     "name": "Covenant of Elation",
-    "desc": "Gains <gridfightcolor type=role id=15061 savedid=Portal1201_SavedValue01>\"Silver Wolf LV.<unbreak>999</unbreak>\"</gridfightcolor>. Each time she triggers the Independent Bond option \"Top Player\", gains <color=#927fe7>\"Sparxie\"</color> or <color=#927fe7>\"Trailblazer: Elation\"</color>.",
+    "desc": "Gains \"Silver Wolf LV.<unbreak>999</unbreak>\". Each time she triggers the Independent Bond option \"Top Player\", gains <color=#927fe7>\"Sparxie\"</color> or <color=#927fe7>\"Trailblazer: Elation\"</color>.",
     "icon_path": "SpriteOutput/GridFight/Portal/1201.png",
     "param_list": [],
     "bonus": {}
@@ -1010,7 +1010,7 @@
   "133": {
     "id": 133,
     "name": "Heroic Entrance",
-    "desc": "Obtains a 2-star <color=#ffd471>5-cost character</color> that can be deployed after #1 Node(s). After a perfect victory in combat, deployment Node additionally advances by 1.{SPACE}",
+    "desc": "Obtains a 2-star <color=#ffd471>5-cost character</color> that can be deployed after 19 Node(s). After a perfect victory in combat, deployment Node additionally advances by 1. ",
     "icon_path": "SpriteOutput/GridFight/Portal/133.png",
     "param_list": [
       19
@@ -1020,7 +1020,7 @@
   "134": {
     "id": 134,
     "name": "Gift of Destiny",
-    "desc": "Immediately receives a \"Surprise Box.\" The present opens after #1 Node(s). After a perfect victory in combat, additionally reduces the countdown by 1.",
+    "desc": "Immediately receives a \"Surprise Box.\" The present opens after 12 Node(s). After a perfect victory in combat, additionally reduces the countdown by 1.",
     "icon_path": "SpriteOutput/GridFight/Portal/134.png",
     "param_list": [
       12
@@ -1030,7 +1030,7 @@
   "135": {
     "id": 135,
     "name": "Silver \u2022 Gold \u2022 Iridescence",
-    "desc": "In this round, when selecting Investment Strategies at fixed Nodes, the left, middle, and right options will be Silver, Gold, and Prismatic quality respectively, and Investment Strategy refresh count increases by #1.",
+    "desc": "In this round, when selecting Investment Strategies at fixed Nodes, the left, middle, and right options will be Silver, Gold, and Prismatic quality respectively, and Investment Strategy refresh count increases by 2.",
     "icon_path": "SpriteOutput/GridFight/Portal/135.png",
     "param_list": [
       2
@@ -1040,7 +1040,7 @@
   "136": {
     "id": 136,
     "name": "Combat Power Level Up",
-    "desc": "Get 1 random #1-star 1-cost damage-dealing character. When entering a new Node, this character permanently gains a random stat bonus.",
+    "desc": "Get 1 random 2-star 1-cost damage-dealing character. When entering a new Node, this character permanently gains a random stat bonus.",
     "icon_path": "SpriteOutput/GridFight/Portal/136.png",
     "param_list": [
       2
@@ -1050,7 +1050,7 @@
   "137": {
     "id": 137,
     "name": "Combat Power Surge",
-    "desc": "Get 1 random #1-star <color=#6cce9f>2-cost character</color>. When entering a new Node, this character permanently gains a random stat bonus.",
+    "desc": "Get 1 random 2-star <color=#6cce9f>2-cost character</color>. When entering a new Node, this character permanently gains a random stat bonus.",
     "icon_path": "SpriteOutput/GridFight/Portal/137.png",
     "param_list": [
       2
@@ -1060,7 +1060,7 @@
   "138": {
     "id": 138,
     "name": "Success Experience",
-    "desc": "After reaching level #1, gains #3 Experience when entering the next #2 Node(s).",
+    "desc": "After reaching level 8, gains 12 Experience when entering the next 3 Node(s).",
     "icon_path": "SpriteOutput/GridFight/Portal/138.png",
     "param_list": [
       8,
@@ -1072,7 +1072,7 @@
   "139": {
     "id": 139,
     "name": "Expert Workshop",
-    "desc": "Obtains #1 \"Expert Invitation(s)\" and #2 \"Basic Weapon Box(es).\"",
+    "desc": "Obtains 1 \"Expert Invitation(s)\" and 1 \"Basic Weapon Box(es).\"",
     "icon_path": "SpriteOutput/GridFight/Portal/139.png",
     "param_list": [
       1,
@@ -1083,7 +1083,7 @@
   "141": {
     "id": 141,
     "name": "Special Guest Expert: Tingyun",
-    "desc": "Obtains Expert Advisor <color=#b4b4b4>\"Tingyun\"</color> and add her to the Store for this run. When Tingyun uses her Ultimate, the target teammate gains On-Field Strength equal to <unbreak>#1[i]%</unbreak> of Tingyun's Off-Field Strength. This effect only applies to the most recent target teammate.",
+    "desc": "Obtains Expert Advisor <color=#b4b4b4>\"Tingyun\"</color> and add her to the Store for this run. When Tingyun uses her Ultimate, the target teammate gains On-Field Strength equal to <unbreak>60%</unbreak> of Tingyun's Off-Field Strength. This effect only applies to the most recent target teammate.",
     "icon_path": "SpriteOutput/GridFight/Portal/141.png",
     "param_list": [
       0.6
@@ -1093,7 +1093,7 @@
   "142": {
     "id": 142,
     "name": "Special Guest Expert: Gallagher",
-    "desc": "Obtains Expert Advisor <color=#b4b4b4>Gallagher</color> and add him to the Store for this run. Activate 2/4/6/9 Break Bond to receive #1 \"Aether Drill.\"",
+    "desc": "Obtains Expert Advisor <color=#b4b4b4>Gallagher</color> and add him to the Store for this run. Activate 2/4/6/9 Break Bond to receive 1 \"Aether Drill.\"",
     "icon_path": "SpriteOutput/GridFight/Portal/142.png",
     "param_list": [
       1
@@ -1111,7 +1111,7 @@
   "144": {
     "id": 144,
     "name": "Talent Reserve",
-    "desc": "Starting supplies are replaced with 3 random <color=#7196ff>3-cost characters</color>. When a <color=#7196ff>3-cost character's</color> star rating upgrades to 2/3, gain <unbreak>#1[i]%</unbreak>/<unbreak>#2[i]%</unbreak> SPD Amplification and <unbreak>#3[i]%</unbreak>/<unbreak>#4[i]%</unbreak> DMG Amplification.",
+    "desc": "Starting supplies are replaced with 3 random <color=#7196ff>3-cost characters</color>. When a <color=#7196ff>3-cost character's</color> star rating upgrades to 2/3, gain <unbreak>11%</unbreak>/<unbreak>33%</unbreak> SPD Amplification and <unbreak>22%</unbreak>/<unbreak>66%</unbreak> DMG Amplification.",
     "icon_path": "SpriteOutput/GridFight/Portal/144.png",
     "param_list": [
       0.11,
@@ -1124,7 +1124,7 @@
   "145": {
     "id": 145,
     "name": "Evolutionary Algorithm",
-    "desc": "When entering a new Node, all characters on the field gain <unbreak>#1[i]%</unbreak> On/Off-Field Strength and <unbreak>#2[i]%</unbreak> DMG Mitigation. This effect is stackable.",
+    "desc": "When entering a new Node, all characters on the field gain <unbreak>4%</unbreak> On/Off-Field Strength and <unbreak>2%</unbreak> DMG Mitigation. This effect is stackable.",
     "icon_path": "SpriteOutput/GridFight/Portal/145.png",
     "param_list": [
       0.04,
@@ -1135,7 +1135,7 @@
   "146": {
     "id": 146,
     "name": "Flank Destruction",
-    "desc": "Start with disabling one enemy's affixes that have already spawned. <removedaffix>Disabled this run: <name></removedaffix>",
+    "desc": "Start with disabling one enemy's affixes that have already spawned. Disabled this run: x",
     "icon_path": "SpriteOutput/GridFight/Portal/146.png",
     "param_list": [],
     "bonus": {}
@@ -1143,7 +1143,7 @@
   "147": {
     "id": 147,
     "name": "Strategy Master",
-    "desc": "When obtaining an Investment Strategy, gain (<unbreak>#1[i]</unbreak> \u00d7 current number of Investment Strategies owned) Gold Coins. At Node 3-5, gain an additional Investment Strategy.",
+    "desc": "When obtaining an Investment Strategy, gain (<unbreak>2</unbreak> \u00d7 current number of Investment Strategies owned) Gold Coins. At Node 3-5, gain an additional Investment Strategy.",
     "icon_path": "SpriteOutput/GridFight/Portal/147.png",
     "param_list": [
       2
@@ -1169,7 +1169,7 @@
   "150": {
     "id": 150,
     "name": "Re-Re-Refresh",
-    "desc": "At the start of the First, Second, and Third Planes, respectively, gain <unbreak>#1[i]</unbreak>, <unbreak>#2[i]</unbreak>, and <unbreak>#3[i]</unbreak> free Store refreshes.",
+    "desc": "At the start of the First, Second, and Third Planes, respectively, gain <unbreak>2</unbreak>, <unbreak>3</unbreak>, and <unbreak>4</unbreak> free Store refreshes.",
     "icon_path": "SpriteOutput/GridFight/Portal/150.png",
     "param_list": [
       2,
@@ -1181,7 +1181,7 @@
   "151": {
     "id": 151,
     "name": "Plot Armor Procurement",
-    "desc": "The Plot Armor refresh cost for this run is fixed at <unbreak>#1[i]</unbreak> Gold Coin(s), and you'll receive <unbreak>#2[i]</unbreak> free Plot Armor refreshes.",
+    "desc": "The Plot Armor refresh cost for this run is fixed at <unbreak>1</unbreak> Gold Coin(s), and you'll receive <unbreak>6</unbreak> free Plot Armor refreshes.",
     "icon_path": "SpriteOutput/GridFight/Portal/151.png",
     "param_list": [
       1,
@@ -1192,7 +1192,7 @@
   "152": {
     "id": 152,
     "name": "Rookie Veterans",
-    "desc": "Gains <unbreak>#1[i]</unbreak> \"Intern Projector.\" The first time you simultaneously have <unbreak>#2[i]</unbreak> 3-star <color=#b4b4b4>1-cost characters</color>, gains <unbreak>#3[i]</unbreak> \"Perfect Projector(s).\"",
+    "desc": "Gains <unbreak>2</unbreak> \"Intern Projector.\" The first time you simultaneously have <unbreak>2</unbreak> 3-star <color=#b4b4b4>1-cost characters</color>, gains <unbreak>1</unbreak> \"Perfect Projector(s).\"",
     "icon_path": "SpriteOutput/GridFight/Portal/152.png",
     "param_list": [
       2,

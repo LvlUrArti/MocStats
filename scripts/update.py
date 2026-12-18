@@ -8,6 +8,7 @@ from typing import Any
 
 import requests
 from character_roles import ROLE_DEFS
+from cw_text import process_currency_wars_data
 from endgame_versions import update_endgame_versions
 from pydantic import BaseModel
 
@@ -213,31 +214,21 @@ for char_id, char in raw_chars.items():
 currency_roles = load_from_url(
     f"https://static.nanoka.cc/hsr/{latest_ver}/en/currency/role.json",
 )
-download = load_from_url(
+currency_items = load_from_url(
     f"https://static.nanoka.cc/hsr/{latest_ver}/en/currency/item.json",
 )
-with open("../data/currency_wars/item.json", "w") as out_file:
-    out_file.write(json.dumps(download, indent=2))
-download = load_from_url(
+currency_buffs = load_from_url(
     f"https://static.nanoka.cc/hsr/{latest_ver}/en/currency/buff.json",
 )
-with open("../data/currency_wars/buff.json", "w") as out_file:
-    out_file.write(json.dumps(download, indent=2))
-download = load_from_url(
+currency_augments = load_from_url(
     f"https://static.nanoka.cc/hsr/{latest_ver}/en/currency/augment.json",
 )
-with open("../data/currency_wars/augment.json", "w") as out_file:
-    out_file.write(json.dumps(download, indent=2))
-download = load_from_url(
+currency_spotlights = load_from_url(
     f"https://static.nanoka.cc/hsr/{latest_ver}/en/currency/spotlight.json",
 )
-with open("../data/currency_wars/spotlight.json", "w") as out_file:
-    out_file.write(json.dumps(download, indent=2))
-download = load_from_url(
+currency_traits = load_from_url(
     f"https://static.nanoka.cc/hsr/{latest_ver}/en/currency/trait.json",
 )
-with open("../data/currency_wars/trait.json", "w") as out_file:
-    out_file.write(json.dumps(download, indent=2))
 
 character_ids: dict[str, int] = {}
 for char_info in chars_data.values():
@@ -256,8 +247,30 @@ currency_roles = {
     }
     for role_key, role in currency_roles.items()
 }
-with open("../data/currency_wars/role.json", "w") as out_file:
-    out_file.write(json.dumps(currency_roles, indent=2))
+
+process_currency_wars_data(
+    items=currency_items,
+    roles=currency_roles,
+    buffs=currency_buffs,
+    augments=currency_augments,
+    spotlights=currency_spotlights,
+    traits=currency_traits,
+)
+
+for filename, data in (
+    ("item", currency_items),
+    ("buff", currency_buffs),
+    ("augment", currency_augments),
+    ("spotlight", currency_spotlights),
+    ("trait", currency_traits),
+    ("role", currency_roles),
+):
+    with open(
+        f"../data/currency_wars/{filename}.json",
+        "w",
+        encoding="utf-8",
+    ) as out_file:
+        out_file.write(json.dumps(data, indent=2))
 
 with open("../data/characters.json", "w") as out_file:
     out_file.write(json.dumps(chars_data, indent=2))

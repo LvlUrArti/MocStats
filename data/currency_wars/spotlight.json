@@ -2,7 +2,7 @@
   "100000": {
     "id": 100000,
     "name": "Ant Effect",
-    "desc": "For every <color=#b4b4b4>1-Cost character</color> on the field, this character's On-Field/Off-Field Strength increases by <unbreak>#1[i]%</unbreak>. A 3-star 1-Cost character provides 2 stacks of this buff.",
+    "desc": "For every <color=#b4b4b4>1-Cost character</color> on the field, this character's On-Field/Off-Field Strength increases by <unbreak>45%</unbreak>. A 3-star 1-Cost character provides 2 stacks of this buff.",
     "icon_path": "SpriteOutput/GridFight/MainCharacterBuff/100000.png",
     "param_list": [
       0.45
@@ -36,7 +36,7 @@
   "100100": {
     "id": 100100,
     "name": "Refresh Visioscape",
-    "desc": "When entering a new Node, if this character participated in the previous battle, gains <unbreak>#1[i]</unbreak> free refresh(es).\\nWhen refreshing, the ally squad's On/Off-Field Strength increases by <unbreak>#2[i]%</unbreak>.",
+    "desc": "When entering a new Node, if this character participated in the previous battle, gains <unbreak>1</unbreak> free refresh(es).\\nWhen refreshing, the ally squad's On/Off-Field Strength increases by <unbreak>1%</unbreak>.",
     "icon_path": "SpriteOutput/GridFight/MainCharacterBuff/100100.png",
     "param_list": [
       1,
@@ -74,7 +74,7 @@
     "is_carry": true,
     "trait_id": 0,
     "remark": {
-      "desc": "Current Boost: <variable name=SpotLight100100_SavedValue01 factor=<unbreak>#1[i]</unbreak> format=i%>",
+      "desc": "Current Boost: x",
       "param_list": [
         0.01
       ]
@@ -83,7 +83,7 @@
   "100101": {
     "id": 100101,
     "name": "Social Expert",
-    "desc": "Every <unbreak>#1[i]</unbreak> times the Store is refreshed, 1 other character sharing any of this character's Bonds is guaranteed to appear.",
+    "desc": "Every <unbreak>2</unbreak> times the Store is refreshed, 1 other character sharing any of this character's Bonds is guaranteed to appear.",
     "icon_path": "SpriteOutput/GridFight/MainCharacterBuff/100101.png",
     "param_list": [
       2
@@ -110,7 +110,7 @@
   "100102": {
     "id": 100102,
     "name": "Battlefield Scholar",
-    "desc": "When entering a new Node, if this character participated in the previous battle, they gain <unbreak>#1[i]</unbreak> Experience.\\nFor every 1 Store level, the ally squad's On-Field/Off-Field Strength increases by <unbreak>#2[i]%</unbreak>.",
+    "desc": "When entering a new Node, if this character participated in the previous battle, they gain <unbreak>2</unbreak> Experience.\\nFor every 1 Store level, the ally squad's On-Field/Off-Field Strength increases by <unbreak>6%</unbreak>.",
     "icon_path": "SpriteOutput/GridFight/MainCharacterBuff/100102.png",
     "param_list": [
       2,
@@ -154,7 +154,7 @@
   "100103": {
     "id": 100103,
     "name": "Battlefield Scholar: Elite",
-    "desc": "When entering a new Node, if this character participated in the previous battle, they gain <unbreak>#1[i]</unbreak> Experience.\\nFor every 1 Store level, the ally squad's On-Field/Off-Field Strength increases by <unbreak>#2[i]%</unbreak>.",
+    "desc": "When entering a new Node, if this character participated in the previous battle, they gain <unbreak>4</unbreak> Experience.\\nFor every 1 Store level, the ally squad's On-Field/Off-Field Strength increases by <unbreak>6%</unbreak>.",
     "icon_path": "SpriteOutput/GridFight/MainCharacterBuff/100103.png",
     "param_list": [
       4,
@@ -219,7 +219,7 @@
   "100105": {
     "id": 100105,
     "name": "Lead Hunter",
-    "desc": "Upon a Perfect Clear, obtain <unbreak>#1[i]</unbreak> random characters of the same cost. After failing combat, reselect Plot Armor.",
+    "desc": "Upon a Perfect Clear, obtain <unbreak>2</unbreak> random characters of the same cost. After failing combat, reselect Plot Armor.",
     "icon_path": "SpriteOutput/GridFight/MainCharacterBuff/100105.png",
     "param_list": [
       2
@@ -241,7 +241,7 @@
   "100106": {
     "id": 100106,
     "name": "Refresh Visioscape: Ascension",
-    "desc": "When entering a new Node, if this character participated in the previous Combat, gains <unbreak>#1[i]</unbreak> free refresh(es).\\nWhen refreshing, the ally squad's On/Off-Field Strength increases by <unbreak>#2[f1]%</unbreak>.",
+    "desc": "When entering a new Node, if this character participated in the previous Combat, gains <unbreak>1</unbreak> free refresh(es).\\nWhen refreshing, the ally squad's On/Off-Field Strength increases by <unbreak>1.5%</unbreak>.",
     "icon_path": "SpriteOutput/GridFight/MainCharacterBuff/100106.png",
     "param_list": [
       1,
@@ -283,7 +283,7 @@
     "is_carry": false,
     "trait_id": 0,
     "remark": {
-      "desc": "Current Boost: <variable name=SpotLight100106_SavedValue01 factor=<unbreak>#1[i]</unbreak> format=f1%>",
+      "desc": "Current Boost: x",
       "param_list": [
         0.015
       ]
@@ -292,7 +292,7 @@
   "100107": {
     "id": 100107,
     "name": "Race Against Death",
-    "desc": "For every <unbreak>#1[i]</unbreak> squad HP lost, this character gains a <unbreak>#2[i]%</unbreak> SPD Amplification and grants the ally squad <unbreak>#3[i]%</unbreak> DMG Mitigation and DMG Amplification.",
+    "desc": "For every <unbreak>10</unbreak> squad HP lost, this character gains a <unbreak>8%</unbreak> SPD Amplification and grants the ally squad <unbreak>4%</unbreak> DMG Mitigation and DMG Amplification.",
     "icon_path": "SpriteOutput/GridFight/MainCharacterBuff/100107.png",
     "param_list": [
       10,
@@ -325,7 +325,7 @@
   "100108": {
     "id": 100108,
     "name": "Gold-Hoarding Hero",
-    "desc": "For every 1 Gold Coin in possession, this character gains <unbreak>#1[i]%</unbreak> On-Field/Off-Field Strength (up to <unbreak>#2[i]</unbreak> Gold Coins taken into account). This character gains <unbreak>#3[i]%</unbreak> DMG Amplification.",
+    "desc": "For every 1 Gold Coin in possession, this character gains <unbreak>2%</unbreak> On-Field/Off-Field Strength (up to <unbreak>60</unbreak> Gold Coins taken into account). This character gains <unbreak>20%</unbreak> DMG Amplification.",
     "icon_path": "SpriteOutput/GridFight/MainCharacterBuff/100108.png",
     "param_list": [
       0.02,
@@ -354,7 +354,7 @@
   "100200": {
     "id": 100200,
     "name": "Full-Attendance Base",
-    "desc": "When entering a new Node, if this character participated in the previous battle, gains <unbreak>#1[i]</unbreak> Gold Coins.",
+    "desc": "When entering a new Node, if this character participated in the previous battle, gains <unbreak>2</unbreak> Gold Coins.",
     "icon_path": "SpriteOutput/GridFight/MainCharacterBuff/100200.png",
     "param_list": [
       2
@@ -436,7 +436,7 @@
   "100204": {
     "id": 100204,
     "name": "Fragility Killer",
-    "desc": "This character's attacks inflict \"Fragility\" on enemies, increasing DMG received by <unbreak>#1[i]%</unbreak>. When the ally squad attacks enemies with \"Weaken,\" DMG Amplification increases by <unbreak>#2[i]%</unbreak>.\\n\\n<color=#b4b4b4><i>\"Weaken\" can be obtained via \"<gridfightinfo type=item id=35030607>.\"</i></color>",
+    "desc": "This character's attacks inflict \"Fragility\" on enemies, increasing DMG received by <unbreak>40%</unbreak>. When the ally squad attacks enemies with \"Weaken,\" DMG Amplification increases by <unbreak>20%</unbreak>.\\n\\n<color=#b4b4b4><i>\"Weaken\" can be obtained via \"Flash Grenade.\"</i></color>",
     "icon_path": "SpriteOutput/GridFight/MainCharacterBuff/100204.png",
     "param_list": [
       0.4,
@@ -471,7 +471,7 @@
   "100205": {
     "id": 100205,
     "name": "Weaken Hunter",
-    "desc": "While this character is on the field, enemies are inflicted with \"Weaken,\" reducing their DMG dealt by <unbreak>#1[i]%</unbreak> \u00d7 this character's cost, and increasing the DMG taken by enemies with \"Fragility\" by <unbreak>#2[i]%</unbreak> \u00d7 this character's cost.\\n\\n<color=#b4b4b4><i>\"Fragility\" can be obtained via \"<gridfightinfo type=item id=35030104>\" and \"<gridfightinfo type=item id=35030708>.\"</i></color>",
+    "desc": "While this character is on the field, enemies are inflicted with \"Weaken,\" reducing their DMG dealt by <unbreak>7%</unbreak> \u00d7 this character's cost, and increasing the DMG taken by enemies with \"Fragility\" by <unbreak>7%</unbreak> \u00d7 this character's cost.\\n\\n<color=#b4b4b4><i>\"Fragility\" can be obtained via \"Chasing Stars\" and \"Planetary Drill.\"</i></color>",
     "icon_path": "SpriteOutput/GridFight/MainCharacterBuff/100205.png",
     "param_list": [
       0.07,
@@ -510,7 +510,7 @@
   "100206": {
     "id": 100206,
     "name": "Confidence Incentive",
-    "desc": "After this character uses an ability on an ally target, their On-Field Strength increases by <unbreak>#1[i]%</unbreak> and grants <unbreak>#2[i]%</unbreak> DMG Mitigation, lasting for <unbreak>#3[i]</unbreak> turn(s).",
+    "desc": "After this character uses an ability on an ally target, their On-Field Strength increases by <unbreak>70%</unbreak> and grants <unbreak>20%</unbreak> DMG Mitigation, lasting for <unbreak>2</unbreak> turn(s).",
     "icon_path": "SpriteOutput/GridFight/MainCharacterBuff/100206.png",
     "param_list": [
       0.7,
@@ -546,7 +546,7 @@
   "100207": {
     "id": 100207,
     "name": "Swift Entry",
-    "desc": "At the start of combat, this character activates their Ultimate and grants a <unbreak>#1[i]%</unbreak> DMG Amplification to the ally squad.",
+    "desc": "At the start of combat, this character activates their Ultimate and grants a <unbreak>15%</unbreak> DMG Amplification to the ally squad.",
     "icon_path": "SpriteOutput/GridFight/MainCharacterBuff/100207.png",
     "param_list": [
       0.15
@@ -580,7 +580,7 @@
   "100301": {
     "id": 100301,
     "name": "Endfire",
-    "desc": "After this character uses their Ultimate, fires <unbreak>#1[i]</unbreak> Fireballs. Each use fires 1 extra Fireball.\\nEach \"Fireball\" deals Fire DMG equal to <unbreak>#2[i]%</unbreak> of this character's ATK to one random enemy.",
+    "desc": "After this character uses their Ultimate, fires <unbreak>5</unbreak> Fireballs. Each use fires 1 extra Fireball.\\nEach \"Fireball\" deals Fire DMG equal to <unbreak>500%</unbreak> of this character's ATK to one random enemy.",
     "icon_path": "SpriteOutput/GridFight/MainCharacterBuff/100301.png",
     "param_list": [
       5,
@@ -612,7 +612,7 @@
   "100302": {
     "id": 100302,
     "name": "Creeping Frost",
-    "desc": "Taking into account the DoT dealt by this character, when the accumulated value reaches <unbreak>#1[i]%</unbreak> base DMG, \"Creeping Frost\" deals Ice DMG equal to <unbreak>#2[i]%</unbreak> base DMG, distributed among all enemy targets.\\nAfter \"Creeping Frost\" is triggered, the accumulated value required for subsequent triggers increases by <unbreak>#3[i]%</unbreak> base DMG, and it additionally deals a <unbreak>#4[i]%</unbreak> base DMG.",
+    "desc": "Taking into account the DoT dealt by this character, when the accumulated value reaches <unbreak>1000%</unbreak> base DMG, \"Creeping Frost\" deals Ice DMG equal to <unbreak>600%</unbreak> base DMG, distributed among all enemy targets.\\nAfter \"Creeping Frost\" is triggered, the accumulated value required for subsequent triggers increases by <unbreak>500%</unbreak> base DMG, and it additionally deals a <unbreak>300%</unbreak> base DMG.",
     "icon_path": "SpriteOutput/GridFight/MainCharacterBuff/100302.png",
     "param_list": [
       10,
@@ -642,7 +642,7 @@
   "100303": {
     "id": 100303,
     "name": "Rushing Partygoer",
-    "desc": "This character gains a <unbreak>#1[i]%</unbreak> SPD Amplification, and gains <unbreak>#2[i]</unbreak> Punchline at the start of \"Aha Instant.\"",
+    "desc": "This character gains a <unbreak>25%</unbreak> SPD Amplification, and gains <unbreak>50</unbreak> Punchline at the start of \"Aha Instant.\"",
     "icon_path": "SpriteOutput/GridFight/MainCharacterBuff/100303.png",
     "param_list": [
       0.25,
@@ -676,7 +676,7 @@
   "100304": {
     "id": 100304,
     "name": "Recall Invoker",
-    "desc": "This character gains <unbreak>#1[i]%</unbreak> On-Field/Off-Field Strength. In combat, whenever a memosprite is summoned, this character and their memosprite additionally gain <unbreak>#2[i]%</unbreak> On-Field/Off-Field Strength.",
+    "desc": "This character gains <unbreak>50%</unbreak> On-Field/Off-Field Strength. In combat, whenever a memosprite is summoned, this character and their memosprite additionally gain <unbreak>20%</unbreak> On-Field/Off-Field Strength.",
     "icon_path": "SpriteOutput/GridFight/MainCharacterBuff/100304.png",
     "param_list": [
       0.5,
@@ -707,7 +707,7 @@
   "100305": {
     "id": 100305,
     "name": "Scar Breaker",
-    "desc": "Increases this character's Weakness Break Efficiency by <unbreak>#1[i]%</unbreak>. When triggering Weakness Break, gains a <unbreak>#2[i]%</unbreak> Break DMG Amplification, stackable up to <unbreak>#3[i]</unbreak> times.",
+    "desc": "Increases this character's Weakness Break Efficiency by <unbreak>40%</unbreak>. When triggering Weakness Break, gains a <unbreak>4%</unbreak> Break DMG Amplification, stackable up to <unbreak>20</unbreak> times.",
     "icon_path": "SpriteOutput/GridFight/MainCharacterBuff/100305.png",
     "param_list": [
       0.4,
@@ -741,7 +741,7 @@
   "100306": {
     "id": 100306,
     "name": "Wild Gale Fist",
-    "desc": "This character gains <unbreak>#1[i]%</unbreak> \"Combo Rate\" when using Basic ATK, and a <unbreak>#2[i]%</unbreak> SPD and DMG Amplification after using Basic ATK, stackable up to <unbreak>#3[i]</unbreak> times.\\nDuring auto-battle, this character will prioritize using Basic ATK.",
+    "desc": "This character gains <unbreak>10%</unbreak> \"Combo Rate\" when using Basic ATK, and a <unbreak>8%</unbreak> SPD and DMG Amplification after using Basic ATK, stackable up to <unbreak>99</unbreak> times.\\nDuring auto-battle, this character will prioritize using Basic ATK.",
     "icon_path": "SpriteOutput/GridFight/MainCharacterBuff/100306.png",
     "param_list": [
       0.1,
@@ -774,7 +774,7 @@
   "100400": {
     "id": 100400,
     "name": "Lucky Dog",
-    "desc": "Increases Lucky Strike Rate by <unbreak>#1[i]%</unbreak>.",
+    "desc": "Increases Lucky Strike Rate by <unbreak>45%</unbreak>.",
     "icon_path": "SpriteOutput/GridFight/MainCharacterBuff/100400.png",
     "param_list": [
       0.45
@@ -811,7 +811,7 @@
   "100401": {
     "id": 100401,
     "name": "Turbocharge",
-    "desc": "Gains <unbreak>#1[i]%</unbreak> SPD Amplification. During battle, for every <unbreak>100</unbreak> SPD this character has, On-Field/Off-Field Strength increases by <unbreak>#2[i]%</unbreak>.",
+    "desc": "Gains <unbreak>20%</unbreak> SPD Amplification. During battle, for every <unbreak>100</unbreak> SPD this character has, On-Field/Off-Field Strength increases by <unbreak>6%</unbreak>.",
     "icon_path": "SpriteOutput/GridFight/MainCharacterBuff/100401.png",
     "param_list": [
       0.2,
@@ -844,7 +844,7 @@
   "100402": {
     "id": 100402,
     "name": "Grow With the Fight",
-    "desc": "For every <unbreak>10</unbreak> enemy difficulty, this character's On-Field/Off-Field Strength increases by <unbreak>#1[i]%</unbreak>. When enemy difficulty reaches <unbreak>60</unbreak>/<unbreak>120</unbreak>/<unbreak>160</unbreak>, this bonus doubles.",
+    "desc": "For every <unbreak>10</unbreak> enemy difficulty, this character's On-Field/Off-Field Strength increases by <unbreak>5%</unbreak>. When enemy difficulty reaches <unbreak>60</unbreak>/<unbreak>120</unbreak>/<unbreak>160</unbreak>, this bonus doubles.",
     "icon_path": "SpriteOutput/GridFight/MainCharacterBuff/100402.png",
     "param_list": [
       0.05
@@ -871,7 +871,7 @@
   "100403": {
     "id": 100403,
     "name": "On-Field Expert",
-    "desc": "This character gains <unbreak>#1[i]%</unbreak> On-Field Strength. In battle, On-Field Strength additionally increases by an amount equal to <unbreak>#2[i]%</unbreak> of the original On-Field Strength increase percentage.",
+    "desc": "This character gains <unbreak>40%</unbreak> On-Field Strength. In battle, On-Field Strength additionally increases by an amount equal to <unbreak>40%</unbreak> of the original On-Field Strength increase percentage.",
     "icon_path": "SpriteOutput/GridFight/MainCharacterBuff/100403.png",
     "param_list": [
       0.4,
@@ -915,7 +915,7 @@
   "100404": {
     "id": 100404,
     "name": "Off-Field Expert",
-    "desc": "This character gains <unbreak>#1[i]%</unbreak> Off-Field Strength. In combat, Off-Field Strength additionally increases by an amount equal to <unbreak>#2[i]%</unbreak> of the original Off-Field Strength increase percentage.",
+    "desc": "This character gains <unbreak>40%</unbreak> Off-Field Strength. In combat, Off-Field Strength additionally increases by an amount equal to <unbreak>40%</unbreak> of the original Off-Field Strength increase percentage.",
     "icon_path": "SpriteOutput/GridFight/MainCharacterBuff/100404.png",
     "param_list": [
       0.4,
@@ -950,7 +950,7 @@
   "100405": {
     "id": 100405,
     "name": "In Full Bloom",
-    "desc": "This character gains a <unbreak>#1[i]%</unbreak> HP Amplification and additionally increasing by <unbreak>#2[i]%</unbreak> for each \"<gridfightinfo type=item id=350205>\" equipped.",
+    "desc": "This character gains a <unbreak>40%</unbreak> HP Amplification and additionally increasing by <unbreak>15%</unbreak> for each \"Flower of Life\" equipped.",
     "icon_path": "SpriteOutput/GridFight/MainCharacterBuff/100405.png",
     "param_list": [
       0.4,
@@ -985,7 +985,7 @@
   "100406": {
     "id": 100406,
     "name": "Walking With Wings",
-    "desc": "This character gains a <unbreak>#1[i]%</unbreak> SPD Amplification and additionally increases by <unbreak>#2[i]%</unbreak> for each \"<gridfightinfo type=item id=350201>\" equipped.",
+    "desc": "This character gains a <unbreak>30%</unbreak> SPD Amplification and additionally increases by <unbreak>10%</unbreak> for each \"Roller Skates\" equipped.",
     "icon_path": "SpriteOutput/GridFight/MainCharacterBuff/100406.png",
     "param_list": [
       0.3,
@@ -1021,7 +1021,7 @@
   "100407": {
     "id": 100407,
     "name": "Ultimate on Elites",
-    "desc": "This character gains <unbreak>#1[i]%</unbreak> DMG Amplification and <unbreak>#2[i]%</unbreak> Ultimate DMG Amplification.",
+    "desc": "This character gains <unbreak>30%</unbreak> DMG Amplification and <unbreak>50%</unbreak> Ultimate DMG Amplification.",
     "icon_path": "SpriteOutput/GridFight/MainCharacterBuff/100407.png",
     "param_list": [
       0.3,
@@ -1052,7 +1052,7 @@
   "100410": {
     "id": 100410,
     "name": "Ward keeper",
-    "desc": "This character gains <unbreak>#1[i]%</unbreak> healing and Shield strength, distributes <unbreak>#2[i]%</unbreak> of the DMG taken by on-field characters while on-field, and takes no action value penalty when receiving a killing blow.",
+    "desc": "This character gains <unbreak>20%</unbreak> healing and Shield strength, distributes <unbreak>30%</unbreak> of the DMG taken by on-field characters while on-field, and takes no action value penalty when receiving a killing blow.",
     "icon_path": "SpriteOutput/GridFight/MainCharacterBuff/100410.png",
     "param_list": [
       0.2,
@@ -1086,7 +1086,7 @@
   "100600": {
     "id": 100600,
     "name": "Reaper",
-    "desc": "After this character attacks an enemy target, \"Executes\" them if their HP percentage is below <unbreak>#1[i]%</unbreak>. Gains <unbreak>#2[i]%</unbreak> DMG Amplification.",
+    "desc": "After this character attacks an enemy target, \"Executes\" them if their HP percentage is below <unbreak>12%</unbreak>. Gains <unbreak>12%</unbreak> DMG Amplification.",
     "icon_path": "SpriteOutput/GridFight/MainCharacterBuff/100600.png",
     "param_list": [
       0.12,
@@ -1109,7 +1109,7 @@
   "100900": {
     "id": 100900,
     "name": "Black Hole Gravity",
-    "desc": "After this character uses their Ultimate, <color=#f29e38ff>delays the countdown</color> to the end of combat by <unbreak>#1[i]</unbreak> action value. This can be triggered up to <unbreak>#2[i]</unbreak> time(s) per battle.",
+    "desc": "After this character uses their Ultimate, <color=#f29e38ff>delays the countdown</color> to the end of combat by <unbreak>10</unbreak> action value. This can be triggered up to <unbreak>3</unbreak> time(s) per battle.",
     "icon_path": "SpriteOutput/GridFight/MainCharacterBuff/100900.png",
     "param_list": [
       10,
@@ -1142,7 +1142,7 @@
   "110101": {
     "id": 110101,
     "name": "Wealth Keeper's Dream Bubble",
-    "desc": "Max Interest increases to 8 Gold Coins. For every 1 Interest earned, there is a <unbreak>#2[i]%</unbreak> chance to get 1 free refresh.\\nFor every 1 Gold Coin, the character's On-Field/Off-Field Strength increases by <unbreak>#3[i]%</unbreak>.",
+    "desc": "Max Interest increases to 8 Gold Coins. For every 1 Interest earned, there is a <unbreak>15%</unbreak> chance to get 1 free refresh.\\nFor every 1 Gold Coin, the character's On-Field/Off-Field Strength increases by <unbreak>1%</unbreak>.",
     "icon_path": "SpriteOutput/GridFight/MainCharacterBuff/110101.png",
     "param_list": [
       8,
@@ -1167,7 +1167,7 @@
     "is_carry": true,
     "trait_id": 0,
     "remark": {
-      "desc": "Current Boost: <variable name=SpotLight110101_SavedValue01 factor=<unbreak>#1[i]</unbreak> format=i%>",
+      "desc": "Current Boost: x",
       "param_list": [
         0.01
       ]
@@ -1176,7 +1176,7 @@
   "110201": {
     "id": 110201,
     "name": "Patricide Prince",
-    "desc": "This character gains <unbreak>#1[i]%</unbreak> Lucky Strike DMG, and further gains <unbreak>#2[i]%</unbreak> Lucky Strike DMG in Encounter/Boss Nodes.",
+    "desc": "This character gains <unbreak>35%</unbreak> Lucky Strike DMG, and further gains <unbreak>35%</unbreak> Lucky Strike DMG in Encounter/Boss Nodes.",
     "icon_path": "SpriteOutput/GridFight/MainCharacterBuff/110201.png",
     "param_list": [
       0.35,
@@ -1214,7 +1214,7 @@
   "110301": {
     "id": 110301,
     "name": "Sun-Chasing",
-    "desc": "For every <unbreak>#1[i]</unbreak> time(s) this character takes action, their action advances by <unbreak>#2[i]%</unbreak>.",
+    "desc": "For every <unbreak>7</unbreak> time(s) this character takes action, their action advances by <unbreak>100%</unbreak>.",
     "icon_path": "SpriteOutput/GridFight/MainCharacterBuff/110301.png",
     "param_list": [
       7,
@@ -1244,7 +1244,7 @@
   "110302": {
     "id": 110302,
     "name": "Drysea Walker",
-    "desc": "This character cannot regenerate Energy. Gains <unbreak>#1[i]%</unbreak> On-Field/Off-Field Strength and <unbreak>#2[i]%</unbreak> DMG Amplification.",
+    "desc": "This character cannot regenerate Energy. Gains <unbreak>70%</unbreak> On-Field/Off-Field Strength and <unbreak>35%</unbreak> DMG Amplification.",
     "icon_path": "SpriteOutput/GridFight/MainCharacterBuff/110302.png",
     "param_list": [
       0.7,
@@ -1278,7 +1278,7 @@
   "110303": {
     "id": 110303,
     "name": "Spiritual Motivator",
-    "desc": "This character gains a <unbreak>#1[i]%</unbreak> SPD Amplification. After this character takes action, increases the ally squad's DMG Amplification by <unbreak>#2[i]%</unbreak>, stackable up to <unbreak>#3[i]</unbreak> times.",
+    "desc": "This character gains a <unbreak>20%</unbreak> SPD Amplification. After this character takes action, increases the ally squad's DMG Amplification by <unbreak>3%</unbreak>, stackable up to <unbreak>99</unbreak> times.",
     "icon_path": "SpriteOutput/GridFight/MainCharacterBuff/110303.png",
     "param_list": [
       0.2,
@@ -1360,7 +1360,7 @@
   "120101": {
     "id": 120101,
     "name": "Self-Copy: Overload",
-    "desc": "Every time after entering N new Nodes, obtain 1 copy of this unit, where N is equal to this unit's cost.\\nWhen obtaining this character, there is a <unbreak>#1[i]%</unbreak> chance to obtain it 1 extra time.",
+    "desc": "Every time after entering N new Nodes, obtain 1 copy of this unit, where N is equal to this unit's cost.\\nWhen obtaining this character, there is a <unbreak>30%</unbreak> chance to obtain it 1 extra time.",
     "icon_path": "SpriteOutput/GridFight/MainCharacterBuff/120101.png",
     "param_list": [
       0.3
@@ -1382,7 +1382,7 @@
   "120201": {
     "id": 120201,
     "name": "Lucky Hero",
-    "desc": "The character gains <unbreak>#1[i]%</unbreak> Lucky Strike Rate. During battle, they gain Lucky Strike DMG equal to their Lucky Strike Rate.",
+    "desc": "The character gains <unbreak>20%</unbreak> Lucky Strike Rate. During battle, they gain Lucky Strike DMG equal to their Lucky Strike Rate.",
     "icon_path": "SpriteOutput/GridFight/MainCharacterBuff/120201.png",
     "param_list": [
       0.2
@@ -1414,7 +1414,7 @@
   "120401": {
     "id": 120401,
     "name": "Soul Striker",
-    "desc": "After this character deals DMG, additionally deals 1 instance of True DMG equal to <unbreak>#1[i]%</unbreak> of the original DMG.",
+    "desc": "After this character deals DMG, additionally deals 1 instance of True DMG equal to <unbreak>50%</unbreak> of the original DMG.",
     "icon_path": "SpriteOutput/GridFight/MainCharacterBuff/120401.png",
     "param_list": [
       0.5
@@ -1453,7 +1453,7 @@
   "120901": {
     "id": 120901,
     "name": "Windeye Knight",
-    "desc": "This character gains <unbreak>#1[i]%</unbreak> SPD Amplification. At the start of this character's turn, they take a set amount of Wind Additional DMG equal to <unbreak>#2[i]%</unbreak> of their Max HP.",
+    "desc": "This character gains <unbreak>120%</unbreak> SPD Amplification. At the start of this character's turn, they take a set amount of Wind Additional DMG equal to <unbreak>60%</unbreak> of their Max HP.",
     "icon_path": "SpriteOutput/GridFight/MainCharacterBuff/120901.png",
     "param_list": [
       1.2,
@@ -1528,7 +1528,7 @@
   "130501": {
     "id": 130501,
     "name": "Sit-Ups",
-    "desc": "When this character's HP falls below <unbreak>#1[i]%</unbreak> of their Max HP, the following effects are triggered simultaneously:\\n\u2460 Restores full HP.\\n\u2461 Activates Ultimate.\\n\u2462 Gains 1 extra turn.\\n\u2463 DMG Amplification increases by <unbreak>#2[i]%</unbreak>, stackable.\\nThis effect can be triggered up to <unbreak>#3[i]</unbreak> time(s) per battle.",
+    "desc": "When this character's HP falls below <unbreak>30%</unbreak> of their Max HP, the following effects are triggered simultaneously:\\n\u2460 Restores full HP.\\n\u2461 Activates Ultimate.\\n\u2462 Gains 1 extra turn.\\n\u2463 DMG Amplification increases by <unbreak>30%</unbreak>, stackable.\\nThis effect can be triggered up to <unbreak>3</unbreak> time(s) per battle.",
     "icon_path": "SpriteOutput/GridFight/MainCharacterBuff/130501.png",
     "param_list": [
       0.3,
@@ -1565,7 +1565,7 @@
   "100408": {
     "id": 100408,
     "name": "Thick Armor Guard",
-    "desc": "The squad gains <unbreak>#1[i]%</unbreak> DMG Mitigation. For each \"<gridfightinfo type=item id=350206>\" equipment this character equips, the squad gains <unbreak>#2[i]%</unbreak> DMG Mitigation.",
+    "desc": "The squad gains <unbreak>15%</unbreak> DMG Mitigation. For each \"Batch Produced Armor\" equipment this character equips, the squad gains <unbreak>6%</unbreak> DMG Mitigation.",
     "icon_path": "SpriteOutput/GridFight/MainCharacterBuff/100408.png",
     "param_list": [
       0.15,
@@ -1593,7 +1593,7 @@
   "120202": {
     "id": 120202,
     "name": "Battle for Gold",
-    "desc": "The character gains <unbreak>#1[i]%</unbreak> Healing and Shield strength, and obtains 1 extra Encounter Reward in Encounter Nodes.",
+    "desc": "The character gains <unbreak>20%</unbreak> Healing and Shield strength, and obtains 1 extra Encounter Reward in Encounter Nodes.",
     "icon_path": "SpriteOutput/GridFight/MainCharacterBuff/120202.png",
     "param_list": [
       0.2
@@ -1693,7 +1693,7 @@
   "110001": {
     "id": 110001,
     "name": "Even Formation",
-    "desc": "If this character is a <color=#6cce9f>2-Cost character</color>, they gain <unbreak>#1[i]%</unbreak> DMG Amplification. Each star rating of a <color=#6cce9f>2-Cost character</color> on the field grants this character <unbreak>#2[i]%</unbreak> On-Field/Off-Field Strength.",
+    "desc": "If this character is a <color=#6cce9f>2-Cost character</color>, they gain <unbreak>30%</unbreak> DMG Amplification. Each star rating of a <color=#6cce9f>2-Cost character</color> on the field grants this character <unbreak>20%</unbreak> On-Field/Off-Field Strength.",
     "icon_path": "SpriteOutput/GridFight/MainCharacterBuff/110001.png",
     "param_list": [
       0.3,
@@ -1728,7 +1728,7 @@
   "100003": {
     "id": 100003,
     "name": "Triple Champion",
-    "desc": "If this character is 3-star, 3-cost, or has 3 pieces of equipment equipped, they gain <unbreak>#1[i]%</unbreak> DMG Amplification and <unbreak>#2[i]%</unbreak> Lucky Strike DMG for each condition met. When all three conditions are met, the effect is doubled.",
+    "desc": "If this character is 3-star, 3-cost, or has 3 pieces of equipment equipped, they gain <unbreak>10%</unbreak> DMG Amplification and <unbreak>8%</unbreak> Lucky Strike DMG for each condition met. When all three conditions are met, the effect is doubled.",
     "icon_path": "SpriteOutput/GridFight/MainCharacterBuff/100003.png",
     "param_list": [
       0.1,
@@ -1762,7 +1762,7 @@
   "100004": {
     "id": 100004,
     "name": "Five-Crowned King",
-    "desc": "This character gains <unbreak>#1[i]%</unbreak> Lucky Strike Rate and Lucky Strike DMG. If they are a <color=#ffd471>5-Cost character</color>, this amount is doubled.",
+    "desc": "This character gains <unbreak>30%</unbreak> Lucky Strike Rate and Lucky Strike DMG. If they are a <color=#ffd471>5-Cost character</color>, this amount is doubled.",
     "icon_path": "SpriteOutput/GridFight/MainCharacterBuff/100004.png",
     "param_list": [
       0.3,
@@ -1795,7 +1795,7 @@
   "100409": {
     "id": 100409,
     "name": "Genius Doctor",
-    "desc": "This character gains <unbreak>#1[i]%</unbreak> Healing and Shield strength, and the ally squad gains <unbreak>#2[i]%</unbreak> HP Amplification.",
+    "desc": "This character gains <unbreak>40%</unbreak> Healing and Shield strength, and the ally squad gains <unbreak>20%</unbreak> HP Amplification.",
     "icon_path": "SpriteOutput/GridFight/MainCharacterBuff/100409.png",
     "param_list": [
       0.4,
@@ -1847,7 +1847,7 @@
   "100411": {
     "id": 100411,
     "name": "Speed Expert",
-    "desc": "The character gains a <unbreak>#1[i]%</unbreak> SPD Amplification, and the SPD Amplification additionally increases by an amount equal to <unbreak>#2[i]%</unbreak> of the original SPD Amplification increase percentage.",
+    "desc": "The character gains a <unbreak>20%</unbreak> SPD Amplification, and the SPD Amplification additionally increases by an amount equal to <unbreak>40%</unbreak> of the original SPD Amplification increase percentage.",
     "icon_path": "SpriteOutput/GridFight/MainCharacterBuff/100411.png",
     "param_list": [
       0.2,
@@ -1877,7 +1877,7 @@
   "100208": {
     "id": 100208,
     "name": "Blade Collector",
-    "desc": "Obtains an unremovable \"<gridfightinfo type=item id=47030202> Component.\" For every \"<gridfightinfo type=item id=350202>\" equipped by the team, this character gains <unbreak>#3[i]%</unbreak> On-Field Strength.",
+    "desc": "Obtains an unremovable \"Starcleaver Blade Component.\" For every \"Folding Knife\" equipped by the team, this character gains <unbreak>10%</unbreak> On-Field Strength.",
     "icon_path": "SpriteOutput/GridFight/MainCharacterBuff/100208.png",
     "param_list": [
       353001,
@@ -1921,7 +1921,7 @@
   "100209": {
     "id": 100209,
     "name": "Firearms Collector",
-    "desc": "Obtain the unremovable \"<gridfightinfo type=item id=47030303> Component.\" For every \"<gridfightinfo type=item id=350203>\" equipped by the team, this character gains <unbreak>#3[i]%</unbreak> Off-Field Strength.",
+    "desc": "Obtain the unremovable \"Orbital Railgun Component.\" For every \"Peace Pistol\" equipped by the team, this character gains <unbreak>10%</unbreak> Off-Field Strength.",
     "icon_path": "SpriteOutput/GridFight/MainCharacterBuff/100209.png",
     "param_list": [
       353002,
@@ -1957,7 +1957,7 @@
   "110202": {
     "id": 110202,
     "name": "Boots Collector",
-    "desc": "Obtain the irremovable \"<gridfightinfo type=item id=47030101> Component.\" For each \"<gridfightinfo type=item id=350201>\" equipped by the entire team, this character gains a <unbreak>#3[i]%</unbreak> SPD Amplification.",
+    "desc": "Obtain the irremovable \"Anti-Grav Boots Component.\" For each \"Roller Skates\" equipped by the entire team, this character gains a <unbreak>5%</unbreak> SPD Amplification.",
     "icon_path": "SpriteOutput/GridFight/MainCharacterBuff/110202.png",
     "param_list": [
       353003,
@@ -1992,7 +1992,7 @@
   "120102": {
     "id": 120102,
     "name": "Social Master",
-    "desc": "Every <unbreak>#2[i]</unbreak> times the Store is refreshed, 1 other character sharing any of this character's Bonds is guaranteed to appear. Each character on the field with the same Bond increases this character's DMG Amplification by <unbreak>#1[i]%</unbreak>.",
+    "desc": "Every <unbreak>2</unbreak> times the Store is refreshed, 1 other character sharing any of this character's Bonds is guaranteed to appear. Each character on the field with the same Bond increases this character's DMG Amplification by <unbreak>7%</unbreak>.",
     "icon_path": "SpriteOutput/GridFight/MainCharacterBuff/120102.png",
     "param_list": [
       0.07,
@@ -2020,7 +2020,7 @@
   "100414": {
     "id": 100414,
     "name": "Basic ATK Elite",
-    "desc": "This character gains <unbreak>#1[i]%</unbreak> DMG Amplification and <unbreak>#2[i]%</unbreak> Basic ATK DMG Amplification.",
+    "desc": "This character gains <unbreak>30%</unbreak> DMG Amplification and <unbreak>50%</unbreak> Basic ATK DMG Amplification.",
     "icon_path": "SpriteOutput/GridFight/MainCharacterBuff/100414.png",
     "param_list": [
       0.3,
@@ -2051,7 +2051,7 @@
   "100415": {
     "id": 100415,
     "name": "Skill Elite",
-    "desc": "This character gains <unbreak>#1[i]%</unbreak> DMG Amplification and <unbreak>#2[i]%</unbreak> Skill DMG Amplification.",
+    "desc": "This character gains <unbreak>30%</unbreak> DMG Amplification and <unbreak>50%</unbreak> Skill DMG Amplification.",
     "icon_path": "SpriteOutput/GridFight/MainCharacterBuff/100415.png",
     "param_list": [
       0.3,
@@ -2086,7 +2086,7 @@
   "100307": {
     "id": 100307,
     "name": "Poison Expert",
-    "desc": "When this character inflicts a debuff on an enemy, also inflicts them with \"Deconstruct\": After taking DMG, additionally takes 1 instance of True DMG equal to <unbreak>#1[i]%</unbreak> of that DMG.",
+    "desc": "When this character inflicts a debuff on an enemy, also inflicts them with \"Deconstruct\": After taking DMG, additionally takes 1 instance of True DMG equal to <unbreak>32%</unbreak> of that DMG.",
     "icon_path": "SpriteOutput/GridFight/MainCharacterBuff/100307.png",
     "param_list": [
       0.32
@@ -2219,7 +2219,7 @@
   "100005": {
     "id": 100005,
     "name": "Armor Radiation",
-    "desc": "This character grants a <unbreak>#1[i]%</unbreak> Lucky Strike Rate to all characters with the same Bond. If this Bond has at least <unbreak>#2[i]</unbreak> characters, the characters additionally gain <unbreak>#3[i]%</unbreak>.",
+    "desc": "This character grants a <unbreak>20%</unbreak> Lucky Strike Rate to all characters with the same Bond. If this Bond has at least <unbreak>5</unbreak> characters, the characters additionally gain <unbreak>10%</unbreak>.",
     "icon_path": "SpriteOutput/GridFight/MainCharacterBuff/100005.png",
     "param_list": [
       0.2,
@@ -2257,7 +2257,7 @@
   "100413": {
     "id": 100413,
     "name": "Enhancement Hormone",
-    "desc": "After this character advances the action of an ally character, all characters with their actions advanced gain <unbreak>#1[i]%</unbreak> DMG Amplification.",
+    "desc": "After this character advances the action of an ally character, all characters with their actions advanced gain <unbreak>40%</unbreak> DMG Amplification.",
     "icon_path": "SpriteOutput/GridFight/MainCharacterBuff/100413.png",
     "param_list": [
       0.4
@@ -2325,7 +2325,7 @@
   "100412": {
     "id": 100412,
     "name": "Passing the Torchflame",
-    "desc": "This character Stalls, and their attacks can only deal 1 DMG. During battle, for every 1 Gold Coin of value this character has, Slot 1 on/off-field characters gain <unbreak>#1[i]%</unbreak> On/Off-Field Strength. True DMG will not be reduced.",
+    "desc": "This character Stalls, and their attacks can only deal 1 DMG. During battle, for every 1 Gold Coin of value this character has, Slot 1 on/off-field characters gain <unbreak>10%</unbreak> On/Off-Field Strength. True DMG will not be reduced.",
     "icon_path": "SpriteOutput/GridFight/MainCharacterBuff/100412.png",
     "param_list": [
       0.1
@@ -2363,14 +2363,14 @@
     "is_carry": true,
     "trait_id": 0,
     "remark": {
-      "desc": "Nodes Required: #1",
+      "desc": "Nodes Required: x",
       "param_list": []
     }
   },
   "100110": {
     "id": 100110,
     "name": "Arrogant Giant",
-    "desc": "This character deals <unbreak>#1[i]%</unbreak> of the original DMG. Deploying this character takes up 2 team slots.",
+    "desc": "This character deals <unbreak>200%</unbreak> of the original DMG. Deploying this character takes up 2 team slots.",
     "icon_path": "SpriteOutput/GridFight/MainCharacterBuff/100110.png",
     "param_list": [
       2
@@ -2392,7 +2392,7 @@
   "100006": {
     "id": 100006,
     "name": "Rallying Hero",
-    "desc": "Each character sharing the same Bond as this character provides the current character with <unbreak>#1[i]%</unbreak> On-Field/Off-Field Strength.",
+    "desc": "Each character sharing the same Bond as this character provides the current character with <unbreak>15%</unbreak> On-Field/Off-Field Strength.",
     "icon_path": "SpriteOutput/GridFight/MainCharacterBuff/100006.png",
     "param_list": [
       0.15
@@ -2424,7 +2424,7 @@
   "100007": {
     "id": 100007,
     "name": "Heavenly Great Khan",
-    "desc": "This character gains <unbreak>#1[i]%</unbreak> On/Off-Field Strength. For every 1 non-independent Bond activated by the squad, the entire squad gains <unbreak>#2[i]%</unbreak> On/Off-Field Strength, and this character additionally gains <unbreak>#3[i]</unbreak> times this amount.",
+    "desc": "This character gains <unbreak>20%</unbreak> On/Off-Field Strength. For every 1 non-independent Bond activated by the squad, the entire squad gains <unbreak>3%</unbreak> On/Off-Field Strength, and this character additionally gains <unbreak>2</unbreak> times this amount.",
     "icon_path": "SpriteOutput/GridFight/MainCharacterBuff/100007.png",
     "param_list": [
       0.2,
@@ -2444,7 +2444,7 @@
     "is_carry": true,
     "trait_id": 0,
     "remark": {
-      "desc": "Current Boost: <variable name=SpotLight100007_SavedValue01 factor=<unbreak>#1[i]</unbreak> format=i%>",
+      "desc": "Current Boost: x",
       "param_list": [
         0.01
       ]
@@ -2453,7 +2453,7 @@
   "100008": {
     "id": 100008,
     "name": "Omni-Tier Resonance",
-    "desc": "This character's On-Field/Off-Field Strength increases by <unbreak>#1[i]%</unbreak>. When deployed characters include 1/2/3/4/5-Cost characters, this character gains <unbreak>#2[i]%</unbreak> Lucky Strike Rate.",
+    "desc": "This character's On-Field/Off-Field Strength increases by <unbreak>70%</unbreak>. When deployed characters include 1/2/3/4/5-Cost characters, this character gains <unbreak>35%</unbreak> Lucky Strike Rate.",
     "icon_path": "SpriteOutput/GridFight/MainCharacterBuff/100008.png",
     "param_list": [
       0.7,
@@ -2509,7 +2509,7 @@
   "100111": {
     "id": 100111,
     "name": "Alchemy",
-    "desc": "Immediately deducts <unbreak>#1[i]</unbreak> Gold Coins. After <unbreak>#2[i]</unbreak> Node(s), obtain <unbreak>#3[i]</unbreak> Gold Coins, and this character gains <unbreak>#4[i]%</unbreak> On-Field/Off-Field Strength.",
+    "desc": "Immediately deducts <unbreak>20</unbreak> Gold Coins. After <unbreak>3</unbreak> Node(s), obtain <unbreak>40</unbreak> Gold Coins, and this character gains <unbreak>80%</unbreak> On-Field/Off-Field Strength.",
     "icon_path": "SpriteOutput/GridFight/MainCharacterBuff/100111.png",
     "param_list": [
       20,
@@ -2534,7 +2534,7 @@
   "100112": {
     "id": 100112,
     "name": "Manic Streak",
-    "desc": "Upon a Perfect Clear, this character gains 1 stack of \"Unstoppable\": Increases On-Field/Off-Field Strength by <unbreak>#1[i]%</unbreak> and SPD Amplification by <unbreak>#2[i]%</unbreak>. Otherwise, the number of stacks is halved.",
+    "desc": "Upon a Perfect Clear, this character gains 1 stack of \"Unstoppable\": Increases On-Field/Off-Field Strength by <unbreak>25%</unbreak> and SPD Amplification by <unbreak>5%</unbreak>. Otherwise, the number of stacks is halved.",
     "icon_path": "SpriteOutput/GridFight/MainCharacterBuff/100112.png",
     "param_list": [
       0.25,
@@ -2578,7 +2578,7 @@
     "is_carry": true,
     "trait_id": 400502,
     "remark": {
-      "desc": "<gainotherroletrait>Shifu:</gainotherroletrait>{SPACE}",
+      "desc": "Shifu: ",
       "param_list": []
     }
   }
