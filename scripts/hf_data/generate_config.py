@@ -4,7 +4,15 @@ from datetime import datetime
 from json import dumps as json_dumps
 from json import load as json_load
 
-KNOWN_SUFFIXES = ["char", "pf", "as", "aa", "build"]
+KNOWN_SUFFIXES = ["char", "pf", "as", "aa", "build", "cw"]
+
+CW_VERSION_START_DATE = "17/12/2026"
+CW_CONFIG = {
+    "ver": "4.7.1",
+    "name": "Voyage Into the Canvas",
+    "start": "11/11/2026",
+    "end": "xx/xx/xxxx",
+}
 
 ENDGAME_NAMES = {
     "moc": "Memory of Chaos",
@@ -53,6 +61,11 @@ def get_version_map(
             "pf": None,
             "as": None,
             "aa": None,
+            "cw": (
+                dict(CW_CONFIG)
+                if get_date(collect_date) >= get_date(CW_VERSION_START_DATE)
+                else None
+            ),
         }
 
     for filename in sorted(filenames):

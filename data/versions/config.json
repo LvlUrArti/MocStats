@@ -9,7 +9,8 @@
     },
     "pf": null,
     "as": null,
-    "aa": null
+    "aa": null,
+    "cw": null
   },
   "1.1.1": {
     "collect_date": "17/06/2023",
@@ -21,7 +22,8 @@
     },
     "pf": null,
     "as": null,
-    "aa": null
+    "aa": null,
+    "cw": null
   },
   "1.1.1.2": {
     "collect_date": "24/06/2023",
@@ -33,7 +35,8 @@
     },
     "pf": null,
     "as": null,
-    "aa": null
+    "aa": null,
+    "cw": null
   },
   "1.1.2": {
     "collect_date": "01/07/2023",
@@ -45,7 +48,8 @@
     },
     "pf": null,
     "as": null,
-    "aa": null
+    "aa": null,
+    "cw": null
   },
   "1.1.2.2": {
     "collect_date": "07/07/2023",
@@ -57,7 +61,8 @@
     },
     "pf": null,
     "as": null,
-    "aa": null
+    "aa": null,
+    "cw": null
   },
   "1.1.3": {
     "collect_date": "21/07/2023",
@@ -69,7 +74,8 @@
     },
     "pf": null,
     "as": null,
-    "aa": null
+    "aa": null,
+    "cw": null
   },
   "1.2.1": {
     "collect_date": "03/08/2023",
@@ -81,7 +87,8 @@
     },
     "pf": null,
     "as": null,
-    "aa": null
+    "aa": null,
+    "cw": null
   },
   "1.2.2": {
     "collect_date": "18/08/2023",
@@ -93,7 +100,8 @@
     },
     "pf": null,
     "as": null,
-    "aa": null
+    "aa": null,
+    "cw": null
   },
   "1.2.3": {
     "collect_date": "26/08/2023",
@@ -105,7 +113,8 @@
     },
     "pf": null,
     "as": null,
-    "aa": null
+    "aa": null,
+    "cw": null
   },
   "1.3.1": {
     "collect_date": "08/09/2023",
@@ -117,7 +126,8 @@
     },
     "pf": null,
     "as": null,
-    "aa": null
+    "aa": null,
+    "cw": null
   },
   "1.3.2": {
     "collect_date": "23/09/2023",
@@ -129,7 +139,8 @@
     },
     "pf": null,
     "as": null,
-    "aa": null
+    "aa": null,
+    "cw": null
   },
   "1.3.3": {
     "collect_date": "06/10/2023",
@@ -141,7 +152,8 @@
     },
     "pf": null,
     "as": null,
-    "aa": null
+    "aa": null,
+    "cw": null
   },
   "1.4.1": {
     "collect_date": "20/10/2023",
@@ -153,7 +165,8 @@
     },
     "pf": null,
     "as": null,
-    "aa": null
+    "aa": null,
+    "cw": null
   },
   "1.4.2": {
     "collect_date": "03/11/2023",
@@ -165,7 +178,8 @@
     },
     "pf": null,
     "as": null,
-    "aa": null
+    "aa": null,
+    "cw": null
   },
   "1.4.3": {
     "collect_date": "18/11/2023",
@@ -177,7 +191,8 @@
     },
     "pf": null,
     "as": null,
-    "aa": null
+    "aa": null,
+    "cw": null
   },
   "1.5.1": {
     "collect_date": "01/12/2023",
@@ -189,7 +204,8 @@
     },
     "pf": null,
     "as": null,
-    "aa": null
+    "aa": null,
+    "cw": null
   },
   "1.5.2": {
     "collect_date": "14/12/2023",
@@ -201,7 +217,8 @@
     },
     "pf": null,
     "as": null,
-    "aa": null
+    "aa": null,
+    "cw": null
   },
   "1.6.1": {
     "collect_date": "01/01/2024",
@@ -213,7 +230,8 @@
     },
     "pf": null,
     "as": null,
-    "aa": null
+    "aa": null,
+    "cw": null
   },
   "1.6.2": {
     "collect_date": "11/01/2024",
@@ -225,7 +243,8 @@
       "end": "19/02/2024"
     },
     "as": null,
-    "aa": null
+    "aa": null,
+    "cw": null
   },
   "1.6.3": {
     "collect_date": "25/01/2024",
@@ -237,7 +256,8 @@
     },
     "pf": null,
     "as": null,
-    "aa": null
+    "aa": null,
+    "cw": null
   },
   "2.0.1": {
     "collect_date": "09/02/2024",
@@ -249,7 +269,8 @@
       "end": "18/03/2024"
     },
     "as": null,
-    "aa": null
+    "aa": null,
+    "cw": null
   },
   "2.0.2": {
     "collect_date": "24/02/2024",
@@ -261,7 +282,8 @@
     },
     "pf": null,
     "as": null,
-    "aa": null
+    "aa": null,
+    "cw": null
   },
   "2.0.3": {
     "collect_date": "07/03/2024",
@@ -273,7 +295,8 @@
       "end": "15/04/2024"
     },
     "as": null,
-    "aa": null
+    "aa": null,
+    "cw": null
   },
   "2.0.4": {
     "collect_date": "20/03/2024",
@@ -285,7 +308,8 @@
     },
     "pf": null,
     "as": null,
-    "aa": null
+    "aa": null,
+    "cw": null
   },
   "2.1.1": {
     "collect_date": "05/04/2024",
@@ -297,7 +321,8 @@
       "end": "13/05/2024"
     },
     "as": null,
-    "aa": null
+    "aa": null,
+    "cw": null
   },
   "2.1.2": {
     "collect_date": "20/04/2024",
@@ -309,7 +334,8 @@
     },
     "pf": null,
     "as": null,
-    "aa": null
+    "aa": null,
+    "cw": null
   },
   "2.1.3": {
     "collect_date": "07/05/2024",
@@ -321,7 +347,8 @@
       "end": "10/06/2024"
     },
     "as": null,
-    "aa": null
+    "aa": null,
+    "cw": null
   },
   "2.1.4": {
     "collect_date": "17/05/2024",
@@ -333,7 +360,8 @@
     },
     "pf": null,
     "as": null,
-    "aa": null
+    "aa": null,
+    "cw": null
   },
   "2.2.1": {
     "collect_date": "31/05/2024",
@@ -345,7 +373,8 @@
       "end": "08/07/2024"
     },
     "as": null,
-    "aa": null
+    "aa": null,
+    "cw": null
   },
   "2.2.2": {
     "collect_date": "13/06/2024",
@@ -357,7 +386,8 @@
     },
     "pf": null,
     "as": null,
-    "aa": null
+    "aa": null,
+    "cw": null
   },
   "2.3.1": {
     "collect_date": "23/06/2024",
@@ -369,7 +399,8 @@
       "start": "17/06/2024",
       "end": "05/08/2024"
     },
-    "aa": null
+    "aa": null,
+    "cw": null
   },
   "2.3.2": {
     "collect_date": "12/07/2024",
@@ -381,7 +412,8 @@
       "end": "19/08/2024"
     },
     "as": null,
-    "aa": null
+    "aa": null,
+    "cw": null
   },
   "2.3.3": {
     "collect_date": "26/07/2024",
@@ -393,7 +425,8 @@
     },
     "pf": null,
     "as": null,
-    "aa": null
+    "aa": null,
+    "cw": null
   },
   "2.4.1": {
     "collect_date": "10/08/2024",
@@ -405,7 +438,8 @@
       "start": "05/08/2024",
       "end": "16/09/2024"
     },
-    "aa": null
+    "aa": null,
+    "cw": null
   },
   "2.4.2": {
     "collect_date": "24/08/2024",
@@ -417,7 +451,8 @@
       "end": "30/09/2024"
     },
     "as": null,
-    "aa": null
+    "aa": null,
+    "cw": null
   },
   "2.4.3": {
     "collect_date": "07/09/2024",
@@ -429,7 +464,8 @@
     },
     "pf": null,
     "as": null,
-    "aa": null
+    "aa": null,
+    "cw": null
   },
   "2.5.1": {
     "collect_date": "21/09/2024",
@@ -441,7 +477,8 @@
       "start": "16/09/2024",
       "end": "28/10/2024"
     },
-    "aa": null
+    "aa": null,
+    "cw": null
   },
   "2.5.2": {
     "collect_date": "05/10/2024",
@@ -453,7 +490,8 @@
       "end": "11/11/2024"
     },
     "as": null,
-    "aa": null
+    "aa": null,
+    "cw": null
   },
   "2.5.3": {
     "collect_date": "19/10/2024",
@@ -465,7 +503,8 @@
     },
     "pf": null,
     "as": null,
-    "aa": null
+    "aa": null,
+    "cw": null
   },
   "2.6.1": {
     "collect_date": "01/11/2024",
@@ -477,7 +516,8 @@
       "start": "28/10/2024",
       "end": "09/12/2024"
     },
-    "aa": null
+    "aa": null,
+    "cw": null
   },
   "2.6.2": {
     "collect_date": "15/11/2024",
@@ -489,7 +529,8 @@
       "end": "23/12/2024"
     },
     "as": null,
-    "aa": null
+    "aa": null,
+    "cw": null
   },
   "2.6.3": {
     "collect_date": "29/11/2024",
@@ -501,7 +542,8 @@
     },
     "pf": null,
     "as": null,
-    "aa": null
+    "aa": null,
+    "cw": null
   },
   "2.7.1": {
     "collect_date": "13/12/2024",
@@ -513,7 +555,8 @@
       "start": "09/12/2024",
       "end": "20/01/2025"
     },
-    "aa": null
+    "aa": null,
+    "cw": null
   },
   "2.7.2": {
     "collect_date": "01/01/2025",
@@ -525,7 +568,8 @@
       "end": "03/02/2025"
     },
     "as": null,
-    "aa": null
+    "aa": null,
+    "cw": null
   },
   "2.7.3_old": {
     "collect_date": "11/01/2025",
@@ -537,7 +581,8 @@
     },
     "pf": null,
     "as": null,
-    "aa": null
+    "aa": null,
+    "cw": null
   },
   "3.0.1": {
     "collect_date": "23/01/2025",
@@ -549,7 +594,8 @@
       "start": "20/01/2025",
       "end": "03/03/2025"
     },
-    "aa": null
+    "aa": null,
+    "cw": null
   },
   "3.0.2": {
     "collect_date": "08/02/2025",
@@ -561,7 +607,8 @@
       "end": "17/03/2025"
     },
     "as": null,
-    "aa": null
+    "aa": null,
+    "cw": null
   },
   "2.7.3": {
     "collect_date": "16/02/2025",
@@ -573,7 +620,8 @@
     },
     "pf": null,
     "as": null,
-    "aa": null
+    "aa": null,
+    "cw": null
   },
   "3.0.3": {
     "collect_date": "21/02/2025",
@@ -595,7 +643,8 @@
       "start": "20/01/2025",
       "end": "03/03/2025"
     },
-    "aa": null
+    "aa": null,
+    "cw": null
   },
   "3.1.1": {
     "collect_date": "07/03/2025",
@@ -617,7 +666,8 @@
       "start": "03/03/2025",
       "end": "14/04/2025"
     },
-    "aa": null
+    "aa": null,
+    "cw": null
   },
   "3.1.2": {
     "collect_date": "24/03/2025",
@@ -639,7 +689,8 @@
       "start": "03/03/2025",
       "end": "14/04/2025"
     },
-    "aa": null
+    "aa": null,
+    "cw": null
   },
   "3.1.3": {
     "collect_date": "05/04/2025",
@@ -661,7 +712,8 @@
       "start": "03/03/2025",
       "end": "14/04/2025"
     },
-    "aa": null
+    "aa": null,
+    "cw": null
   },
   "3.2.1": {
     "collect_date": "18/04/2025",
@@ -683,7 +735,8 @@
       "start": "14/04/2025",
       "end": "26/05/2025"
     },
-    "aa": null
+    "aa": null,
+    "cw": null
   },
   "3.2.2": {
     "collect_date": "02/05/2025",
@@ -705,7 +758,8 @@
       "start": "14/04/2025",
       "end": "26/05/2025"
     },
-    "aa": null
+    "aa": null,
+    "cw": null
   },
   "3.2.3": {
     "collect_date": "17/05/2025",
@@ -727,7 +781,8 @@
       "start": "14/04/2025",
       "end": "26/05/2025"
     },
-    "aa": null
+    "aa": null,
+    "cw": null
   },
   "3.3.1": {
     "collect_date": "31/05/2025",
@@ -749,7 +804,8 @@
       "start": "26/05/2025",
       "end": "07/07/2025"
     },
-    "aa": null
+    "aa": null,
+    "cw": null
   },
   "3.3.2": {
     "collect_date": "16/06/2025",
@@ -771,7 +827,8 @@
       "start": "26/05/2025",
       "end": "07/07/2025"
     },
-    "aa": null
+    "aa": null,
+    "cw": null
   },
   "3.3.3": {
     "collect_date": "27/06/2025",
@@ -793,7 +850,8 @@
       "start": "26/05/2025",
       "end": "07/07/2025"
     },
-    "aa": null
+    "aa": null,
+    "cw": null
   },
   "3.3.4": {
     "collect_date": "06/07/2025",
@@ -815,7 +873,8 @@
       "start": "26/05/2025",
       "end": "07/07/2025"
     },
-    "aa": null
+    "aa": null,
+    "cw": null
   },
   "3.4.1": {
     "collect_date": "15/07/2025",
@@ -837,7 +896,8 @@
       "start": "07/07/2025",
       "end": "18/08/2025"
     },
-    "aa": null
+    "aa": null,
+    "cw": null
   },
   "3.4.2": {
     "collect_date": "25/07/2025",
@@ -859,7 +919,8 @@
       "start": "07/07/2025",
       "end": "18/08/2025"
     },
-    "aa": null
+    "aa": null,
+    "cw": null
   },
   "3.4.3": {
     "collect_date": "08/08/2025",
@@ -881,7 +942,8 @@
       "start": "07/07/2025",
       "end": "18/08/2025"
     },
-    "aa": null
+    "aa": null,
+    "cw": null
   },
   "3.5.1": {
     "collect_date": "22/08/2025",
@@ -903,7 +965,8 @@
       "start": "18/08/2025",
       "end": "29/09/2025"
     },
-    "aa": null
+    "aa": null,
+    "cw": null
   },
   "3.5.2": {
     "collect_date": "07/09/2025",
@@ -925,7 +988,8 @@
       "start": "18/08/2025",
       "end": "29/09/2025"
     },
-    "aa": null
+    "aa": null,
+    "cw": null
   },
   "3.5.3": {
     "collect_date": "19/09/2025",
@@ -947,7 +1011,8 @@
       "start": "18/08/2025",
       "end": "29/09/2025"
     },
-    "aa": null
+    "aa": null,
+    "cw": null
   },
   "3.6.1": {
     "collect_date": "05/10/2025",
@@ -974,7 +1039,8 @@
       "name": "Intellitron Endgame",
       "start": "23/09/2025",
       "end": "04/11/2025"
-    }
+    },
+    "cw": null
   },
   "3.6.2": {
     "collect_date": "19/10/2025",
@@ -1001,7 +1067,8 @@
       "name": "Intellitron Endgame",
       "start": "23/09/2025",
       "end": "04/11/2025"
-    }
+    },
+    "cw": null
   },
   "3.6.3": {
     "collect_date": "01/11/2025",
@@ -1028,7 +1095,8 @@
       "name": "Intellitron Endgame",
       "start": "23/09/2025",
       "end": "04/11/2025"
-    }
+    },
+    "cw": null
   },
   "3.6.3.2": {
     "collect_date": "10/11/2025",
@@ -1055,7 +1123,8 @@
       "name": "Illusory Realm of the Blazing Sun",
       "start": "04/11/2025",
       "end": "16/12/2025"
-    }
+    },
+    "cw": null
   },
   "3.7.1": {
     "collect_date": "15/11/2025",
@@ -1082,7 +1151,8 @@
       "name": "Illusory Realm of the Blazing Sun",
       "start": "04/11/2025",
       "end": "16/12/2025"
-    }
+    },
+    "cw": null
   },
   "3.7.2": {
     "collect_date": "28/11/2025",
@@ -1109,7 +1179,8 @@
       "name": "Illusory Realm of the Blazing Sun",
       "start": "04/11/2025",
       "end": "16/12/2025"
-    }
+    },
+    "cw": null
   },
   "3.7.3": {
     "collect_date": "12/12/2025",
@@ -1136,7 +1207,8 @@
       "name": "Illusory Realm of the Blazing Sun",
       "start": "04/11/2025",
       "end": "16/12/2025"
-    }
+    },
+    "cw": null
   },
   "3.8.1": {
     "collect_date": "27/12/2025",
@@ -1163,7 +1235,8 @@
       "name": "Dissonance",
       "start": "16/12/2025",
       "end": "12/02/2026"
-    }
+    },
+    "cw": null
   },
   "3.8.2": {
     "collect_date": "09/01/2026",
@@ -1190,7 +1263,8 @@
       "name": "Dissonance",
       "start": "16/12/2025",
       "end": "12/02/2026"
-    }
+    },
+    "cw": null
   },
   "3.8.3": {
     "collect_date": "23/01/2026",
@@ -1217,7 +1291,8 @@
       "name": "Dissonance",
       "start": "16/12/2025",
       "end": "12/02/2026"
-    }
+    },
+    "cw": null
   },
   "3.8.4": {
     "collect_date": "06/02/2026",
@@ -1244,7 +1319,8 @@
       "name": "Dissonance",
       "start": "16/12/2025",
       "end": "12/02/2026"
-    }
+    },
+    "cw": null
   },
   "4.0.1": {
     "collect_date": "22/02/2026",
@@ -1271,7 +1347,8 @@
       "name": "Cyber Crisis",
       "start": "12/02/2026",
       "end": "24/03/2026"
-    }
+    },
+    "cw": null
   },
   "4.0.2": {
     "collect_date": "06/03/2026",
@@ -1298,7 +1375,8 @@
       "name": "Cyber Crisis",
       "start": "12/02/2026",
       "end": "24/03/2026"
-    }
+    },
+    "cw": null
   },
   "4.1.1": {
     "collect_date": "03/04/2026",
@@ -1325,7 +1403,8 @@
       "name": "Don't Mess With Pom-Pom",
       "start": "24/03/2026",
       "end": "21/04/2026"
-    }
+    },
+    "cw": null
   },
   "4.1.2": {
     "collect_date": "19/04/2026",
@@ -1352,7 +1431,8 @@
       "name": "Don't Mess With Pom-Pom",
       "start": "24/03/2026",
       "end": "21/04/2026"
-    }
+    },
+    "cw": null
   },
   "4.2.1": {
     "collect_date": "02/05/2026",
@@ -1379,7 +1459,8 @@
       "name": "Happiness Syntax",
       "start": "21/04/2026",
       "end": "31/05/2026"
-    }
+    },
+    "cw": null
   },
   "4.2.2": {
     "collect_date": "16/05/2026",
@@ -1406,7 +1487,8 @@
       "name": "Happiness Syntax",
       "start": "21/04/2026",
       "end": "31/05/2026"
-    }
+    },
+    "cw": null
   },
   "4.2.3": {
     "collect_date": "29/05/2026",
@@ -1433,7 +1515,8 @@
       "name": "Happiness Syntax",
       "start": "21/04/2026",
       "end": "31/05/2026"
-    }
+    },
+    "cw": null
   },
   "4.3.1": {
     "collect_date": "11/06/2026",
@@ -1460,7 +1543,8 @@
       "name": "The Humming Laughter",
       "start": "31/05/2026",
       "end": "14/07/2026"
-    }
+    },
+    "cw": null
   },
   "4.3.2": {
     "collect_date": "25/06/2026",
@@ -1487,7 +1571,8 @@
       "name": "The Humming Laughter",
       "start": "31/05/2026",
       "end": "14/07/2026"
-    }
+    },
+    "cw": null
   },
   "4.4.1": {
     "collect_date": "28/07/2026",
@@ -1514,7 +1599,8 @@
       "name": "Enwreathed by the World",
       "start": "14/07/2026",
       "end": "25/08/2026"
-    }
+    },
+    "cw": null
   },
   "4.4.2": {
     "collect_date": "06/08/2026",
@@ -1541,7 +1627,8 @@
       "name": "Enwreathed by the World",
       "start": "14/07/2026",
       "end": "25/08/2026"
-    }
+    },
+    "cw": null
   },
   "4.4.3": {
     "collect_date": "20/08/2026",
@@ -1568,7 +1655,8 @@
       "name": "Enwreathed by the World",
       "start": "14/07/2026",
       "end": "25/08/2026"
-    }
+    },
+    "cw": null
   },
   "4.5.1": {
     "collect_date": "03/09/2026",
@@ -1595,7 +1683,8 @@
       "name": "Return of the Legion",
       "start": "25/08/2026",
       "end": "28/09/2026"
-    }
+    },
+    "cw": null
   },
   "4.5.2": {
     "collect_date": "17/09/2026",
@@ -1622,7 +1711,8 @@
       "name": "Return of the Legion",
       "start": "25/08/2026",
       "end": "28/09/2026"
-    }
+    },
+    "cw": null
   },
   "4.6.1": {
     "collect_date": "01/10/2026",
@@ -1649,7 +1739,8 @@
       "name": "Return to Roots",
       "start": "28/09/2026",
       "end": "11/11/2026"
-    }
+    },
+    "cw": null
   },
   "4.6.2": {
     "collect_date": "14/10/2026",
@@ -1676,7 +1767,8 @@
       "name": "Return to Roots",
       "start": "28/09/2026",
       "end": "11/11/2026"
-    }
+    },
+    "cw": null
   },
   "4.6.3": {
     "collect_date": "22/10/2026",
@@ -1703,7 +1795,8 @@
       "name": "Return to Roots",
       "start": "28/09/2026",
       "end": "11/11/2026"
-    }
+    },
+    "cw": null
   },
   "4.6.4": {
     "collect_date": "05/11/2026",
@@ -1730,7 +1823,8 @@
       "name": "Return to Roots",
       "start": "28/09/2026",
       "end": "11/11/2026"
-    }
+    },
+    "cw": null
   },
   "4.7.1": {
     "collect_date": "18/11/2026",
@@ -1757,7 +1851,8 @@
       "name": "Hidden Stage",
       "start": "11/11/2026",
       "end": "23/12/2026"
-    }
+    },
+    "cw": null
   },
   "4.7.2": {
     "collect_date": "03/12/2026",
@@ -1784,7 +1879,8 @@
       "name": "Hidden Stage",
       "start": "11/11/2026",
       "end": "23/12/2026"
-    }
+    },
+    "cw": null
   },
   "4.7.3": {
     "collect_date": "17/12/2026",
@@ -1811,6 +1907,12 @@
       "name": "Hidden Stage",
       "start": "11/11/2026",
       "end": "23/12/2026"
+    },
+    "cw": {
+      "ver": "4.7.1",
+      "name": "Voyage Into the Canvas",
+      "start": "11/11/2026",
+      "end": "xx/xx/xxxx"
     }
   }
 }
