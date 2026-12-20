@@ -59,7 +59,9 @@ def get_version_map(filenames: list[str]) -> dict[str, list[dict[str, str]]]:
 
     for filename in sorted(filenames):
         # Remove supported extensions
-        name_no_ext: str = filename.replace(".csv", "").replace(".json", "")
+        name_no_ext: str = (
+            filename.replace(".csv", "").replace(".json", "").replace(".jsonl", "")
+        )
 
         version: str = ""
         split_name: str = ""
@@ -114,7 +116,7 @@ def scan_upload_and_clean() -> None:
     files_to_upload = [
         f
         for f in listdir(LOCAL_DATA_DIR)
-        if (f.endswith((".csv", ".json")) and f.startswith(RECENT_PHASE))
+        if (f.endswith((".csv", ".json", ".jsonl")) and f.startswith(RECENT_PHASE))
     ]
 
     if not files_to_upload:
