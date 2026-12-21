@@ -60,7 +60,7 @@ def get_version_map(filenames: list[str]) -> dict[str, list[dict[str, str]]]:
     for filename in sorted(filenames):
         # Remove supported extensions
         name_no_ext: str = (
-            filename.replace(".csv", "").replace(".json", "").replace(".jsonl", "")
+            filename.replace(".csv", "").replace(".jsonl", "").replace(".json", "")
         )
 
         version: str = ""
