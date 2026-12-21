@@ -99,7 +99,7 @@ async def main() -> None:
             "level",
             "cons",
             "weapon",
-            "weapon_superimpose",
+            "superimpose",
             "element",
             "artifacts",
             "relics",
