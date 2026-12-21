@@ -30,7 +30,7 @@ real_suffix = "_real" if is_real_suffix else ""
 # Define known suffixes (DO NOT include the underscore).
 # If a file ends in "_char.csv", it will be treated as the 'char' split.
 # Any part of the filename BEFORE the suffix becomes the Version ID.
-KNOWN_SUFFIXES: list[str] = ["char", "pf", "as", "aa", "build"]
+KNOWN_SUFFIXES: list[str] = ["char", "pf", "cw", "as", "aa", "build"]
 
 # Where to look for NEW files to upload
 LOCAL_DATA_DIR = f"../../data/raw_csvs{real_suffix}"
