@@ -7,7 +7,8 @@
     "icon_path": "SpriteOutput/GridFight/Equipment/350101.png",
     "consumable_rule": "",
     "if_stack": true,
-    "if_consume": true
+    "if_consume": true,
+    "icon_id": 350101
   },
   "350102": {
     "type": "Consumable",
@@ -17,7 +18,8 @@
     "icon_path": "SpriteOutput/GridFight/Equipment/350102.png",
     "consumable_rule": "",
     "if_stack": false,
-    "if_consume": false
+    "if_consume": false,
+    "icon_id": 350102
   },
   "350103": {
     "type": "Consumable",
@@ -27,7 +29,8 @@
     "icon_path": "SpriteOutput/GridFight/Equipment/350103.png",
     "consumable_rule": "Roll",
     "if_stack": true,
-    "if_consume": true
+    "if_consume": true,
+    "icon_id": 350103
   },
   "350104": {
     "type": "Consumable",
@@ -37,7 +40,8 @@
     "icon_path": "SpriteOutput/GridFight/Equipment/350104.png",
     "consumable_rule": "Upgrade",
     "if_stack": false,
-    "if_consume": true
+    "if_consume": true,
+    "icon_id": 350104
   },
   "350105": {
     "type": "Consumable",
@@ -50,7 +54,8 @@
     "icon_path": "SpriteOutput/GridFight/Equipment/350105.png",
     "consumable_rule": "Copy",
     "if_stack": true,
-    "if_consume": true
+    "if_consume": true,
+    "icon_id": 350105
   },
   "350106": {
     "type": "Consumable",
@@ -63,7 +68,8 @@
     "icon_path": "SpriteOutput/GridFight/Equipment/350106.png",
     "consumable_rule": "Copy",
     "if_stack": true,
-    "if_consume": true
+    "if_consume": true,
+    "icon_id": 350106
   },
   "350201": {
     "type": "Equipment",
@@ -85,7 +91,8 @@
       }
     ],
     "craft": [],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 350201
   },
   "350202": {
     "type": "Equipment",
@@ -107,7 +114,8 @@
       }
     ],
     "craft": [],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 350202
   },
   "350203": {
     "type": "Equipment",
@@ -129,7 +137,8 @@
       }
     ],
     "craft": [],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 350203
   },
   "350204": {
     "type": "Equipment",
@@ -151,7 +160,8 @@
       }
     ],
     "craft": [],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 350204
   },
   "350205": {
     "type": "Equipment",
@@ -173,7 +183,8 @@
       }
     ],
     "craft": [],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 350205
   },
   "350206": {
     "type": "Equipment",
@@ -195,7 +206,8 @@
       }
     ],
     "craft": [],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 350206
   },
   "350207": {
     "type": "Equipment",
@@ -217,7 +229,8 @@
       }
     ],
     "craft": [],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 350207
   },
   "350208": {
     "type": "Equipment",
@@ -239,7 +252,8 @@
       }
     ],
     "craft": [],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 350208
   },
   "35100001": {
     "type": "Equipment",
@@ -272,7 +286,8 @@
       }
     ],
     "craft": [],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 35030107
   },
   "35100002": {
     "type": "Equipment",
@@ -301,7 +316,8 @@
       }
     ],
     "craft": [],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 35030203
   },
   "35100003": {
     "type": "Equipment",
@@ -343,7 +359,8 @@
       }
     ],
     "craft": [],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 35030307
   },
   "35100011": {
     "type": "Equipment",
@@ -376,7 +393,8 @@
       }
     ],
     "craft": [],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 35030107
   },
   "35100012": {
     "type": "Equipment",
@@ -405,7 +423,8 @@
       }
     ],
     "craft": [],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 35030203
   },
   "35100013": {
     "type": "Equipment",
@@ -447,7 +466,8 @@
       }
     ],
     "craft": [],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 35030307
   },
   "350601": {
     "type": "Equipment",
@@ -461,7 +481,8 @@
     "category": "Material",
     "general_property_list": [],
     "craft": [],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 350601
   },
   "350602": {
     "type": "Equipment",
@@ -475,7 +496,8 @@
     "category": "Material",
     "general_property_list": [],
     "craft": [],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 350602
   },
   "350701": {
     "type": "Equipment",
@@ -495,7 +517,8 @@
       350601,
       350601
     ],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 350701
   },
   "35051001": {
     "type": "Equipment",
@@ -516,7 +539,8 @@
       }
     ],
     "craft": [],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 35051001
   },
   "35051003": {
     "type": "Equipment",
@@ -540,7 +564,8 @@
       350601,
       350208
     ],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 35051003
   },
   "35051005": {
     "type": "Equipment",
@@ -564,7 +589,8 @@
       350601,
       350206
     ],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 35051005
   },
   "35051006": {
     "type": "Equipment",
@@ -588,7 +614,8 @@
       350601,
       350207
     ],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 35051006
   },
   "35051007": {
     "type": "Equipment",
@@ -612,7 +639,8 @@
       350601,
       350202
     ],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 35051007
   },
   "35051008": {
     "type": "Equipment",
@@ -636,7 +664,8 @@
       350601,
       350205
     ],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 35051008
   },
   "35051010": {
     "type": "Equipment",
@@ -660,7 +689,8 @@
       350601,
       350204
     ],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 35051010
   },
   "35051011": {
     "type": "Equipment",
@@ -684,7 +714,8 @@
       350601,
       350201
     ],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 35051011
   },
   "35051012": {
     "type": "Equipment",
@@ -708,7 +739,8 @@
       350601,
       350203
     ],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 35051012
   },
   "35052001": {
     "type": "Equipment",
@@ -734,7 +766,8 @@
       350602,
       350201
     ],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 35052001
   },
   "35052002": {
     "type": "Equipment",
@@ -766,7 +799,8 @@
       350602,
       350207
     ],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 35052002
   },
   "35052003": {
     "type": "Equipment",
@@ -792,7 +826,8 @@
       350602,
       350204
     ],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 35052003
   },
   "35052004": {
     "type": "Equipment",
@@ -818,7 +853,8 @@
       350602,
       350208
     ],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 35052004
   },
   "35052005": {
     "type": "Equipment",
@@ -841,7 +877,8 @@
       }
     ],
     "craft": [],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 35052005
   },
   "35052006": {
     "type": "Equipment",
@@ -868,7 +905,8 @@
       350602,
       350205
     ],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 35052006
   },
   "35052007": {
     "type": "Equipment",
@@ -895,7 +933,8 @@
       350602,
       350203
     ],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 35052007
   },
   "35052008": {
     "type": "Equipment",
@@ -921,7 +960,8 @@
       350602,
       350206
     ],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 35052008
   },
   "35052009": {
     "type": "Equipment",
@@ -944,7 +984,8 @@
       }
     ],
     "craft": [],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 35052009
   },
   "35052010": {
     "type": "Equipment",
@@ -967,7 +1008,8 @@
       }
     ],
     "craft": [],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 35052010
   },
   "35052011": {
     "type": "Equipment",
@@ -993,7 +1035,8 @@
       350602,
       350202
     ],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 35052011
   },
   "99999": {
     "type": "Forge",
@@ -1005,7 +1048,8 @@
     "icon_path": "SpriteOutput/GridFight/GridItem/GridFight_WeaponBox1.png",
     "equip_category": "Basic",
     "func_type": "Equip",
-    "forge_type_desc": "Weapon Box"
+    "forge_type_desc": "Weapon Box",
+    "icon_id": "GridFight_WeaponBox1"
   },
   "99998": {
     "type": "Forge",
@@ -1017,7 +1061,8 @@
     "icon_path": "SpriteOutput/GridFight/GridItem/GridFight_WeaponBox2.png",
     "equip_category": "Craftable",
     "func_type": "Equip",
-    "forge_type_desc": "Weapon Box"
+    "forge_type_desc": "Weapon Box",
+    "icon_id": "GridFight_WeaponBox2"
   },
   "99997": {
     "type": "Forge",
@@ -1029,7 +1074,8 @@
     "icon_path": "SpriteOutput/GridFight/GridItem/GridFight_WeaponBox3.png",
     "equip_category": "Radiant",
     "func_type": "Equip",
-    "forge_type_desc": "Weapon Box"
+    "forge_type_desc": "Weapon Box",
+    "icon_id": "GridFight_WeaponBox3"
   },
   "99996": {
     "type": "Forge",
@@ -1042,7 +1088,8 @@
     "icon_path": "SpriteOutput/GridFight/GridItem/GridFight_RoleBox1.png",
     "equip_category": "Basic",
     "func_type": "Role",
-    "forge_type_desc": "Employment Contract"
+    "forge_type_desc": "Employment Contract",
+    "icon_id": "GridFight_RoleBox1"
   },
   "99995": {
     "type": "Forge",
@@ -1055,7 +1102,8 @@
     "icon_path": "SpriteOutput/GridFight/GridItem/GridFight_RoleBox2.png",
     "equip_category": "Basic",
     "func_type": "Role",
-    "forge_type_desc": "Employment Contract"
+    "forge_type_desc": "Employment Contract",
+    "icon_id": "GridFight_RoleBox2"
   },
   "99994": {
     "type": "Forge",
@@ -1068,7 +1116,8 @@
     "icon_path": "SpriteOutput/GridFight/GridItem/GridFight_RoleBox3.png",
     "equip_category": "Basic",
     "func_type": "Role",
-    "forge_type_desc": "Employment Contract"
+    "forge_type_desc": "Employment Contract",
+    "icon_id": "GridFight_RoleBox3"
   },
   "99993": {
     "type": "Forge",
@@ -1081,7 +1130,8 @@
     "icon_path": "SpriteOutput/GridFight/GridItem/GridFight_RoleBox4.png",
     "equip_category": "Basic",
     "func_type": "Role",
-    "forge_type_desc": "Employment Contract"
+    "forge_type_desc": "Employment Contract",
+    "icon_id": "GridFight_RoleBox4"
   },
   "99992": {
     "type": "Forge",
@@ -1094,7 +1144,8 @@
     "icon_path": "SpriteOutput/GridFight/GridItem/GridFight_RoleBox5.png",
     "equip_category": "Basic",
     "func_type": "Role",
-    "forge_type_desc": "Employment Contract"
+    "forge_type_desc": "Employment Contract",
+    "icon_id": "GridFight_RoleBox5"
   },
   "99991": {
     "type": "Forge",
@@ -1106,7 +1157,8 @@
     "icon_path": "SpriteOutput/GridFight/GridItem/GridFight_StarBook.png",
     "equip_category": "Emblem",
     "func_type": "Equip",
-    "forge_type_desc": "Codex"
+    "forge_type_desc": "Codex",
+    "icon_id": "GridFight_StarBook"
   },
   "350107": {
     "type": "Consumable",
@@ -1118,7 +1170,8 @@
     "icon_path": "SpriteOutput/GridFight/Equipment/350107.png",
     "consumable_rule": "GainRecommendEquip",
     "if_stack": false,
-    "if_consume": true
+    "if_consume": true,
+    "icon_id": 350107
   },
   "352101": {
     "type": "Equipment",
@@ -1170,7 +1223,8 @@
       }
     ],
     "craft": [],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 352101
   },
   "352201": {
     "type": "Equipment",
@@ -1222,7 +1276,8 @@
       }
     ],
     "craft": [],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 352201
   },
   "99990": {
     "type": "Forge",
@@ -1235,7 +1290,8 @@
     "icon_path": "SpriteOutput/GridFight/GridItem/GridFight_ExpertContract1.png",
     "equip_category": "Emblem",
     "func_type": "Expert",
-    "forge_type_desc": "Invitation"
+    "forge_type_desc": "Invitation",
+    "icon_id": "GridFight_ExpertContract1"
   },
   "35052012": {
     "type": "Equipment",
@@ -1262,7 +1318,8 @@
       350602,
       352101
     ],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 35052012
   },
   "352301": {
     "type": "Equipment",
@@ -1287,7 +1344,8 @@
       }
     ],
     "craft": [],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 352301
   },
   "352302": {
     "type": "Equipment",
@@ -1309,7 +1367,8 @@
       }
     ],
     "craft": [],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 352302
   },
   "352303": {
     "type": "Equipment",
@@ -1334,7 +1393,8 @@
       }
     ],
     "craft": [],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 352303
   },
   "352401": {
     "type": "Equipment",
@@ -1359,7 +1419,8 @@
       }
     ],
     "craft": [],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 352301
   },
   "352402": {
     "type": "Equipment",
@@ -1379,7 +1440,8 @@
       }
     ],
     "craft": [],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 352402
   },
   "352404": {
     "type": "Equipment",
@@ -1399,7 +1461,8 @@
       }
     ],
     "craft": [],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 352404
   },
   "352405": {
     "type": "Equipment",
@@ -1422,7 +1485,8 @@
       }
     ],
     "craft": [],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 352405
   },
   "352406": {
     "type": "Equipment",
@@ -1444,7 +1508,8 @@
       }
     ],
     "craft": [],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 352304
   },
   "352501": {
     "type": "Equipment",
@@ -1468,7 +1533,8 @@
       }
     ],
     "craft": [],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 352301
   },
   "352502": {
     "type": "Equipment",
@@ -1491,7 +1557,8 @@
       }
     ],
     "craft": [],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 352402
   },
   "352503": {
     "type": "Equipment",
@@ -1511,7 +1578,8 @@
       }
     ],
     "craft": [],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 352404
   },
   "352504": {
     "type": "Equipment",
@@ -1534,7 +1602,8 @@
       }
     ],
     "craft": [],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 352405
   },
   "352505": {
     "type": "Equipment",
@@ -1557,7 +1626,8 @@
       }
     ],
     "craft": [],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 352302
   },
   "352506": {
     "type": "Equipment",
@@ -1579,7 +1649,8 @@
       }
     ],
     "craft": [],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 352304
   },
   "352304": {
     "type": "Equipment",
@@ -1601,7 +1672,8 @@
       }
     ],
     "craft": [],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 352304
   },
   "352507": {
     "type": "Equipment",
@@ -1653,7 +1725,8 @@
       }
     ],
     "craft": [],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 352507
   },
   "35030101": {
     "type": "Equipment",
@@ -1680,7 +1753,8 @@
       350201,
       350201
     ],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 35030101
   },
   "35030102": {
     "type": "Equipment",
@@ -1718,7 +1792,8 @@
       350202,
       350201
     ],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 35030102
   },
   "35030103": {
     "type": "Equipment",
@@ -1751,7 +1826,8 @@
       350203,
       350201
     ],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 35030103
   },
   "35030104": {
     "type": "Equipment",
@@ -1792,7 +1868,8 @@
       800902,
       111202,
       131402
-    ]
+    ],
+    "icon_id": 35030104
   },
   "35030105": {
     "type": "Equipment",
@@ -1832,7 +1909,8 @@
       350205,
       350201
     ],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 35030105
   },
   "35030106": {
     "type": "Equipment",
@@ -1867,7 +1945,8 @@
       350206,
       350201
     ],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 35030106
   },
   "35030107": {
     "type": "Equipment",
@@ -1908,7 +1987,8 @@
       110302,
       131702,
       150402
-    ]
+    ],
+    "icon_id": 35030107
   },
   "35030108": {
     "type": "Equipment",
@@ -1940,7 +2020,8 @@
       350208,
       350201
     ],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 35030108
   },
   "35030202": {
     "type": "Equipment",
@@ -1972,7 +2053,8 @@
       350202,
       350202
     ],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 35030202
   },
   "35030203": {
     "type": "Equipment",
@@ -2010,7 +2092,8 @@
       800902,
       130602,
       130902
-    ]
+    ],
+    "icon_id": 35030203
   },
   "35030204": {
     "type": "Equipment",
@@ -2050,7 +2133,8 @@
       120402,
       121202,
       121302
-    ]
+    ],
+    "icon_id": 35030204
   },
   "35030205": {
     "type": "Equipment",
@@ -2089,7 +2173,8 @@
       350205,
       350202
     ],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 35030205
   },
   "35030206": {
     "type": "Equipment",
@@ -2131,7 +2216,8 @@
       141202,
       131302,
       141502
-    ]
+    ],
+    "icon_id": 35030206
   },
   "35030207": {
     "type": "Equipment",
@@ -2164,7 +2250,8 @@
       350207,
       350202
     ],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 35030207
   },
   "35030208": {
     "type": "Equipment",
@@ -2203,7 +2290,8 @@
       350208,
       350202
     ],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 35030208
   },
   "35030303": {
     "type": "Equipment",
@@ -2235,7 +2323,8 @@
       350203,
       350203
     ],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 35030303
   },
   "35030304": {
     "type": "Equipment",
@@ -2275,7 +2364,8 @@
       120402,
       121202,
       122102
-    ]
+    ],
+    "icon_id": 35030304
   },
   "35030305": {
     "type": "Equipment",
@@ -2320,7 +2410,8 @@
       120302,
       121702,
       121802
-    ]
+    ],
+    "icon_id": 35030305
   },
   "35030306": {
     "type": "Equipment",
@@ -2361,7 +2452,8 @@
       350206,
       350203
     ],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 35030306
   },
   "35030307": {
     "type": "Equipment",
@@ -2406,7 +2498,8 @@
       350207,
       350203
     ],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 35030307
   },
   "35030308": {
     "type": "Equipment",
@@ -2451,7 +2544,8 @@
       130602,
       141002,
       150202
-    ]
+    ],
+    "icon_id": 35030308
   },
   "35030404": {
     "type": "Equipment",
@@ -2482,7 +2576,8 @@
       350204,
       350204
     ],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 35030404
   },
   "35030405": {
     "type": "Equipment",
@@ -2524,7 +2619,8 @@
       140802,
       141302,
       121202
-    ]
+    ],
+    "icon_id": 35030405
   },
   "35030406": {
     "type": "Equipment",
@@ -2564,7 +2660,8 @@
       350206,
       350204
     ],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 35030406
   },
   "35030407": {
     "type": "Equipment",
@@ -2605,7 +2702,8 @@
       150702,
       800902,
       130902
-    ]
+    ],
+    "icon_id": 35030407
   },
   "35030408": {
     "type": "Equipment",
@@ -2639,7 +2737,8 @@
       350208,
       350204
     ],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 35030408
   },
   "35030505": {
     "type": "Equipment",
@@ -2679,7 +2778,8 @@
       121102,
       121702,
       121802
-    ]
+    ],
+    "icon_id": 35030505
   },
   "35030506": {
     "type": "Equipment",
@@ -2726,7 +2826,8 @@
       140902,
       141402,
       130402
-    ]
+    ],
+    "icon_id": 35030506
   },
   "35030507": {
     "type": "Equipment",
@@ -2773,7 +2874,8 @@
       130702,
       140202,
       140502
-    ]
+    ],
+    "icon_id": 35030507
   },
   "35030508": {
     "type": "Equipment",
@@ -2807,7 +2909,8 @@
       350208,
       350205
     ],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 35030508
   },
   "35030606": {
     "type": "Equipment",
@@ -2841,7 +2944,8 @@
       150302,
       110502,
       120302
-    ]
+    ],
+    "icon_id": 35030606
   },
   "35030607": {
     "type": "Equipment",
@@ -2887,7 +2991,8 @@
       130402,
       140302,
       140602
-    ]
+    ],
+    "icon_id": 35030607
   },
   "35030608": {
     "type": "Equipment",
@@ -2932,7 +3037,8 @@
     "recommend": [
       130402,
       141402
-    ]
+    ],
+    "icon_id": 35030608
   },
   "35030707": {
     "type": "Equipment",
@@ -2970,7 +3076,8 @@
       131702,
       131002,
       132102
-    ]
+    ],
+    "icon_id": 35030707
   },
   "35030708": {
     "type": "Equipment",
@@ -3011,7 +3118,8 @@
       150202,
       151112,
       131402
-    ]
+    ],
+    "icon_id": 35030708
   },
   "35030808": {
     "type": "Equipment",
@@ -3049,7 +3157,8 @@
       151202,
       122102,
       130802
-    ]
+    ],
+    "icon_id": 35030808
   },
   "35040101": {
     "type": "Equipment",
@@ -3078,7 +3187,8 @@
       }
     ],
     "craft": [],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 35030101
   },
   "35040102": {
     "type": "Equipment",
@@ -3117,7 +3227,8 @@
       }
     ],
     "craft": [],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 35030102
   },
   "35040103": {
     "type": "Equipment",
@@ -3151,7 +3262,8 @@
       }
     ],
     "craft": [],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 35030103
   },
   "35040104": {
     "type": "Equipment",
@@ -3192,7 +3304,8 @@
       800902,
       111202,
       131402
-    ]
+    ],
+    "icon_id": 35030104
   },
   "35040105": {
     "type": "Equipment",
@@ -3231,7 +3344,8 @@
       }
     ],
     "craft": [],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 35030105
   },
   "35040106": {
     "type": "Equipment",
@@ -3265,7 +3379,8 @@
       }
     ],
     "craft": [],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 35030106
   },
   "35040107": {
     "type": "Equipment",
@@ -3306,7 +3421,8 @@
       121202,
       131702,
       150402
-    ]
+    ],
+    "icon_id": 35030107
   },
   "35040108": {
     "type": "Equipment",
@@ -3339,7 +3455,8 @@
       }
     ],
     "craft": [],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 35030108
   },
   "35040202": {
     "type": "Equipment",
@@ -3373,7 +3490,8 @@
       }
     ],
     "craft": [],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 35030202
   },
   "35040203": {
     "type": "Equipment",
@@ -3413,7 +3531,8 @@
       800902,
       130602,
       130902
-    ]
+    ],
+    "icon_id": 35030203
   },
   "35040204": {
     "type": "Equipment",
@@ -3454,7 +3573,8 @@
       120402,
       121202,
       121302
-    ]
+    ],
+    "icon_id": 35030204
   },
   "35040205": {
     "type": "Equipment",
@@ -3493,7 +3613,8 @@
       }
     ],
     "craft": [],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 35030205
   },
   "35040206": {
     "type": "Equipment",
@@ -3534,7 +3655,8 @@
       141202,
       131302,
       141502
-    ]
+    ],
+    "icon_id": 35030206
   },
   "35040207": {
     "type": "Equipment",
@@ -3568,7 +3690,8 @@
       }
     ],
     "craft": [],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 35030207
   },
   "35040208": {
     "type": "Equipment",
@@ -3607,7 +3730,8 @@
       }
     ],
     "craft": [],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 35030208
   },
   "35040303": {
     "type": "Equipment",
@@ -3641,7 +3765,8 @@
       }
     ],
     "craft": [],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 35030303
   },
   "35040304": {
     "type": "Equipment",
@@ -3682,7 +3807,8 @@
       120402,
       121202,
       122102
-    ]
+    ],
+    "icon_id": 35030304
   },
   "35040305": {
     "type": "Equipment",
@@ -3727,7 +3853,8 @@
       120302,
       121702,
       121802
-    ]
+    ],
+    "icon_id": 35030305
   },
   "35040306": {
     "type": "Equipment",
@@ -3766,7 +3893,8 @@
       }
     ],
     "craft": [],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 35030306
   },
   "35040307": {
     "type": "Equipment",
@@ -3810,7 +3938,8 @@
       }
     ],
     "craft": [],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 35030307
   },
   "35040308": {
     "type": "Equipment",
@@ -3855,7 +3984,8 @@
       130602,
       141002,
       150202
-    ]
+    ],
+    "icon_id": 35030308
   },
   "35040404": {
     "type": "Equipment",
@@ -3888,7 +4018,8 @@
       }
     ],
     "craft": [],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 35030404
   },
   "35040405": {
     "type": "Equipment",
@@ -3929,7 +4060,8 @@
       140802,
       141302,
       121202
-    ]
+    ],
+    "icon_id": 35030405
   },
   "35040406": {
     "type": "Equipment",
@@ -3968,7 +4100,8 @@
       }
     ],
     "craft": [],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 35030406
   },
   "35040407": {
     "type": "Equipment",
@@ -4009,7 +4142,8 @@
       150702,
       800902,
       130902
-    ]
+    ],
+    "icon_id": 35030407
   },
   "35040408": {
     "type": "Equipment",
@@ -4043,7 +4177,8 @@
       }
     ],
     "craft": [],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 35030408
   },
   "35040505": {
     "type": "Equipment",
@@ -4084,7 +4219,8 @@
       121102,
       121702,
       121802
-    ]
+    ],
+    "icon_id": 35030505
   },
   "35040506": {
     "type": "Equipment",
@@ -4130,7 +4266,8 @@
       140902,
       141402,
       130402
-    ]
+    ],
+    "icon_id": 35030506
   },
   "35040507": {
     "type": "Equipment",
@@ -4174,7 +4311,8 @@
       130702,
       140202,
       140502
-    ]
+    ],
+    "icon_id": 35030507
   },
   "35040508": {
     "type": "Equipment",
@@ -4208,7 +4346,8 @@
       }
     ],
     "craft": [],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 35030508
   },
   "35040606": {
     "type": "Equipment",
@@ -4244,7 +4383,8 @@
       150302,
       110502,
       120302
-    ]
+    ],
+    "icon_id": 35030606
   },
   "35040607": {
     "type": "Equipment",
@@ -4289,7 +4429,8 @@
       130402,
       140302,
       140602
-    ]
+    ],
+    "icon_id": 35030607
   },
   "35040608": {
     "type": "Equipment",
@@ -4331,7 +4472,8 @@
     "recommend": [
       130402,
       141402
-    ]
+    ],
+    "icon_id": 35030608
   },
   "35040707": {
     "type": "Equipment",
@@ -4371,7 +4513,8 @@
       131702,
       131002,
       132102
-    ]
+    ],
+    "icon_id": 35030707
   },
   "35040708": {
     "type": "Equipment",
@@ -4412,7 +4555,8 @@
       150202,
       151112,
       131402
-    ]
+    ],
+    "icon_id": 35030708
   },
   "35040808": {
     "type": "Equipment",
@@ -4452,7 +4596,8 @@
       151202,
       122102,
       130802
-    ]
+    ],
+    "icon_id": 35030808
   },
   "352601": {
     "type": "Equipment",
@@ -4480,7 +4625,8 @@
       }
     ],
     "craft": [],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 352601
   },
   "352602": {
     "type": "Equipment",
@@ -4508,7 +4654,8 @@
       }
     ],
     "craft": [],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 352602
   },
   "352603": {
     "type": "Equipment",
@@ -4538,7 +4685,8 @@
       }
     ],
     "craft": [],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 352603
   },
   "352604": {
     "type": "Equipment",
@@ -4558,7 +4706,8 @@
       }
     ],
     "craft": [],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 352604
   },
   "352605": {
     "type": "Equipment",
@@ -4610,7 +4759,8 @@
       }
     ],
     "craft": [],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 352605
   },
   "352606": {
     "type": "Equipment",
@@ -4662,7 +4812,8 @@
       }
     ],
     "craft": [],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 352606
   },
   "352607": {
     "type": "Equipment",
@@ -4685,7 +4836,8 @@
       }
     ],
     "craft": [],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 352607
   },
   "352701": {
     "type": "Equipment",
@@ -4713,7 +4865,8 @@
       }
     ],
     "craft": [],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 352601
   },
   "352702": {
     "type": "Equipment",
@@ -4741,7 +4894,8 @@
       }
     ],
     "craft": [],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 352602
   },
   "352703": {
     "type": "Equipment",
@@ -4772,7 +4926,8 @@
       }
     ],
     "craft": [],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 352603
   },
   "352704": {
     "type": "Equipment",
@@ -4794,7 +4949,8 @@
       }
     ],
     "craft": [],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 352604
   },
   "352801": {
     "type": "Equipment",
@@ -4822,7 +4978,8 @@
       }
     ],
     "craft": [],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 352601
   },
   "352802": {
     "type": "Equipment",
@@ -4851,7 +5008,8 @@
       }
     ],
     "craft": [],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 352602
   },
   "352803": {
     "type": "Equipment",
@@ -4882,7 +5040,8 @@
       }
     ],
     "craft": [],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 352603
   },
   "352804": {
     "type": "Equipment",
@@ -4904,7 +5063,8 @@
       }
     ],
     "craft": [],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 352604
   },
   "352608": {
     "type": "Equipment",
@@ -4931,7 +5091,8 @@
       }
     ],
     "craft": [],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 352608
   },
   "35051013": {
     "type": "Equipment",
@@ -4955,7 +5116,8 @@
       }
     ],
     "craft": [],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 35051013
   },
   "352901": {
     "type": "Equipment",
@@ -4972,7 +5134,8 @@
     "category": "Other",
     "general_property_list": [],
     "craft": [],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 352608
   },
   "352705": {
     "type": "Equipment",
@@ -5024,7 +5187,8 @@
       }
     ],
     "craft": [],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 352606
   },
   "352706": {
     "type": "Equipment",
@@ -5076,7 +5240,8 @@
       }
     ],
     "craft": [],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 352606
   },
   "35130999": {
     "type": "Equipment",
@@ -5104,7 +5269,8 @@
     "craft": [],
     "recommend": [
       140602
-    ]
+    ],
+    "icon_id": 35130999
   },
   "355100202": {
     "type": "Equipment",
@@ -5135,7 +5301,8 @@
       120502,
       140102,
       130802
-    ]
+    ],
+    "icon_id": 355100202
   },
   "355100102": {
     "type": "Equipment",
@@ -5165,7 +5332,8 @@
       140202,
       130402,
       100402
-    ]
+    ],
+    "icon_id": 355100102
   },
   "355100302": {
     "type": "Equipment",
@@ -5195,7 +5363,8 @@
       130402,
       131402,
       140602
-    ]
+    ],
+    "icon_id": 355100302
   },
   "355100902": {
     "type": "Equipment",
@@ -5227,7 +5396,8 @@
       121502,
       150102,
       122102
-    ]
+    ],
+    "icon_id": 355100902
   },
   "355101002": {
     "type": "Equipment",
@@ -5258,7 +5428,8 @@
       140302,
       121402,
       150102
-    ]
+    ],
+    "icon_id": 355101002
   },
   "355100802": {
     "type": "Equipment",
@@ -5288,7 +5459,8 @@
       150102,
       131302,
       121402
-    ]
+    ],
+    "icon_id": 355100802
   },
   "355100402": {
     "type": "Equipment",
@@ -5319,7 +5491,8 @@
       122002,
       121002,
       131002
-    ]
+    ],
+    "icon_id": 355100402
   },
   "355100502": {
     "type": "Equipment",
@@ -5350,7 +5523,8 @@
       122202,
       100502,
       121702
-    ]
+    ],
+    "icon_id": 355100502
   },
   "355100602": {
     "type": "Equipment",
@@ -5377,7 +5551,8 @@
       150502,
       150402,
       141302
-    ]
+    ],
+    "icon_id": 355100602
   },
   "355101202": {
     "type": "Equipment",
@@ -5405,7 +5580,8 @@
       120402,
       110702,
       120502
-    ]
+    ],
+    "icon_id": 355101202
   },
   "355200102": {
     "type": "Equipment",
@@ -5437,7 +5613,8 @@
       150502,
       150102,
       121002
-    ]
+    ],
+    "icon_id": 355200102
   },
   "355200402": {
     "type": "Equipment",
@@ -5471,7 +5648,8 @@
       120402,
       100402,
       150402
-    ]
+    ],
+    "icon_id": 355200402
   },
   "355200802": {
     "type": "Equipment",
@@ -5506,7 +5684,8 @@
       121202,
       140302,
       141002
-    ]
+    ],
+    "icon_id": 355200802
   },
   "355200302": {
     "type": "Equipment",
@@ -5538,7 +5717,8 @@
       122102,
       140402,
       150402
-    ]
+    ],
+    "icon_id": 355200302
   },
   "355200602": {
     "type": "Equipment",
@@ -5571,7 +5751,8 @@
       140202,
       131402,
       140802
-    ]
+    ],
+    "icon_id": 355200602
   },
   "355200202": {
     "type": "Equipment",
@@ -5603,7 +5784,8 @@
       120302,
       140902,
       130902
-    ]
+    ],
+    "icon_id": 355200202
   },
   "355200502": {
     "type": "Equipment",
@@ -5634,7 +5816,8 @@
       130402,
       100502,
       110502
-    ]
+    ],
+    "icon_id": 355200502
   },
   "355200902": {
     "type": "Equipment",
@@ -5668,7 +5851,8 @@
       130602,
       150102,
       150302
-    ]
+    ],
+    "icon_id": 355200902
   },
   "355200702": {
     "type": "Equipment",
@@ -5699,7 +5883,8 @@
       150302,
       150502,
       131402
-    ]
+    ],
+    "icon_id": 355200702
   },
   "355201102": {
     "type": "Equipment",
@@ -5728,7 +5913,8 @@
       110702,
       141202,
       150202
-    ]
+    ],
+    "icon_id": 355201102
   },
   "355201002": {
     "type": "Equipment",
@@ -5755,7 +5941,8 @@
       121002,
       140602,
       121802
-    ]
+    ],
+    "icon_id": 355201002
   },
   "350110": {
     "type": "Consumable",
@@ -5768,7 +5955,8 @@
     "icon_path": "SpriteOutput/GridFight/Equipment/350108.png",
     "consumable_rule": "UpgradeByRefresh",
     "if_stack": false,
-    "if_consume": false
+    "if_consume": false,
+    "icon_id": 350108
   },
   "350108": {
     "type": "Consumable",
@@ -5781,7 +5969,8 @@
     "icon_path": "SpriteOutput/GridFight/Equipment/350110.png",
     "consumable_rule": "Copy",
     "if_stack": true,
-    "if_consume": true
+    "if_consume": true,
+    "icon_id": 350110
   },
   "47030103": {
     "type": "Equipment",
@@ -5825,7 +6014,8 @@
       141202,
       131302,
       132102
-    ]
+    ],
+    "icon_id": 35030103
   },
   "47030105": {
     "type": "Equipment",
@@ -5872,7 +6062,8 @@
       140802,
       122202,
       131702
-    ]
+    ],
+    "icon_id": 47030105
   },
   "47030106": {
     "type": "Equipment",
@@ -5913,7 +6104,8 @@
       121502,
       130902,
       131302
-    ]
+    ],
+    "icon_id": 35030106
   },
   "47030202": {
     "type": "Equipment",
@@ -5947,7 +6139,8 @@
       150102,
       100502,
       120402
-    ]
+    ],
+    "icon_id": 35030202
   },
   "47030205": {
     "type": "Equipment",
@@ -5990,7 +6183,8 @@
       120502,
       140102,
       141002
-    ]
+    ],
+    "icon_id": 35030205
   },
   "47030207": {
     "type": "Equipment",
@@ -6027,7 +6221,8 @@
     "recommend": [
       121302,
       150102
-    ]
+    ],
+    "icon_id": 35030207
   },
   "47030208": {
     "type": "Equipment",
@@ -6075,7 +6270,8 @@
       130802,
       120402,
       140802
-    ]
+    ],
+    "icon_id": 35030208
   },
   "47030303": {
     "type": "Equipment",
@@ -6109,7 +6305,8 @@
       111202,
       120502,
       131402
-    ]
+    ],
+    "icon_id": 35030303
   },
   "47030306": {
     "type": "Equipment",
@@ -6155,7 +6352,8 @@
       151302,
       130402,
       130902
-    ]
+    ],
+    "icon_id": 47030306
   },
   "47030307": {
     "type": "Equipment",
@@ -6207,7 +6405,8 @@
       130702,
       120402,
       121302
-    ]
+    ],
+    "icon_id": 35030307
   },
   "47030406": {
     "type": "Equipment",
@@ -6246,7 +6445,8 @@
       110702,
       122102,
       140802
-    ]
+    ],
+    "icon_id": 47030406
   },
   "47030408": {
     "type": "Equipment",
@@ -6288,7 +6488,8 @@
       100402,
       140102,
       151002
-    ]
+    ],
+    "icon_id": 35030408
   },
   "350112": {
     "type": "Consumable",
@@ -6302,7 +6503,8 @@
     "icon_path": "SpriteOutput/GridFight/Equipment/350110.png",
     "consumable_rule": "Copy",
     "if_stack": true,
-    "if_consume": true
+    "if_consume": true,
+    "icon_id": 350110
   },
   "350113": {
     "type": "Consumable",
@@ -6316,7 +6518,8 @@
     "icon_path": "SpriteOutput/GridFight/Equipment/350105.png",
     "consumable_rule": "Copy",
     "if_stack": true,
-    "if_consume": true
+    "if_consume": true,
+    "icon_id": 350105
   },
   "350114": {
     "type": "Consumable",
@@ -6330,7 +6533,8 @@
     "icon_path": "SpriteOutput/GridFight/Equipment/350106.png",
     "consumable_rule": "Copy",
     "if_stack": true,
-    "if_consume": true
+    "if_consume": true,
+    "icon_id": 350106
   },
   "47040103": {
     "type": "Equipment",
@@ -6372,7 +6576,8 @@
       141202,
       131302,
       132102
-    ]
+    ],
+    "icon_id": 35030103
   },
   "47040105": {
     "type": "Equipment",
@@ -6416,7 +6621,8 @@
       140802,
       122202,
       131702
-    ]
+    ],
+    "icon_id": 47030105
   },
   "47040106": {
     "type": "Equipment",
@@ -6454,7 +6660,8 @@
       121502,
       130902,
       131302
-    ]
+    ],
+    "icon_id": 35030106
   },
   "47040202": {
     "type": "Equipment",
@@ -6485,7 +6692,8 @@
       150102,
       100502,
       120402
-    ]
+    ],
+    "icon_id": 35030202
   },
   "47040205": {
     "type": "Equipment",
@@ -6525,7 +6733,8 @@
       120502,
       140102,
       141002
-    ]
+    ],
+    "icon_id": 35030205
   },
   "47040207": {
     "type": "Equipment",
@@ -6559,7 +6768,8 @@
     "recommend": [
       121302,
       150102
-    ]
+    ],
+    "icon_id": 35030207
   },
   "47040208": {
     "type": "Equipment",
@@ -6604,7 +6814,8 @@
       130802,
       120402,
       140802
-    ]
+    ],
+    "icon_id": 35030208
   },
   "47040303": {
     "type": "Equipment",
@@ -6635,7 +6846,8 @@
       111202,
       120502,
       131402
-    ]
+    ],
+    "icon_id": 35030303
   },
   "47040306": {
     "type": "Equipment",
@@ -6679,7 +6891,8 @@
       151302,
       130402,
       130902
-    ]
+    ],
+    "icon_id": 47030306
   },
   "47040307": {
     "type": "Equipment",
@@ -6728,7 +6941,8 @@
       130702,
       120402,
       121302
-    ]
+    ],
+    "icon_id": 35030307
   },
   "47040406": {
     "type": "Equipment",
@@ -6766,7 +6980,8 @@
       110702,
       122102,
       140802
-    ]
+    ],
+    "icon_id": 47030406
   },
   "47040408": {
     "type": "Equipment",
@@ -6805,7 +7020,8 @@
       100402,
       140102,
       151002
-    ]
+    ],
+    "icon_id": 35030408
   },
   "353001": {
     "type": "Equipment",
@@ -6828,7 +7044,8 @@
       }
     ],
     "craft": [],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 35030202
   },
   "353002": {
     "type": "Equipment",
@@ -6851,7 +7068,8 @@
       }
     ],
     "craft": [],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 35030303
   },
   "353003": {
     "type": "Equipment",
@@ -6874,7 +7092,8 @@
       }
     ],
     "craft": [],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 35030101
   },
   "350115": {
     "type": "Consumable",
@@ -6884,7 +7103,8 @@
     "icon_path": "SpriteOutput/GridFight/Equipment/350101.png",
     "consumable_rule": "",
     "if_stack": true,
-    "if_consume": true
+    "if_consume": true,
+    "icon_id": 350101
   },
   "350116": {
     "type": "Consumable",
@@ -6894,7 +7114,8 @@
     "icon_path": "SpriteOutput/GridFight/Equipment/350103.png",
     "consumable_rule": "Roll",
     "if_stack": true,
-    "if_consume": true
+    "if_consume": true,
+    "icon_id": 350103
   },
   "350117": {
     "type": "Consumable",
@@ -6904,7 +7125,8 @@
     "icon_path": "SpriteOutput/GridFight/Equipment/350104.png",
     "consumable_rule": "Upgrade",
     "if_stack": false,
-    "if_consume": true
+    "if_consume": true,
+    "icon_id": 350104
   },
   "99989": {
     "type": "Forge",
@@ -6916,7 +7138,8 @@
     "icon_path": "SpriteOutput/GridFight/GridItem/99989.png",
     "equip_category": "Basic",
     "func_type": "Equip",
-    "forge_type_desc": "Weapon Box"
+    "forge_type_desc": "Weapon Box",
+    "icon_id": 99989
   },
   "47030108": {
     "type": "Equipment",
@@ -6956,7 +7179,8 @@
       121502,
       120402,
       131002
-    ]
+    ],
+    "icon_id": "35030108_S2"
   },
   "47040108": {
     "type": "Equipment",
@@ -6997,7 +7221,8 @@
       121502,
       120402,
       131002
-    ]
+    ],
+    "icon_id": "35030108_S2"
   },
   "350118": {
     "type": "Consumable",
@@ -7007,7 +7232,8 @@
     "icon_path": "SpriteOutput/GridFight/Equipment/350118.png",
     "consumable_rule": "CopyChimera",
     "if_stack": true,
-    "if_consume": true
+    "if_consume": true,
+    "icon_id": 350118
   },
   "350119": {
     "type": "Consumable",
@@ -7017,7 +7243,8 @@
     "icon_path": "SpriteOutput/GridFight/Equipment/350119.png",
     "consumable_rule": "UpgradeChimera",
     "if_stack": true,
-    "if_consume": true
+    "if_consume": true,
+    "icon_id": 350119
   },
   "353101": {
     "type": "Equipment",
@@ -7045,7 +7272,8 @@
     "craft": [],
     "recommend": [
       140402
-    ]
+    ],
+    "icon_id": 353101
   },
   "353102": {
     "type": "Equipment",
@@ -7079,7 +7307,8 @@
     "craft": [],
     "recommend": [
       140702
-    ]
+    ],
+    "icon_id": 353102
   },
   "353103": {
     "type": "Equipment",
@@ -7112,7 +7341,8 @@
     "craft": [],
     "recommend": [
       141502
-    ]
+    ],
+    "icon_id": 353103
   },
   "353104": {
     "type": "Equipment",
@@ -7141,7 +7371,8 @@
     "craft": [],
     "recommend": [
       140802
-    ]
+    ],
+    "icon_id": 353104
   },
   "353105": {
     "type": "Equipment",
@@ -7170,7 +7401,8 @@
     "craft": [],
     "recommend": [
       140402
-    ]
+    ],
+    "icon_id": 353105
   },
   "353106": {
     "type": "Equipment",
@@ -7201,7 +7433,8 @@
       140802,
       140402,
       141502
-    ]
+    ],
+    "icon_id": 353106
   },
   "47030101": {
     "type": "Equipment",
@@ -7234,7 +7467,8 @@
       131502,
       110302,
       131002
-    ]
+    ],
+    "icon_id": 35030101
   },
   "47030102": {
     "type": "Equipment",
@@ -7279,7 +7513,8 @@
       111202,
       121402,
       151302
-    ]
+    ],
+    "icon_id": 35030102
   },
   "47030508": {
     "type": "Equipment",
@@ -7320,7 +7555,8 @@
       121802,
       122202,
       120802
-    ]
+    ],
+    "icon_id": 35030508
   },
   "47040101": {
     "type": "Equipment",
@@ -7355,7 +7591,8 @@
       131502,
       110302,
       131002
-    ]
+    ],
+    "icon_id": 35030101
   },
   "47040102": {
     "type": "Equipment",
@@ -7401,7 +7638,8 @@
       111202,
       121402,
       151302
-    ]
+    ],
+    "icon_id": 35030102
   },
   "47040508": {
     "type": "Equipment",
@@ -7442,7 +7680,8 @@
       121802,
       122202,
       141402
-    ]
+    ],
+    "icon_id": 35030508
   },
   "353004": {
     "type": "Equipment",
@@ -7464,7 +7703,8 @@
     "category": "SpotLightEquip",
     "general_property_list": [],
     "craft": [],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 353004
   },
   "353005": {
     "type": "Equipment",
@@ -7487,7 +7727,8 @@
     "category": "Other",
     "general_property_list": [],
     "craft": [],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 353005
   },
   "353201": {
     "type": "Equipment",
@@ -7517,7 +7758,8 @@
     "craft": [],
     "recommend": [
       604202
-    ]
+    ],
+    "icon_id": 353201
   },
   "353202": {
     "type": "Equipment",
@@ -7541,7 +7783,8 @@
     "craft": [],
     "recommend": [
       604202
-    ]
+    ],
+    "icon_id": 353202
   },
   "353203": {
     "type": "Equipment",
@@ -7569,7 +7812,8 @@
     "craft": [],
     "recommend": [
       151002
-    ]
+    ],
+    "icon_id": 353203
   },
   "353204": {
     "type": "Equipment",
@@ -7597,7 +7841,8 @@
     "craft": [],
     "recommend": [
       121302
-    ]
+    ],
+    "icon_id": 353204
   },
   "353205": {
     "type": "Equipment",
@@ -7631,7 +7876,8 @@
       151002,
       122402,
       100402
-    ]
+    ],
+    "icon_id": 353205
   },
   "353206": {
     "type": "Equipment",
@@ -7661,7 +7907,8 @@
       800902,
       100402,
       151002
-    ]
+    ],
+    "icon_id": 353206
   },
   "353301": {
     "type": "Equipment",
@@ -7688,7 +7935,8 @@
     "craft": [],
     "recommend": [
       150602
-    ]
+    ],
+    "icon_id": 352301
   },
   "353302": {
     "type": "Equipment",
@@ -7713,7 +7961,8 @@
     "craft": [],
     "recommend": [
       150602
-    ]
+    ],
+    "icon_id": 352302
   },
   "353303": {
     "type": "Equipment",
@@ -7741,7 +7990,8 @@
     "craft": [],
     "recommend": [
       150602
-    ]
+    ],
+    "icon_id": 352303
   },
   "353304": {
     "type": "Equipment",
@@ -7770,7 +8020,8 @@
     "craft": [],
     "recommend": [
       150602
-    ]
+    ],
+    "icon_id": 352405
   },
   "353401": {
     "type": "Equipment",
@@ -7802,7 +8053,8 @@
     "craft": [],
     "recommend": [
       150602
-    ]
+    ],
+    "icon_id": 352301
   },
   "353402": {
     "type": "Equipment",
@@ -7827,7 +8079,8 @@
     "craft": [],
     "recommend": [
       150602
-    ]
+    ],
+    "icon_id": 352302
   },
   "353403": {
     "type": "Equipment",
@@ -7855,7 +8108,8 @@
     "craft": [],
     "recommend": [
       150602
-    ]
+    ],
+    "icon_id": 352303
   },
   "353404": {
     "type": "Equipment",
@@ -7884,7 +8138,8 @@
     "craft": [],
     "recommend": [
       150602
-    ]
+    ],
+    "icon_id": 352405
   },
   "353501": {
     "type": "Equipment",
@@ -7916,7 +8171,8 @@
     "craft": [],
     "recommend": [
       150602
-    ]
+    ],
+    "icon_id": 352301
   },
   "353502": {
     "type": "Equipment",
@@ -7942,7 +8198,8 @@
     "craft": [],
     "recommend": [
       150602
-    ]
+    ],
+    "icon_id": 352302
   },
   "353503": {
     "type": "Equipment",
@@ -7970,7 +8227,8 @@
     "craft": [],
     "recommend": [
       150602
-    ]
+    ],
+    "icon_id": 352303
   },
   "353504": {
     "type": "Equipment",
@@ -8004,7 +8262,8 @@
     "craft": [],
     "recommend": [
       150602
-    ]
+    ],
+    "icon_id": 352405
   },
   "353601": {
     "type": "Equipment",
@@ -8056,7 +8315,8 @@
       }
     ],
     "craft": [],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 352507
   },
   "353405": {
     "type": "Equipment",
@@ -8079,7 +8339,8 @@
       }
     ],
     "craft": [],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 352304
   },
   "353406": {
     "type": "Equipment",
@@ -8103,7 +8364,8 @@
       }
     ],
     "craft": [],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 352402
   },
   "353407": {
     "type": "Equipment",
@@ -8124,7 +8386,8 @@
       }
     ],
     "craft": [],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 353407
   },
   "353408": {
     "type": "Equipment",
@@ -8147,7 +8410,8 @@
       }
     ],
     "craft": [],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 352404
   },
   "353505": {
     "type": "Equipment",
@@ -8171,7 +8435,8 @@
       }
     ],
     "craft": [],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 352304
   },
   "353506": {
     "type": "Equipment",
@@ -8195,7 +8460,8 @@
       }
     ],
     "craft": [],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 352402
   },
   "353507": {
     "type": "Equipment",
@@ -8216,7 +8482,8 @@
       }
     ],
     "craft": [],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 353407
   },
   "353508": {
     "type": "Equipment",
@@ -8239,7 +8506,8 @@
       }
     ],
     "craft": [],
-    "recommend": []
+    "recommend": [],
+    "icon_id": 352404
   },
   "350111": {
     "type": "Consumable",
@@ -8249,6 +8517,7 @@
     "icon_path": "SpriteOutput/GridFight/Equipment/350111.png",
     "consumable_rule": "SpotLight",
     "if_stack": false,
-    "if_consume": true
+    "if_consume": true,
+    "icon_id": 350111
   }
 }

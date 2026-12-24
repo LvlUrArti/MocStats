@@ -31,7 +31,8 @@
     "is_oc_effective": true,
     "is_carry": true,
     "trait_id": 0,
-    "remark": {}
+    "remark": {},
+    "icon_id": 100000
   },
   "100100": {
     "id": 100100,
@@ -78,7 +79,8 @@
       "param_list": [
         0.01
       ]
-    }
+    },
+    "icon_id": 100100
   },
   "100101": {
     "id": 100101,
@@ -105,7 +107,8 @@
     "is_oc_effective": true,
     "is_carry": false,
     "trait_id": 0,
-    "remark": {}
+    "remark": {},
+    "icon_id": 100101
   },
   "100102": {
     "id": 100102,
@@ -149,7 +152,8 @@
     "is_oc_effective": true,
     "is_carry": false,
     "trait_id": 0,
-    "remark": {}
+    "remark": {},
+    "icon_id": 100102
   },
   "100103": {
     "id": 100103,
@@ -194,7 +198,8 @@
     "is_oc_effective": true,
     "is_carry": false,
     "trait_id": 0,
-    "remark": {}
+    "remark": {},
+    "icon_id": 100103
   },
   "100104": {
     "id": 100104,
@@ -214,7 +219,8 @@
     "is_oc_effective": true,
     "is_carry": true,
     "trait_id": 0,
-    "remark": {}
+    "remark": {},
+    "icon_id": 100104
   },
   "100105": {
     "id": 100105,
@@ -236,7 +242,8 @@
     "is_oc_effective": true,
     "is_carry": false,
     "trait_id": 0,
-    "remark": {}
+    "remark": {},
+    "icon_id": 100105
   },
   "100106": {
     "id": 100106,
@@ -287,7 +294,8 @@
       "param_list": [
         0.015
       ]
-    }
+    },
+    "icon_id": 100106
   },
   "100107": {
     "id": 100107,
@@ -320,7 +328,8 @@
     "is_oc_effective": true,
     "is_carry": true,
     "trait_id": 0,
-    "remark": {}
+    "remark": {},
+    "icon_id": 100107
   },
   "100108": {
     "id": 100108,
@@ -349,7 +358,8 @@
     "is_oc_effective": true,
     "is_carry": true,
     "trait_id": 0,
-    "remark": {}
+    "remark": {},
+    "icon_id": 100108
   },
   "100200": {
     "id": 100200,
@@ -371,7 +381,8 @@
     "is_oc_effective": true,
     "is_carry": false,
     "trait_id": 0,
-    "remark": {}
+    "remark": {},
+    "icon_id": 100200
   },
   "100201": {
     "id": 100201,
@@ -391,7 +402,8 @@
     "is_oc_effective": true,
     "is_carry": true,
     "trait_id": 0,
-    "remark": {}
+    "remark": {},
+    "icon_id": 100201
   },
   "100202": {
     "id": 100202,
@@ -411,7 +423,8 @@
     "is_oc_effective": true,
     "is_carry": false,
     "trait_id": 0,
-    "remark": {}
+    "remark": {},
+    "icon_id": 100202
   },
   "100203": {
     "id": 100203,
@@ -431,7 +444,8 @@
     "is_oc_effective": true,
     "is_carry": true,
     "trait_id": 0,
-    "remark": {}
+    "remark": {},
+    "icon_id": 100203
   },
   "100204": {
     "id": 100204,
@@ -466,7 +480,8 @@
     "is_oc_effective": true,
     "is_carry": false,
     "trait_id": 0,
-    "remark": {}
+    "remark": {},
+    "icon_id": 100204
   },
   "100205": {
     "id": 100205,
@@ -505,7 +520,8 @@
     "is_oc_effective": true,
     "is_carry": false,
     "trait_id": 0,
-    "remark": {}
+    "remark": {},
+    "icon_id": 100205
   },
   "100206": {
     "id": 100206,
@@ -541,7 +557,8 @@
     "is_oc_effective": true,
     "is_carry": false,
     "trait_id": 0,
-    "remark": {}
+    "remark": {},
+    "icon_id": 100206
   },
   "100207": {
     "id": 100207,
@@ -575,7 +592,8 @@
     "is_oc_effective": true,
     "is_carry": false,
     "trait_id": 0,
-    "remark": {}
+    "remark": {},
+    "icon_id": 100207
   },
   "100301": {
     "id": 100301,
@@ -607,7 +625,8 @@
     "is_oc_effective": true,
     "is_carry": true,
     "trait_id": 0,
-    "remark": {}
+    "remark": {},
+    "icon_id": 100301
   },
   "100302": {
     "id": 100302,
@@ -637,7 +656,8 @@
     "is_oc_effective": true,
     "is_carry": true,
     "trait_id": 0,
-    "remark": {}
+    "remark": {},
+    "icon_id": 100302
   },
   "100303": {
     "id": 100303,
@@ -671,7 +691,8 @@
     "is_oc_effective": true,
     "is_carry": true,
     "trait_id": 0,
-    "remark": {}
+    "remark": {},
+    "icon_id": 100303
   },
   "100304": {
     "id": 100304,
@@ -702,7 +723,8 @@
     "is_oc_effective": true,
     "is_carry": true,
     "trait_id": 0,
-    "remark": {}
+    "remark": {},
+    "icon_id": 100304
   },
   "100305": {
     "id": 100305,
@@ -736,7 +758,8 @@
     "is_oc_effective": true,
     "is_carry": true,
     "trait_id": 0,
-    "remark": {}
+    "remark": {},
+    "icon_id": 100305
   },
   "100306": {
     "id": 100306,
@@ -769,7 +792,8 @@
     "is_oc_effective": true,
     "is_carry": true,
     "trait_id": 0,
-    "remark": {}
+    "remark": {},
+    "icon_id": 100306
   },
   "100400": {
     "id": 100400,
@@ -806,7 +830,8 @@
     "is_oc_effective": true,
     "is_carry": true,
     "trait_id": 0,
-    "remark": {}
+    "remark": {},
+    "icon_id": 100400
   },
   "100401": {
     "id": 100401,
@@ -839,7 +864,8 @@
     "is_oc_effective": true,
     "is_carry": true,
     "trait_id": 0,
-    "remark": {}
+    "remark": {},
+    "icon_id": 100401
   },
   "100402": {
     "id": 100402,
@@ -866,7 +892,8 @@
     "is_oc_effective": true,
     "is_carry": true,
     "trait_id": 0,
-    "remark": {}
+    "remark": {},
+    "icon_id": 100402
   },
   "100403": {
     "id": 100403,
@@ -910,7 +937,8 @@
     "is_oc_effective": true,
     "is_carry": true,
     "trait_id": 0,
-    "remark": {}
+    "remark": {},
+    "icon_id": 100403
   },
   "100404": {
     "id": 100404,
@@ -945,7 +973,8 @@
     "is_oc_effective": true,
     "is_carry": true,
     "trait_id": 0,
-    "remark": {}
+    "remark": {},
+    "icon_id": 100404
   },
   "100405": {
     "id": 100405,
@@ -980,7 +1009,8 @@
     "is_oc_effective": true,
     "is_carry": true,
     "trait_id": 0,
-    "remark": {}
+    "remark": {},
+    "icon_id": 100405
   },
   "100406": {
     "id": 100406,
@@ -1016,7 +1046,8 @@
     "is_oc_effective": true,
     "is_carry": true,
     "trait_id": 0,
-    "remark": {}
+    "remark": {},
+    "icon_id": 100406
   },
   "100407": {
     "id": 100407,
@@ -1047,7 +1078,8 @@
     "is_oc_effective": true,
     "is_carry": true,
     "trait_id": 0,
-    "remark": {}
+    "remark": {},
+    "icon_id": 100407
   },
   "100410": {
     "id": 100410,
@@ -1081,7 +1113,8 @@
     "is_oc_effective": true,
     "is_carry": false,
     "trait_id": 0,
-    "remark": {}
+    "remark": {},
+    "icon_id": 100410
   },
   "100600": {
     "id": 100600,
@@ -1104,7 +1137,8 @@
     "is_oc_effective": true,
     "is_carry": true,
     "trait_id": 0,
-    "remark": {}
+    "remark": {},
+    "icon_id": 100600
   },
   "100900": {
     "id": 100900,
@@ -1137,7 +1171,8 @@
     "is_oc_effective": true,
     "is_carry": false,
     "trait_id": 0,
-    "remark": {}
+    "remark": {},
+    "icon_id": 100900
   },
   "110101": {
     "id": 110101,
@@ -1171,7 +1206,8 @@
       "param_list": [
         0.01
       ]
-    }
+    },
+    "icon_id": 110101
   },
   "110201": {
     "id": 110201,
@@ -1209,7 +1245,8 @@
     "is_oc_effective": true,
     "is_carry": true,
     "trait_id": 0,
-    "remark": {}
+    "remark": {},
+    "icon_id": 110201
   },
   "110301": {
     "id": 110301,
@@ -1239,7 +1276,8 @@
     "is_oc_effective": true,
     "is_carry": true,
     "trait_id": 0,
-    "remark": {}
+    "remark": {},
+    "icon_id": 110301
   },
   "110302": {
     "id": 110302,
@@ -1273,7 +1311,8 @@
     "is_oc_effective": true,
     "is_carry": true,
     "trait_id": 0,
-    "remark": {}
+    "remark": {},
+    "icon_id": 110302
   },
   "110303": {
     "id": 110303,
@@ -1312,7 +1351,8 @@
     "is_oc_effective": true,
     "is_carry": false,
     "trait_id": 0,
-    "remark": {}
+    "remark": {},
+    "icon_id": 110303
   },
   "110901": {
     "id": 110901,
@@ -1335,7 +1375,8 @@
     "is_oc_effective": true,
     "is_carry": true,
     "trait_id": 0,
-    "remark": {}
+    "remark": {},
+    "icon_id": 110901
   },
   "110902": {
     "id": 110902,
@@ -1355,7 +1396,8 @@
     "is_oc_effective": true,
     "is_carry": false,
     "trait_id": 0,
-    "remark": {}
+    "remark": {},
+    "icon_id": 110902
   },
   "120101": {
     "id": 120101,
@@ -1377,7 +1419,8 @@
     "is_oc_effective": true,
     "is_carry": true,
     "trait_id": 0,
-    "remark": {}
+    "remark": {},
+    "icon_id": 120101
   },
   "120201": {
     "id": 120201,
@@ -1409,7 +1452,8 @@
     "is_oc_effective": true,
     "is_carry": true,
     "trait_id": 0,
-    "remark": {}
+    "remark": {},
+    "icon_id": 120201
   },
   "120401": {
     "id": 120401,
@@ -1448,7 +1492,8 @@
     "is_oc_effective": true,
     "is_carry": true,
     "trait_id": 0,
-    "remark": {}
+    "remark": {},
+    "icon_id": 120401
   },
   "120901": {
     "id": 120901,
@@ -1481,7 +1526,8 @@
     "is_oc_effective": true,
     "is_carry": true,
     "trait_id": 0,
-    "remark": {}
+    "remark": {},
+    "icon_id": 120901
   },
   "120902": {
     "id": 120902,
@@ -1503,7 +1549,8 @@
     "is_oc_effective": true,
     "is_carry": true,
     "trait_id": 400402,
-    "remark": {}
+    "remark": {},
+    "icon_id": 120902
   },
   "130101": {
     "id": 130101,
@@ -1523,7 +1570,8 @@
     "is_oc_effective": true,
     "is_carry": true,
     "trait_id": 0,
-    "remark": {}
+    "remark": {},
+    "icon_id": 130101
   },
   "130501": {
     "id": 130501,
@@ -1560,7 +1608,8 @@
     "is_oc_effective": true,
     "is_carry": true,
     "trait_id": 0,
-    "remark": {}
+    "remark": {},
+    "icon_id": 130501
   },
   "100408": {
     "id": 100408,
@@ -1588,7 +1637,8 @@
     "is_oc_effective": true,
     "is_carry": false,
     "trait_id": 0,
-    "remark": {}
+    "remark": {},
+    "icon_id": 100408
   },
   "120202": {
     "id": 120202,
@@ -1624,7 +1674,8 @@
     "is_oc_effective": true,
     "is_carry": false,
     "trait_id": 0,
-    "remark": {}
+    "remark": {},
+    "icon_id": 120202
   },
   "100001": {
     "id": 100001,
@@ -1656,7 +1707,8 @@
     "is_oc_effective": true,
     "is_carry": true,
     "trait_id": 0,
-    "remark": {}
+    "remark": {},
+    "icon_id": 100001
   },
   "100002": {
     "id": 100002,
@@ -1688,7 +1740,8 @@
     "is_oc_effective": true,
     "is_carry": true,
     "trait_id": 0,
-    "remark": {}
+    "remark": {},
+    "icon_id": 100002
   },
   "110001": {
     "id": 110001,
@@ -1723,7 +1776,8 @@
     "is_oc_effective": true,
     "is_carry": true,
     "trait_id": 0,
-    "remark": {}
+    "remark": {},
+    "icon_id": 110001
   },
   "100003": {
     "id": 100003,
@@ -1757,7 +1811,8 @@
     "is_oc_effective": true,
     "is_carry": true,
     "trait_id": 0,
-    "remark": {}
+    "remark": {},
+    "icon_id": 100003
   },
   "100004": {
     "id": 100004,
@@ -1790,7 +1845,8 @@
     "is_oc_effective": true,
     "is_carry": true,
     "trait_id": 0,
-    "remark": {}
+    "remark": {},
+    "icon_id": 100004
   },
   "100409": {
     "id": 100409,
@@ -1822,7 +1878,8 @@
     "is_oc_effective": true,
     "is_carry": false,
     "trait_id": 0,
-    "remark": {}
+    "remark": {},
+    "icon_id": 100409
   },
   "110002": {
     "id": 110002,
@@ -1842,7 +1899,8 @@
     "is_oc_effective": true,
     "is_carry": false,
     "trait_id": 0,
-    "remark": {}
+    "remark": {},
+    "icon_id": 110002
   },
   "100411": {
     "id": 100411,
@@ -1872,7 +1930,8 @@
     "is_oc_effective": true,
     "is_carry": true,
     "trait_id": 0,
-    "remark": {}
+    "remark": {},
+    "icon_id": 100411
   },
   "100208": {
     "id": 100208,
@@ -1916,7 +1975,8 @@
     "is_oc_effective": true,
     "is_carry": true,
     "trait_id": 0,
-    "remark": {}
+    "remark": {},
+    "icon_id": 100208
   },
   "100209": {
     "id": 100209,
@@ -1952,7 +2012,8 @@
     "is_oc_effective": true,
     "is_carry": true,
     "trait_id": 0,
-    "remark": {}
+    "remark": {},
+    "icon_id": 100209
   },
   "110202": {
     "id": 110202,
@@ -1987,7 +2048,8 @@
     "is_oc_effective": true,
     "is_carry": true,
     "trait_id": 0,
-    "remark": {}
+    "remark": {},
+    "icon_id": 110202
   },
   "120102": {
     "id": 120102,
@@ -2015,7 +2077,8 @@
     "is_oc_effective": true,
     "is_carry": true,
     "trait_id": 0,
-    "remark": {}
+    "remark": {},
+    "icon_id": 120102
   },
   "100414": {
     "id": 100414,
@@ -2046,7 +2109,8 @@
     "is_oc_effective": true,
     "is_carry": true,
     "trait_id": 0,
-    "remark": {}
+    "remark": {},
+    "icon_id": 100414
   },
   "100415": {
     "id": 100415,
@@ -2081,7 +2145,8 @@
     "is_oc_effective": true,
     "is_carry": true,
     "trait_id": 0,
-    "remark": {}
+    "remark": {},
+    "icon_id": 100415
   },
   "100307": {
     "id": 100307,
@@ -2113,7 +2178,8 @@
     "is_oc_effective": true,
     "is_carry": false,
     "trait_id": 0,
-    "remark": {}
+    "remark": {},
+    "icon_id": 100307
   },
   "100800": {
     "id": 100800,
@@ -2150,7 +2216,8 @@
     "is_oc_effective": true,
     "is_carry": true,
     "trait_id": 400102,
-    "remark": {}
+    "remark": {},
+    "icon_id": 100800
   },
   "100300": {
     "id": 100300,
@@ -2180,7 +2247,8 @@
     "is_oc_effective": true,
     "is_carry": true,
     "trait_id": 0,
-    "remark": {}
+    "remark": {},
+    "icon_id": 100300
   },
   "110801": {
     "id": 110801,
@@ -2214,7 +2282,8 @@
     "is_oc_effective": true,
     "is_carry": true,
     "trait_id": 400202,
-    "remark": {}
+    "remark": {},
+    "icon_id": 110801
   },
   "100005": {
     "id": 100005,
@@ -2252,7 +2321,8 @@
     "is_oc_effective": true,
     "is_carry": false,
     "trait_id": 0,
-    "remark": {}
+    "remark": {},
+    "icon_id": 100005
   },
   "100413": {
     "id": 100413,
@@ -2283,7 +2353,8 @@
     "is_oc_effective": true,
     "is_carry": false,
     "trait_id": 0,
-    "remark": {}
+    "remark": {},
+    "icon_id": 100413
   },
   "100801": {
     "id": 100801,
@@ -2320,7 +2391,8 @@
     "is_oc_effective": true,
     "is_carry": true,
     "trait_id": 400302,
-    "remark": {}
+    "remark": {},
+    "icon_id": 100801
   },
   "100412": {
     "id": 100412,
@@ -2342,7 +2414,8 @@
     "is_oc_effective": true,
     "is_carry": false,
     "trait_id": 0,
-    "remark": {}
+    "remark": {},
+    "icon_id": 100412
   },
   "110102": {
     "id": 110102,
@@ -2365,7 +2438,8 @@
     "remark": {
       "desc": "Nodes Required: x",
       "param_list": []
-    }
+    },
+    "icon_id": 110102
   },
   "100110": {
     "id": 100110,
@@ -2387,7 +2461,8 @@
     "is_oc_effective": true,
     "is_carry": true,
     "trait_id": 0,
-    "remark": {}
+    "remark": {},
+    "icon_id": 100110
   },
   "100006": {
     "id": 100006,
@@ -2419,7 +2494,8 @@
     "is_oc_effective": true,
     "is_carry": true,
     "trait_id": 0,
-    "remark": {}
+    "remark": {},
+    "icon_id": 100006
   },
   "100007": {
     "id": 100007,
@@ -2448,7 +2524,8 @@
       "param_list": [
         0.01
       ]
-    }
+    },
+    "icon_id": 100007
   },
   "100008": {
     "id": 100008,
@@ -2482,7 +2559,8 @@
     "is_oc_effective": true,
     "is_carry": true,
     "trait_id": 0,
-    "remark": {}
+    "remark": {},
+    "icon_id": 100008
   },
   "100109": {
     "id": 100109,
@@ -2504,7 +2582,8 @@
     "is_oc_effective": true,
     "is_carry": true,
     "trait_id": 0,
-    "remark": {}
+    "remark": {},
+    "icon_id": 100109
   },
   "100111": {
     "id": 100111,
@@ -2529,7 +2608,8 @@
     "is_oc_effective": true,
     "is_carry": true,
     "trait_id": 0,
-    "remark": {}
+    "remark": {},
+    "icon_id": 100111
   },
   "100112": {
     "id": 100112,
@@ -2557,7 +2637,8 @@
     "is_oc_effective": true,
     "is_carry": true,
     "trait_id": 0,
-    "remark": {}
+    "remark": {},
+    "icon_id": 100112
   },
   "100705": {
     "id": 100705,
@@ -2580,6 +2661,7 @@
     "remark": {
       "desc": "Shifu: ",
       "param_list": []
-    }
+    },
+    "icon_id": 100705
   }
 }

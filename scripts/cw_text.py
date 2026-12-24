@@ -5,6 +5,7 @@
 from __future__ import annotations
 
 import re
+from pathlib import PurePosixPath
 from typing import Any, Final
 
 CLICK_LAYOUT_TOKEN: Final = (
@@ -300,6 +301,13 @@ class CurrencyWarsTextCleaner:
         name = node.get("name")
         if isinstance(name, str):
             node["name"] = self.clean_text(name)
+
+        icon_path = node.get("icon_path")
+        if isinstance(icon_path, str) and icon_path:
+            icon_stem = PurePosixPath(icon_path).stem
+            node["icon_id"] = (
+                int(icon_stem) if icon_stem.isdigit() else icon_stem
+            )
 
     def _process_node(
         self,
