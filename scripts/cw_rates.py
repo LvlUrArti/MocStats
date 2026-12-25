@@ -163,7 +163,9 @@ def make_character_usage_list(
     denominator: int,
 ) -> list[dict[str, object]]:
     """Build a sorted character usage list with names and slugs."""
-    ordered = sorted(counts.items(), key=lambda item: (-item[1], item[0]))[:TOP_N]
+    ordered = sorted(counts.items(), key=lambda item: (-item[1], item[0]))[
+        :duo_dict_len
+    ]
     usage_list: list[dict[str, object]] = []
     for entry_id, count in ordered:
         name, slug = get_character_info(roles, characters, entry_id)
