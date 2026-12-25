@@ -34,6 +34,9 @@ from composition import Composition, Stage
 from cw_data import CWDamage, CWPickleData, CWRoleUse, CWRun, CWSpotLight
 from player_phase import OwnedChars, PlayerPhase
 
+ASTROPOLIS_BOND_ID = 100602
+ASTROPOLIS_EMBLEM_ID = 355100602
+
 all_players: dict[str, PlayerPhase] = {}
 all_comps: list[Composition] = []
 avg_round_stage: dict[int, list[int]] = {}
@@ -125,6 +128,41 @@ def parse_cw_role_uses(raw_roles: list[dict[str, object]]) -> list[CWRoleUse]:
     ]
 
 
+def load_role_traits() -> dict[int, set[int]]:
+    """Load role IDs mapped to their trait IDs."""
+    with open("../data/currency_wars/role.json", encoding="utf-8") as f:
+        raw_roles = loads(f.read())
+    if not isinstance(raw_roles, dict):
+        return {}
+    role_traits: dict[int, set[int]] = {}
+    for role_id, raw_role in cast("dict[str, object]", raw_roles).items():
+        if not isinstance(raw_role, dict):
+            continue
+        role = cast("dict[str, object]", raw_role)
+        role_traits[int(role_id)] = {
+            int(str(trait_id))
+            for trait_id in as_object_list(role.get("trait_list", []))
+        }
+    return role_traits
+
+
+def count_astropolis_three_stars(
+    role_uses: list[CWRoleUse],
+    role_traits: dict[int, set[int]],
+) -> int:
+    """Count distinct 3-star Astropolis Merchant Guild characters in a run."""
+    counted: set[int] = set()
+    for role_use in role_uses:
+        if role_use.star != 3:
+            continue
+        traits = role_traits.get(role_use.role_id)
+        has_bond = traits is not None and ASTROPOLIS_BOND_ID in traits
+        has_emblem = ASTROPOLIS_EMBLEM_ID in role_use.equip_ids
+        if (has_bond or has_emblem) and role_use.role_id not in counted:
+            counted.add(role_use.role_id)
+    return len(counted)
+
+
 def parse_cw_damage(raw_damage: list[dict[str, object]]) -> CWDamage:
     """Parse damage entries from a Currency Wars run."""
     damage = CWDamage(role={}, trait={}, augment={})
@@ -141,13 +179,13 @@ def parse_cw_damage(raw_damage: list[dict[str, object]]) -> CWDamage:
     return damage
 
 
-def parse_cw_run(raw_line: str) -> CWRun:
+def parse_cw_run(raw_line: str, role_traits: dict[int, set[int]]) -> CWRun:
     """Parse one Currency Wars JSONL row."""
     line: dict[str, object] = loads(raw_line)
     raw_brief = line.get("brief")
     brief = cast("dict[str, object]", raw_brief) if isinstance(raw_brief, dict) else {}
-    front_roles = as_dict_list(line.get("front_roles", []))
-    back_roles = as_dict_list(line.get("back_roles", []))
+    front_role_uses = parse_cw_role_uses(as_dict_list(line.get("front_roles", [])))
+    back_role_uses = parse_cw_role_uses(as_dict_list(line.get("back_roles", [])))
     portal_ids = as_object_list(line.get("portal_ids", []))
     augment_ids = as_object_list(line.get("augment_ids", []))
     raw_traits = line.get("traits")
@@ -155,12 +193,20 @@ def parse_cw_run(raw_line: str) -> CWRun:
     raw_damage = line.get("damage", [])
     raw_spot_lights = line.get("spot_lights", [])
 
+    astropolis_count = count_astropolis_three_stars(
+        [*front_role_uses, *back_role_uses],
+        role_traits,
+    )
+
     traits: list[tuple[int, int]] | None = None
     if isinstance(raw_traits, list):
-        traits = [
-            (int(str(trait["id"])), int(str(trait["count"])))
-            for trait in as_dict_list(cast("list[object]", raw_traits))
-        ]
+        traits = []
+        for trait in as_dict_list(cast("list[object]", raw_traits)):
+            trait_id = int(str(trait["id"]))
+            trait_count = int(str(trait["count"]))
+            if trait_id == ASTROPOLIS_BOND_ID:
+                trait_count = astropolis_count
+            traits.append((trait_id, trait_count))
 
     trait_ids: list[int] | None = None
     if isinstance(raw_trait_ids, list):
@@ -183,8 +229,8 @@ def parse_cw_run(raw_line: str) -> CWRun:
         remain_hp=int(float(str(brief.get("remain_hp", 0)))),
         total_coin=int(float(str(brief.get("total_coin", 0)))),
         lineup_coin=int(float(str(brief.get("lineup_coin", 0)))),
-        front_roles=parse_cw_role_uses(front_roles),
-        back_roles=parse_cw_role_uses(back_roles),
+        front_roles=front_role_uses,
+        back_roles=back_role_uses,
         portal_ids=[int(str(portal_id)) for portal_id in portal_ids],
         augment_ids=[int(str(augment_id)) for augment_id in augment_ids],
         traits=traits,
@@ -201,8 +247,11 @@ def convert_cw_data() -> None:
     if not path.isfile(raw_path):
         raw_path = f"../data/raw_csvs/{RECENT_PHASE}_cw.jsonl"
 
+    role_traits = load_role_traits()
     with open(raw_path, encoding="utf-8") as f:
-        runs = [parse_cw_run(raw_line) for raw_line in f if raw_line.strip()]
+        runs = [
+            parse_cw_run(raw_line, role_traits) for raw_line in f if raw_line.strip()
+        ]
 
     save_cw_pickle_data("../data/pickle/data_cw.pkl", CWPickleData(runs=runs))
     print("done cw pickle:", len(runs), "runs in", round(time() - start_time, 2), "s")
