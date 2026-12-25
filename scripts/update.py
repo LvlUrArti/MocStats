@@ -3,14 +3,19 @@
 # ruff: noqa: N815, ANN401
 
 import json
+import re
 from io import StringIO
-from typing import Any
+from typing import Any, cast
 
 import requests
 from character_roles import ROLE_DEFS
 from cw_text import process_currency_wars_data
 from endgame_versions import update_endgame_versions
 from pydantic import BaseModel
+
+DIMBREATH_REPO = (
+    "https://raw.githubusercontent.com/DimbreathBot/TurnBasedGameData/refs/heads/main"
+)
 
 
 def load_from_url(url: str) -> Any:
@@ -28,6 +33,21 @@ def get_role_character_id(
         if role_id.startswith(prefix):
             return character_ids[prefix]
     return None
+
+
+def to_snake_case(key: str) -> str:
+    """Convert a PascalCase key to snake_case."""
+    key = re.sub(r"(.)([A-Z][a-z]+)", r"\1_\2", key)
+    key = re.sub(r"([a-z0-9])([A-Z])", r"\1_\2", key)
+    return key.lower()
+
+
+def resolve_hash_text(value: Any, text_map: dict[str, str]) -> Any:
+    """Resolve a TextMap hash object to its English text."""
+    if isinstance(value, dict) and "Hash" in value:
+        hash_value = cast("str", value["Hash"])
+        return text_map.get(str(hash_value))
+    return cast("Any", value)
 
 
 relic_sets: dict[str, dict[str, str]] = load_from_url(
@@ -202,7 +222,7 @@ for char_id, char in raw_chars.items():
             char_add["role"] = char_roles
             chars_data[char_name] = char_add
 
-    if multi_elem_char:
+    if multi_elem_char and char_name in chars_data:
         trailblazer_id_list: list[str] = []
         store_trailblazer_id_list = chars_data[char_name]["trailblazer_ids"]
         if isinstance(store_trailblazer_id_list, list):
@@ -248,6 +268,22 @@ currency_roles = {
     for role_key, role in currency_roles.items()
 }
 
+raw_npcs = load_from_url(
+    f"{DIMBREATH_REPO}/ExcelOutput/GridFightNpcConfig.json",
+)
+with open("../data/TextMapEN.json", encoding="utf-8") as text_file:
+    text_map: dict[str, str] = json.load(text_file)
+
+currency_npcs: dict[str, dict[str, Any]] = {
+    str(npc["ID"]): {
+        ("icon_path" if key == "Icon" else to_snake_case(key)): (
+            resolve_hash_text(value, text_map)
+        )
+        for key, value in npc.items()
+    }
+    for npc in raw_npcs
+}
+
 process_currency_wars_data(
     items=currency_items,
     roles=currency_roles,
@@ -255,11 +291,11 @@ process_currency_wars_data(
     augments=currency_augments,
     spotlights=currency_spotlights,
     traits=currency_traits,
+    npcs=currency_npcs,
 )
 
 astropolis_data = load_from_url(
-    "https://raw.githubusercontent.com/DimbreathBot/TurnBasedGameData/"
-    "refs/heads/main/ExcelOutput/GridFightTraitAstropolis.json",
+    f"{DIMBREATH_REPO}/ExcelOutput/GridFightTraitAstropolis.json",
 )
 astropolis_layers = {
     str(entry["ThreeStarNum"]): {
@@ -290,6 +326,7 @@ for filename, data in (
     ("spotlight", currency_spotlights),
     ("trait", currency_traits),
     ("role", currency_roles),
+    ("npc", currency_npcs),
 ):
     with open(
         f"../data/currency_wars/{filename}.json",

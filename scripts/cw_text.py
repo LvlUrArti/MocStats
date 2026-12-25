@@ -344,6 +344,7 @@ def process_currency_wars_data(  # noqa: PLR0913
     augments: dict[str, Any],
     spotlights: dict[str, Any],
     traits: dict[str, Any],
+    npcs: dict[str, Any],
     keep_textswitch: bool = False,
 ) -> None:
     """Clean all Currency Wars text fields in place."""
@@ -352,5 +353,5 @@ def process_currency_wars_data(  # noqa: PLR0913
         roles,
         keep_textswitch=keep_textswitch,
     )
-    for data in (buffs, augments, spotlights, traits, items, roles):
+    for data in (buffs, augments, spotlights, traits, items, roles, npcs):
         cleaner.process_data(data)

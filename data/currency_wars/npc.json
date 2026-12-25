@@ -1,0 +1,282 @@
+{
+  "1": {
+    "id": 1,
+    "npc_type": 1,
+    "npc_name": "Peppy",
+    "npc_desc": "Peppy bursts onto the scene with boundless gusto, boosting the squad's On-Field and Off-Field Strength!",
+    "icon_path": "SpriteOutput/AvatarIcon/NPC/3015.png",
+    "round_icon": "SpriteOutput/AvatarRoundIcon/3015.png",
+    "position_region": "Back",
+    "icon_id": 3015
+  },
+  "2": {
+    "id": 2,
+    "npc_type": 1,
+    "npc_name": "Peppy",
+    "npc_desc": "Wow, that diamond on Peppy's head is so sparkly! What? It's a gift for you? Quick, thank Peppy!",
+    "icon_path": "SpriteOutput/AvatarIcon/NPC/3015.png",
+    "round_icon": "SpriteOutput/AvatarRoundIcon/3015.png",
+    "position_region": "Back",
+    "icon_id": 3015
+  },
+  "3": {
+    "id": 3,
+    "npc_type": 1,
+    "npc_name": "Peppy",
+    "npc_desc": "Peppy polished the two Emblems on their chest. The Emblems shine like stars in the sky.",
+    "icon_path": "SpriteOutput/AvatarIcon/NPC/3015.png",
+    "round_icon": "SpriteOutput/AvatarRoundIcon/3015.png",
+    "position_region": "Back",
+    "icon_id": 3015
+  },
+  "4": {
+    "id": 4,
+    "npc_type": 1,
+    "npc_name": "Peppy",
+    "npc_desc": "Peppy polished the three Emblems on their chest. The Emblems shine like stars in the sky.",
+    "icon_path": "SpriteOutput/AvatarIcon/NPC/3015.png",
+    "round_icon": "SpriteOutput/AvatarRoundIcon/3015.png",
+    "position_region": "Back",
+    "icon_id": 3015
+  },
+  "5": {
+    "id": 5,
+    "npc_type": 1,
+    "npc_name": "Peppy",
+    "npc_desc": "The thrilling battle is over! Your performance was so brilliant that Peppy has decided to break open its piggy bank and give you some shiny Gold Coins.",
+    "icon_path": "SpriteOutput/AvatarIcon/NPC/3015.png",
+    "round_icon": "SpriteOutput/AvatarRoundIcon/3015.png",
+    "position_region": "Back",
+    "icon_id": 3015
+  },
+  "6": {
+    "id": 6,
+    "npc_type": 1,
+    "npc_name": "Peppy",
+    "npc_desc": "Well, look who it is! Peppy has arrived, wearing some fancy advanced equipment. End the battle perfectly, and it all belongs to you.",
+    "icon_path": "SpriteOutput/AvatarIcon/NPC/3015.png",
+    "round_icon": "SpriteOutput/AvatarRoundIcon/3015.png",
+    "position_region": "Back",
+    "icon_id": 3015
+  },
+  "7": {
+    "id": 7,
+    "npc_type": 1,
+    "npc_name": "Peppy",
+    "npc_desc": "Peppy polished the three Emblems on their chest. They shine like stars in the sky, but... they look like they might fall off at any moment.",
+    "icon_path": "SpriteOutput/AvatarIcon/NPC/3015.png",
+    "round_icon": "SpriteOutput/AvatarRoundIcon/3015.png",
+    "position_region": "Back",
+    "icon_id": 3015
+  },
+  "8": {
+    "id": 8,
+    "npc_type": 1,
+    "npc_name": "Peppy",
+    "npc_desc": "Asta's most loyal Hellhound!",
+    "icon_path": "SpriteOutput/AvatarIcon/NPC/3015.png",
+    "round_icon": "SpriteOutput/AvatarRoundIcon/3015.png",
+    "position_region": "Back",
+    "icon_id": 3015
+  },
+  "901": {
+    "id": 901,
+    "npc_type": 9,
+    "npc_name": "Gold Coin Boss Owlbert",
+    "npc_desc": "The hidden boss Owlbert makes a spectacular entrance! He casually throws out tons of Gold Coins, thanks Boss Owlbert!",
+    "icon_path": "SpriteOutput/AvatarIcon/NPC/GridFightNpc_Owlbert.png",
+    "round_icon": "SpriteOutput/AvatarRoundIcon/GridFightNpc_Owlbert.png",
+    "position_region": "Back",
+    "icon_id": "GridFightNpc_Owlbert"
+  },
+  "902": {
+    "id": 902,
+    "npc_type": 9,
+    "npc_name": "Emblem Boss Owlbert",
+    "npc_desc": "The hidden boss Owlbert makes a spectacular entrance! He casually throws out tons of Emblems. Thanks Boss Owlbert!",
+    "icon_path": "SpriteOutput/AvatarIcon/NPC/GridFightNpc_Owlbert_Rose.png",
+    "round_icon": "SpriteOutput/AvatarRoundIcon/GridFightNpc_Owlbert_Rose.png",
+    "position_region": "Back",
+    "icon_id": "GridFightNpc_Owlbert_Rose"
+  },
+  "903": {
+    "id": 903,
+    "npc_type": 9,
+    "npc_name": "Owlbert the Eco Boss",
+    "npc_desc": "The hidden boss Owlbert makes a spectacular entrance! He casually throws out tons of Golden Trash Bags, thanks, Owlbert!",
+    "icon_path": "SpriteOutput/AvatarIcon/NPC/GridFightNpc_Owlbert_Largh.png",
+    "round_icon": "SpriteOutput/AvatarRoundIcon/GridFightNpc_Owlbert_Largh.png",
+    "position_region": "Back",
+    "icon_id": "GridFightNpc_Owlbert_Largh"
+  },
+  "101": {
+    "id": 101,
+    "npc_type": 2,
+    "npc_name": "Furbosin",
+    "npc_desc": "Stop treating it like a normal Furbo Journalist. Now, it's an armed-to-the-teeth Furbosin!",
+    "icon_path": "SpriteOutput/AvatarIcon/NPC/GridFightNpcIcon_101.png",
+    "round_icon": "SpriteOutput/AvatarRoundIcon/GridFightNpc_101.png",
+    "position_region": "Back",
+    "icon_id": "GridFightNpcIcon_101"
+  },
+  "102": {
+    "id": 102,
+    "npc_type": 2,
+    "npc_name": "Resigned Furbo",
+    "npc_desc": "\"I don't know. I'm on a wonderful vacation.\" Your furbo, unable to bear the pressure of work, is about to fur-quit on the spot. Please accept the resignation assets it left behind.",
+    "icon_path": "SpriteOutput/AvatarIcon/NPC/GridFightNpcIcon_102.png",
+    "round_icon": "SpriteOutput/AvatarRoundIcon/GridFightNpc_102.png",
+    "position_region": "Back",
+    "icon_id": "GridFightNpcIcon_102"
+  },
+  "103": {
+    "id": 103,
+    "npc_type": 2,
+    "npc_name": "Fur-nancial Manager",
+    "npc_desc": "Auto-sell at the peak, auto-buy at the dip! We've sent you a Fur-nancial Manager who is an expert in CPA and CFA. Rest easy and leave your Gold Coins in its capable paws!",
+    "icon_path": "SpriteOutput/AvatarIcon/NPC/GridFightNpcIcon_103.png",
+    "round_icon": "SpriteOutput/AvatarRoundIcon/GridFightNpc_103.png",
+    "position_region": "Back",
+    "icon_id": "GridFightNpcIcon_103"
+  },
+  "104": {
+    "id": 104,
+    "npc_type": 2,
+    "npc_name": "Furbulitzer",
+    "npc_desc": "Your loyal little fan, Furbulitzer! Wow, what's that shiny thing? It's the Emblem pinned to its chest.",
+    "icon_path": "SpriteOutput/AvatarIcon/NPC/GridFightNpcIcon_104.png",
+    "round_icon": "SpriteOutput/AvatarRoundIcon/GridFightNpc_104.png",
+    "position_region": "Back",
+    "icon_id": "GridFightNpcIcon_104"
+  },
+  "105": {
+    "id": 105,
+    "npc_type": 2,
+    "npc_name": "Paraprince",
+    "npc_desc": "Bibibi! The pretty girl Paraprince has arrived! Wow, what's that shiny thing? It's the Emblem pinned to its chest.",
+    "icon_path": "SpriteOutput/AvatarIcon/NPC/GridFightNpcIcon_105.png",
+    "round_icon": "SpriteOutput/AvatarRoundIcon/GridFightNpc_105.png",
+    "position_region": "Back",
+    "icon_id": "GridFightNpcIcon_105"
+  },
+  "106": {
+    "id": 106,
+    "npc_type": 2,
+    "npc_name": "Joolyon",
+    "npc_desc": "Joolyon of a Thousand Faces is here! Wow, what's that shiny thing? It's the Emblem pinned to its chest.",
+    "icon_path": "SpriteOutput/AvatarIcon/NPC/GridFightNpcIcon_106.png",
+    "round_icon": "SpriteOutput/AvatarRoundIcon/GridFightNpc_106.png",
+    "position_region": "Back",
+    "icon_id": "GridFightNpcIcon_106"
+  },
+  "107": {
+    "id": 107,
+    "npc_type": 2,
+    "npc_name": "Furli",
+    "npc_desc": "Furli was slacking off at work and somehow stumbled onto the set of Currency Wars! Wow, what's that shiny thing? It's the Emblem pinned to its chest.",
+    "icon_path": "SpriteOutput/AvatarIcon/NPC/GridFightNpcIcon_107.png",
+    "round_icon": "SpriteOutput/AvatarRoundIcon/GridFightNpc_107.png",
+    "position_region": "Back",
+    "icon_id": "GridFightNpcIcon_107"
+  },
+  "108": {
+    "id": 108,
+    "npc_type": 2,
+    "npc_name": "Bruce Furlee",
+    "npc_desc": "Bruce Furlee, the older of the furbo brothers. Don't mix them up, it's the red one! Wanna try out the \"Whatever Dice\" the furbo brought and see what happens?",
+    "icon_path": "SpriteOutput/AvatarIcon/NPC/GridFightNpcIcon_108.png",
+    "round_icon": "SpriteOutput/AvatarRoundIcon/GridFightNpc_108.png",
+    "position_region": "Back",
+    "icon_id": "GridFightNpcIcon_108"
+  },
+  "109": {
+    "id": 109,
+    "npc_type": 2,
+    "npc_name": "Tiger Furlee",
+    "npc_desc": "Tiger Furlee, the younger of the furbo brothers. Don't mix them up, it's the blue one! Wanna try out the \"Whatever Dice\" the furbo brought and see what happens?",
+    "icon_path": "SpriteOutput/AvatarIcon/NPC/GridFightNpcIcon_109.png",
+    "round_icon": "SpriteOutput/AvatarRoundIcon/GridFightNpc_109.png",
+    "position_region": "Back",
+    "icon_id": "GridFightNpcIcon_109"
+  },
+  "110": {
+    "id": 110,
+    "npc_type": 2,
+    "npc_name": "Furblix",
+    "npc_desc": "Furblix will forever love playing Currency Wars. Wow, what's that shiny thing? It's the Emblem pinned to its chest.",
+    "icon_path": "SpriteOutput/AvatarIcon/NPC/GridFightNpcIcon_110.png",
+    "round_icon": "SpriteOutput/AvatarRoundIcon/GridFightNpc_110.png",
+    "position_region": "Back",
+    "icon_id": "GridFightNpcIcon_110"
+  },
+  "111": {
+    "id": 111,
+    "npc_type": 2,
+    "npc_name": "Gemibo",
+    "npc_desc": "Gemibo-Currency Wars Exclusive Model <unbreak>1.0</unbreak> has been released. Wow, what's that shiny thing? It's the Emblem pinned to its chest.",
+    "icon_path": "SpriteOutput/AvatarIcon/NPC/GridFightNpcIcon_111.png",
+    "round_icon": "SpriteOutput/AvatarRoundIcon/GridFightNpc_111.png",
+    "position_region": "Back",
+    "icon_id": "GridFightNpcIcon_111"
+  },
+  "112": {
+    "id": 112,
+    "npc_type": 2,
+    "npc_name": "Gemibo",
+    "npc_desc": "Gemibo-Currency Wars Exclusive Model <unbreak>2.0</unbreak> has been released. Just leave the fully automated Store refreshes, character purchases, and even combat up to it.",
+    "icon_path": "SpriteOutput/AvatarIcon/NPC/GridFightNpcIcon_112.png",
+    "round_icon": "SpriteOutput/AvatarRoundIcon/GridFightNpc_112.png",
+    "position_region": "Back",
+    "icon_id": "GridFightNpcIcon_112"
+  },
+  "113": {
+    "id": 113,
+    "npc_type": 2,
+    "npc_name": "Furbricato",
+    "npc_desc": "A chill runs down your spine... it's the ghost Furbricato, appearing out of thin air! Wow, what's that shiny thing? It's the Emblem pinned to its chest.",
+    "icon_path": "SpriteOutput/AvatarIcon/NPC/GridFightNpcIcon_113.png",
+    "round_icon": "SpriteOutput/AvatarRoundIcon/GridFightNpc_113.png",
+    "position_region": "Back",
+    "icon_id": "GridFightNpcIcon_113"
+  },
+  "201": {
+    "id": 201,
+    "npc_type": 2,
+    "npc_name": "March Bunny",
+    "npc_desc": "March Bunny, ready to take on a mentor!",
+    "icon_path": "SpriteOutput/AvatarIcon/NPC/GridFightNpc_Partner3.png",
+    "round_icon": "SpriteOutput/AvatarRoundIcon/GridFightNpc_Partner3.png",
+    "position_region": "Back",
+    "icon_id": "GridFightNpc_Partner3"
+  },
+  "202": {
+    "id": 202,
+    "npc_type": 2,
+    "npc_name": "Mr. Yang",
+    "npc_desc": "I've marked the arrival nodes for a batch of mechanical supports. They'll show up in sequence.",
+    "icon_path": "SpriteOutput/AvatarIcon/NPC/GridFightNpc_Partner5.png",
+    "round_icon": "SpriteOutput/AvatarRoundIcon/GridFightNpc_Partner5.png",
+    "position_region": "Back",
+    "icon_id": "GridFightNpc_Partner5"
+  },
+  "203": {
+    "id": 203,
+    "npc_type": 2,
+    "npc_name": "Mr. Yang",
+    "npc_desc": "I'm calling in my secret stash of mechanical backup. Hope you're ready to handle a whole army of machines!",
+    "icon_path": "SpriteOutput/AvatarIcon/NPC/GridFightNpc_Partner5.png",
+    "round_icon": "SpriteOutput/AvatarRoundIcon/GridFightNpc_Partner5.png",
+    "position_region": "Back",
+    "icon_id": "GridFightNpc_Partner5"
+  },
+  "204": {
+    "id": 204,
+    "npc_type": 2,
+    "npc_name": "Mr. Yang",
+    "npc_desc": "Bigger robots are always right. The bigger, the better.",
+    "icon_path": "SpriteOutput/AvatarIcon/NPC/GridFightNpc_Partner5.png",
+    "round_icon": "SpriteOutput/AvatarRoundIcon/GridFightNpc_Partner5.png",
+    "position_region": "Back",
+    "icon_id": "GridFightNpc_Partner5"
+  }
+}
