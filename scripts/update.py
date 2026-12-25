@@ -169,10 +169,9 @@ with open("../data/characters.json") as char_file:
     )
 
 manifest: dict[str, Any] = load_from_url("https://static.nanoka.cc/manifest.json")
-latest_ver: str = manifest["hsr"]["latest"]
 live_version: str = manifest["hsr"]["live"]
 
-download = load_from_url(f"https://static.nanoka.cc/hsr/{latest_ver}/character.json")
+download = load_from_url(f"https://static.nanoka.cc/hsr/{live_version}/character.json")
 raw_chars = {char_id: RawCharInfo(**item) for char_id, item in download.items()}
 
 for char_id, char in raw_chars.items():
@@ -232,22 +231,22 @@ for char_id, char in raw_chars.items():
         chars_data[char_name]["trailblazer_ids"] = trailblazer_id_list
 
 currency_roles = load_from_url(
-    f"https://static.nanoka.cc/hsr/{latest_ver}/en/currency/role.json",
+    f"https://static.nanoka.cc/hsr/{live_version}/en/currency/role.json",
 )
 currency_items = load_from_url(
-    f"https://static.nanoka.cc/hsr/{latest_ver}/en/currency/item.json",
+    f"https://static.nanoka.cc/hsr/{live_version}/en/currency/item.json",
 )
 currency_buffs = load_from_url(
-    f"https://static.nanoka.cc/hsr/{latest_ver}/en/currency/buff.json",
+    f"https://static.nanoka.cc/hsr/{live_version}/en/currency/buff.json",
 )
 currency_augments = load_from_url(
-    f"https://static.nanoka.cc/hsr/{latest_ver}/en/currency/augment.json",
+    f"https://static.nanoka.cc/hsr/{live_version}/en/currency/augment.json",
 )
 currency_spotlights = load_from_url(
-    f"https://static.nanoka.cc/hsr/{latest_ver}/en/currency/spotlight.json",
+    f"https://static.nanoka.cc/hsr/{live_version}/en/currency/spotlight.json",
 )
 currency_traits = load_from_url(
-    f"https://static.nanoka.cc/hsr/{latest_ver}/en/currency/trait.json",
+    f"https://static.nanoka.cc/hsr/{live_version}/en/currency/trait.json",
 )
 
 character_ids: dict[str, int] = {}
