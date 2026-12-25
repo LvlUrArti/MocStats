@@ -6930,23 +6930,70 @@
       1006021
     ],
     "layer": {
-      "2": {
-        "id": 110060201,
+      "1": {
+        "id": null,
         "desc": null,
         "param_list": [],
         "buff_name": "Astropolis Merchant Guild",
         "buff_desc": null,
         "buff_simple_desc": null,
-        "buff_param_list": [
-          0.02,
-          1,
-          2,
-          4,
-          8,
-          1,
-          1000
-        ],
+        "buff_param_list": [],
         "quality": "None",
+        "trait_member_property_list": []
+      },
+      "2": {
+        "id": null,
+        "desc": null,
+        "param_list": [],
+        "buff_name": "Astropolis Merchant Guild",
+        "buff_desc": null,
+        "buff_simple_desc": null,
+        "buff_param_list": [],
+        "quality": "Silver",
+        "trait_member_property_list": []
+      },
+      "3": {
+        "id": null,
+        "desc": null,
+        "param_list": [],
+        "buff_name": "Astropolis Merchant Guild",
+        "buff_desc": null,
+        "buff_simple_desc": null,
+        "buff_param_list": [],
+        "quality": "Silver",
+        "trait_member_property_list": []
+      },
+      "4": {
+        "id": null,
+        "desc": null,
+        "param_list": [],
+        "buff_name": "Astropolis Merchant Guild",
+        "buff_desc": null,
+        "buff_simple_desc": null,
+        "buff_param_list": [],
+        "quality": "Gold",
+        "trait_member_property_list": []
+      },
+      "5": {
+        "id": null,
+        "desc": null,
+        "param_list": [],
+        "buff_name": "Astropolis Merchant Guild",
+        "buff_desc": null,
+        "buff_simple_desc": null,
+        "buff_param_list": [],
+        "quality": "Gold",
+        "trait_member_property_list": []
+      },
+      "6": {
+        "id": null,
+        "desc": null,
+        "param_list": [],
+        "buff_name": "Astropolis Merchant Guild",
+        "buff_desc": null,
+        "buff_simple_desc": null,
+        "buff_param_list": [],
+        "quality": "Multicolor",
         "trait_member_property_list": []
       }
     },

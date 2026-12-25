@@ -257,6 +257,32 @@ process_currency_wars_data(
     traits=currency_traits,
 )
 
+astropolis_data = load_from_url(
+    "https://raw.githubusercontent.com/DimbreathBot/TurnBasedGameData/"
+    "refs/heads/main/ExcelOutput/GridFightTraitAstropolis.json",
+)
+astropolis_layers = {
+    str(entry["ThreeStarNum"]): {
+        "id": None,
+        "desc": None,
+        "param_list": list[float](),
+        "buff_name": "Astropolis Merchant Guild",
+        "buff_desc": None,
+        "buff_simple_desc": None,
+        "buff_param_list": list[float](),
+        "quality": entry.get("TraitQuality", "None"),
+        "trait_member_property_list": list[object](),
+    }
+    for entry in astropolis_data
+}
+for trait in currency_traits.values():
+    if (
+        isinstance(trait, dict)
+        and "name" in trait
+        and trait["name"] == "Astropolis Merchant Guild"
+    ):
+        trait["layer"] = astropolis_layers
+
 for filename, data in (
     ("item", currency_items),
     ("buff", currency_buffs),
