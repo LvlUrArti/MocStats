@@ -53,6 +53,15 @@ def get_name(definitions: DefinitionMap, raw_id: int) -> str | None:
     return name if isinstance(name, str) else None
 
 
+def get_npc_name(definitions: DefinitionMap, raw_id: int) -> str | None:
+    """Get an NPC's display name from the NPC definition file."""
+    definition = definitions.get(str(raw_id))
+    if definition is None:
+        return None
+    name = definition.get("npc_name")
+    return name if isinstance(name, str) else None
+
+
 def build_character_map() -> CharacterMap:
     """Build character IDs mapped to names and slugs from CHARS_INFO."""
     return {
@@ -328,6 +337,40 @@ def build_character_results(
             ),
         }
     return characters_out, presence
+
+
+def build_npc_results(
+    runs: list[CWRun],
+    npcs: DefinitionMap,
+) -> dict[str, dict[str, object]]:
+    """Build per-NPC results."""
+    total_runs = len(runs)
+    presence: Counter[int] = Counter()
+    remain_hps: dict[int, list[float]] = defaultdict(list)
+    damages: dict[int, list[float]] = defaultdict(list)
+
+    for run in runs:
+        remain_hp = float(run.remain_hp)
+        for role_id in group_role_uses(run):
+            if str(role_id) not in npcs:
+                continue
+            presence[role_id] += 1
+            remain_hps[role_id].append(remain_hp)
+            damages[role_id].append(float(run.damage.role.get(role_id, 0.0)))
+
+    npcs_out: dict[str, dict[str, object]] = {}
+    ordered_npcs = sorted(
+        presence,
+        key=lambda role_id: (-presence[role_id], role_id),
+    )
+    for role_id in ordered_npcs:
+        npcs_out[str(role_id)] = {
+            "name": get_npc_name(npcs, role_id),
+            "app_rate": appearance_rate(presence[role_id], total_runs),
+            "avg_remain_hp": average(remain_hps[role_id]),
+            "avg_damage": average(damages[role_id]),
+        }
+    return npcs_out
 
 
 def build_spotlight_results(
@@ -630,6 +673,7 @@ def main() -> None:
     items = load_definition_file("item.json")
     traits = load_definition_file("trait.json")
     spotlights = load_definition_file("spotlight.json")
+    npcs = load_definition_file("npc.json")
     portals = load_definition_file("buff.json")
     augments = load_definition_file("augment.json")
     trait_layers = get_trait_layers(traits)
@@ -645,6 +689,12 @@ def main() -> None:
         items,
         spotlights,
     )
+    characters_out = {
+        role_id: result
+        for role_id, result in characters_out.items()
+        if role_id not in npcs
+    }
+    npcs_out = build_npc_results(runs, npcs)
     spotlights_out = build_spotlight_results(
         runs,
         roles,
@@ -665,6 +715,7 @@ def main() -> None:
 
     makedirs(f"../{CW_RESULT_PATH}", exist_ok=True)
     write_json("characters.json", characters_out)
+    write_json("npcs.json", npcs_out)
     write_json("spotlights.json", spotlights_out)
     write_json("duos.json", duos_out)
     write_json("bonds.json", bonds_out)
