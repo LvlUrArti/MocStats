@@ -22,6 +22,8 @@ if TYPE_CHECKING:
 
 MIN_SAMPLE = 10
 TOP_N = 10
+# (trait ID, layer) pairs that should never appear in bond results.
+HIDDEN_BOND_LAYERS = {(300302, 1)}
 DATA_DIR = "../data/currency_wars"
 PICKLE_PATH = "../data/pickle/data_cw.pkl"
 
@@ -552,6 +554,7 @@ def build_bond_results(
             -sum(
                 layer_counts.get((trait_id, layer), 0)
                 for layer in trait_layers.get(trait_id, [])
+                if (trait_id, layer) not in HIDDEN_BOND_LAYERS
             ),
             trait_id,
         ),
@@ -559,6 +562,8 @@ def build_bond_results(
     for trait_id in ordered_traits:
         layers_out: dict[str, dict[str, object]] = {}
         for layer in trait_layers.get(trait_id, []):
+            if (trait_id, layer) in HIDDEN_BOND_LAYERS:
+                continue
             key = (trait_id, layer)
             layers_out[str(layer)] = {
                 "app_rate": appearance_rate(layer_counts.get(key, 0), total_runs),
