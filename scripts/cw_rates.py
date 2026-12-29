@@ -436,6 +436,7 @@ def build_duo_results(
     roles: DefinitionMap,
     characters: CharacterMap,
     role_presence: Counter[int],
+    npcs: DefinitionMap,
 ) -> dict[str, dict[str, object]]:
     """Build ordered per-character duo results."""
     total_runs = len(runs)
@@ -443,7 +444,11 @@ def build_duo_results(
     duo_hps: dict[tuple[int, int], list[float]] = defaultdict(list)
 
     for run in runs:
-        role_ids = list(group_role_uses(run))
+        role_ids = [
+            role_id
+            for role_id in group_role_uses(run)
+            if str(role_id) not in npcs
+        ]
         remain_hp = float(run.remain_hp)
         for first in role_ids:
             for second in role_ids:
@@ -504,6 +509,7 @@ def build_bond_results(
     characters: CharacterMap,
     traits: DefinitionMap,
     trait_layers: dict[int, list[int]],
+    npcs: DefinitionMap,
 ) -> dict[str, dict[str, object]]:
     """Build per-bond, per-layer results."""
     total_runs = len(runs)
@@ -533,7 +539,11 @@ def build_bond_results(
                 assigned[trait_id] = layer
 
         remain_hp = float(run.remain_hp)
-        role_ids = list(group_role_uses(run))
+        role_ids = [
+            role_id
+            for role_id in group_role_uses(run)
+            if str(role_id) not in npcs
+        ]
         for trait_id, layer in assigned.items():
             key = (trait_id, layer)
             layer_counts[key] += 1
@@ -708,13 +718,14 @@ def main() -> None:
         characters,
         spotlights,
     )
-    duos_out = build_duo_results(runs, roles, characters, role_presence)
+    duos_out = build_duo_results(runs, roles, characters, role_presence, npcs)
     bonds_out = build_bond_results(
         runs,
         roles,
         characters,
         traits,
         trait_layers,
+        npcs,
     )
     augments_out = build_augment_results(runs, augments)
     portals_out = build_portal_results(runs, portals)
