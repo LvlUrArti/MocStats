@@ -503,6 +503,30 @@ def build_duo_results(
     return duos_out
 
 
+def make_paired_bond_list(
+    counts: Counter[tuple[int, int]] | dict[tuple[int, int], int],
+    hp_lists: dict[tuple[int, int], list[float]],
+    traits: DefinitionMap,
+    *,
+    denominator: int,
+) -> list[dict[str, object]]:
+    """Build a sorted list of paired bonds with app rates and remaining HP."""
+    ordered = sorted(
+        counts.items(),
+        key=lambda item: (-item[1], item[0][0], item[0][1]),
+    )[:TOP_N]
+    return [
+        {
+            "id": str(trait_id),
+            "name": get_name(traits, trait_id),
+            "layer": layer,
+            "app_rate": appearance_rate(count, denominator),
+            "avg_remain_hp": average(hp_lists.get((trait_id, layer), [])),
+        }
+        for (trait_id, layer), count in ordered
+    ]
+
+
 def build_bond_results(
     runs: list[CWRun],
     roles: DefinitionMap,
@@ -523,6 +547,14 @@ def build_bond_results(
     layer_char_hps: dict[
         tuple[int, int],
         dict[int, list[float]],
+    ] = defaultdict(dict)
+    layer_pair_counts: dict[
+        tuple[int, int],
+        Counter[tuple[int, int]],
+    ] = defaultdict(Counter)
+    layer_pair_hps: dict[
+        tuple[int, int],
+        dict[tuple[int, int], list[float]],
     ] = defaultdict(dict)
 
     for run in runs:
@@ -556,6 +588,14 @@ def build_bond_results(
             for role_id in role_ids:
                 layer_char_counts[key][role_id] += 1
                 layer_char_hps[key].setdefault(role_id, []).append(remain_hp)
+            for other_trait_id, other_layer in assigned.items():
+                if other_trait_id == trait_id:
+                    continue
+                other_key = (other_trait_id, other_layer)
+                if other_key in HIDDEN_BOND_LAYERS:
+                    continue
+                layer_pair_counts[key][other_key] += 1
+                layer_pair_hps[key].setdefault(other_key, []).append(remain_hp)
 
     bonds_out: dict[str, dict[str, object]] = {}
     ordered_traits = sorted(
@@ -586,6 +626,12 @@ def build_bond_results(
                     layer_char_hps.get(key, {}),
                     roles,
                     characters,
+                    denominator=layer_counts.get(key, 0),
+                ),
+                "bonds": make_paired_bond_list(
+                    layer_pair_counts.get(key, Counter()),
+                    layer_pair_hps.get(key, {}),
+                    traits,
                     denominator=layer_counts.get(key, 0),
                 ),
             }
