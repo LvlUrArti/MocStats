@@ -179,6 +179,7 @@ ROLE_NAME_OVERRIDES: dict[str, str] = {
     "151112": "Aeon ★ Aha (4-cost)",
     "151122": "Aeon ★ Aha (5-cost)",
     "151132": "Aeon ★ Aha (7-cost)",
+    "604202": "King Pom-Pom",
 }
 
 ROLE_RARITY_OVERRIDES: dict[str, int] = {
