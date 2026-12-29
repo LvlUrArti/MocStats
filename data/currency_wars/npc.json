@@ -2,7 +2,7 @@
   "1": {
     "id": 1,
     "npc_type": 1,
-    "npc_name": "Peppy",
+    "npc_name": "Peppy (On/Off-Field Strength)",
     "npc_desc": "Peppy bursts onto the scene with boundless gusto, boosting the squad's On-Field and Off-Field Strength!",
     "icon_path": "SpriteOutput/AvatarIcon/NPC/3015.png",
     "round_icon": "SpriteOutput/AvatarRoundIcon/3015.png",
@@ -12,7 +12,7 @@
   "2": {
     "id": 2,
     "npc_type": 1,
-    "npc_name": "Peppy",
+    "npc_name": "Peppy (Diamond)",
     "npc_desc": "Wow, that diamond on Peppy's head is so sparkly! What? It's a gift for you? Quick, thank Peppy!",
     "icon_path": "SpriteOutput/AvatarIcon/NPC/3015.png",
     "round_icon": "SpriteOutput/AvatarRoundIcon/3015.png",
@@ -22,7 +22,7 @@
   "3": {
     "id": 3,
     "npc_type": 1,
-    "npc_name": "Peppy",
+    "npc_name": "Peppy (2 Emblems)",
     "npc_desc": "Peppy polished the two Emblems on their chest. The Emblems shine like stars in the sky.",
     "icon_path": "SpriteOutput/AvatarIcon/NPC/3015.png",
     "round_icon": "SpriteOutput/AvatarRoundIcon/3015.png",
@@ -32,7 +32,7 @@
   "4": {
     "id": 4,
     "npc_type": 1,
-    "npc_name": "Peppy",
+    "npc_name": "Peppy (3 Emblems)",
     "npc_desc": "Peppy polished the three Emblems on their chest. The Emblems shine like stars in the sky.",
     "icon_path": "SpriteOutput/AvatarIcon/NPC/3015.png",
     "round_icon": "SpriteOutput/AvatarRoundIcon/3015.png",
@@ -42,7 +42,7 @@
   "5": {
     "id": 5,
     "npc_type": 1,
-    "npc_name": "Peppy",
+    "npc_name": "Peppy (Gold Coins)",
     "npc_desc": "The thrilling battle is over! Your performance was so brilliant that Peppy has decided to break open its piggy bank and give you some shiny Gold Coins.",
     "icon_path": "SpriteOutput/AvatarIcon/NPC/3015.png",
     "round_icon": "SpriteOutput/AvatarRoundIcon/3015.png",
@@ -52,7 +52,7 @@
   "6": {
     "id": 6,
     "npc_type": 1,
-    "npc_name": "Peppy",
+    "npc_name": "Peppy (Advanced Equipment)",
     "npc_desc": "Well, look who it is! Peppy has arrived, wearing some fancy advanced equipment. End the battle perfectly, and it all belongs to you.",
     "icon_path": "SpriteOutput/AvatarIcon/NPC/3015.png",
     "round_icon": "SpriteOutput/AvatarRoundIcon/3015.png",
@@ -62,7 +62,7 @@
   "7": {
     "id": 7,
     "npc_type": 1,
-    "npc_name": "Peppy",
+    "npc_name": "Peppy (3 Temp. Emblems)",
     "npc_desc": "Peppy polished the three Emblems on their chest. They shine like stars in the sky, but... they look like they might fall off at any moment.",
     "icon_path": "SpriteOutput/AvatarIcon/NPC/3015.png",
     "round_icon": "SpriteOutput/AvatarRoundIcon/3015.png",
@@ -72,7 +72,7 @@
   "8": {
     "id": 8,
     "npc_type": 1,
-    "npc_name": "Peppy",
+    "npc_name": "Peppy (Asta's Hellhound)",
     "npc_desc": "Asta's most loyal Hellhound!",
     "icon_path": "SpriteOutput/AvatarIcon/NPC/3015.png",
     "round_icon": "SpriteOutput/AvatarRoundIcon/3015.png",
@@ -252,7 +252,7 @@
   "202": {
     "id": 202,
     "npc_type": 2,
-    "npc_name": "Mr. Yang",
+    "npc_name": "Mr. Yang (Mech Support)",
     "npc_desc": "I've marked the arrival nodes for a batch of mechanical supports. They'll show up in sequence.",
     "icon_path": "SpriteOutput/AvatarIcon/NPC/GridFightNpc_Partner5.png",
     "round_icon": "SpriteOutput/AvatarRoundIcon/GridFightNpc_Partner5.png",
@@ -262,7 +262,7 @@
   "203": {
     "id": 203,
     "npc_type": 2,
-    "npc_name": "Mr. Yang",
+    "npc_name": "Mr. Yang (Mech Backup)",
     "npc_desc": "I'm calling in my secret stash of mechanical backup. Hope you're ready to handle a whole army of machines!",
     "icon_path": "SpriteOutput/AvatarIcon/NPC/GridFightNpc_Partner5.png",
     "round_icon": "SpriteOutput/AvatarRoundIcon/GridFightNpc_Partner5.png",
@@ -272,7 +272,7 @@
   "204": {
     "id": 204,
     "npc_type": 2,
-    "npc_name": "Mr. Yang",
+    "npc_name": "Mr. Yang (Big Robot)",
     "npc_desc": "Bigger robots are always right. The bigger, the better.",
     "icon_path": "SpriteOutput/AvatarIcon/NPC/GridFightNpc_Partner5.png",
     "round_icon": "SpriteOutput/AvatarRoundIcon/GridFightNpc_Partner5.png",

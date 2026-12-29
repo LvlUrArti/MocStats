@@ -2182,7 +2182,7 @@
   "151112": {
     "id": 151112,
     "character_id": 1511,
-    "name": "Aeon \u2605 Aha",
+    "name": "Aeon \u2605 Aha (4-cost)",
     "front_back_type": "Front",
     "rarity": 4,
     "heal_or_shield_display": "Healer",
@@ -2196,7 +2196,7 @@
   "151122": {
     "id": 151122,
     "character_id": 1511,
-    "name": "Aeon \u2605 Aha",
+    "name": "Aeon \u2605 Aha (5-cost)",
     "front_back_type": "Front",
     "rarity": 5,
     "heal_or_shield_display": "Healer",
@@ -2210,9 +2210,9 @@
   "151132": {
     "id": 151132,
     "character_id": 1511,
-    "name": "Aeon \u2605 Aha",
+    "name": "Aeon \u2605 Aha (7-cost)",
     "front_back_type": "Front",
-    "rarity": 5,
+    "rarity": 7,
     "heal_or_shield_display": "Healer",
     "charge_type": [],
     "max_sp_icon": "",

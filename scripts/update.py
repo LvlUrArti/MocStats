@@ -161,6 +161,30 @@ MULTI_ELEM_CHARS: dict[str, str] = {
     "March 7th": " March 7th",
 }
 
+NPC_NAME_OVERRIDES: dict[str, str] = {
+    "1": "Peppy (On/Off-Field Strength)",
+    "2": "Peppy (Diamond)",
+    "3": "Peppy (2 Emblems)",
+    "4": "Peppy (3 Emblems)",
+    "5": "Peppy (Gold Coins)",
+    "6": "Peppy (Advanced Equipment)",
+    "7": "Peppy (3 Temp. Emblems)",
+    "8": "Peppy (Asta's Hellhound)",
+    "202": "Mr. Yang (Mech Support)",
+    "203": "Mr. Yang (Mech Backup)",
+    "204": "Mr. Yang (Big Robot)",
+}
+
+ROLE_NAME_OVERRIDES: dict[str, str] = {
+    "151112": "Aeon ★ Aha (4-cost)",
+    "151122": "Aeon ★ Aha (5-cost)",
+    "151132": "Aeon ★ Aha (7-cost)",
+}
+
+ROLE_RARITY_OVERRIDES: dict[str, int] = {
+    "151132": 7,
+}
+
 ROLES = [role_def.display_name for role_def in ROLE_DEFS.values()]
 
 with open("../data/characters.json") as char_file:
@@ -267,6 +291,14 @@ currency_roles = {
     for role_key, role in currency_roles.items()
 }
 
+for role_key, role_name in ROLE_NAME_OVERRIDES.items():
+    if role_key in currency_roles:
+        currency_roles[role_key]["name"] = role_name
+
+for role_key, rarity in ROLE_RARITY_OVERRIDES.items():
+    if role_key in currency_roles:
+        currency_roles[role_key]["rarity"] = rarity
+
 raw_npcs = load_from_url(
     f"{DIMBREATH_REPO}/ExcelOutput/GridFightNpcConfig.json",
 )
@@ -282,6 +314,10 @@ currency_npcs: dict[str, dict[str, Any]] = {
     }
     for npc in raw_npcs
 }
+
+for npc_id, npc_name in NPC_NAME_OVERRIDES.items():
+    if npc_id in currency_npcs:
+        currency_npcs[npc_id]["npc_name"] = npc_name
 
 process_currency_wars_data(
     items=currency_items,
