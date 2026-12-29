@@ -22,6 +22,7 @@ if TYPE_CHECKING:
 
 MIN_SAMPLE = 10
 TOP_N = 10
+TOP_BONDS_N = 20
 # (trait ID, layer) pairs that should never appear in bond results.
 HIDDEN_BOND_LAYERS = {(300302, 1)}
 DATA_DIR = "../data/currency_wars"
@@ -445,9 +446,7 @@ def build_duo_results(
 
     for run in runs:
         role_ids = [
-            role_id
-            for role_id in group_role_uses(run)
-            if str(role_id) not in npcs
+            role_id for role_id in group_role_uses(run) if str(role_id) not in npcs
         ]
         remain_hp = float(run.remain_hp)
         for first in role_ids:
@@ -514,7 +513,7 @@ def make_paired_bond_list(
     ordered = sorted(
         counts.items(),
         key=lambda item: (-item[1], item[0][0], item[0][1]),
-    )[:TOP_N]
+    )[:TOP_BONDS_N]
     return [
         {
             "id": str(trait_id),
@@ -527,82 +526,144 @@ def make_paired_bond_list(
     ]
 
 
+def get_assigned_bond_layers(
+    run: CWRun,
+    trait_layers: dict[int, list[int]],
+    observed_traits: set[int],
+) -> dict[int, int]:
+    """Return the assigned bond layers for a run."""
+    if run.traits is None:
+        return {}
+    assigned: dict[int, int] = {}
+    for trait_id, count in run.traits:
+        layers = trait_layers.get(trait_id)
+        if layers is None:
+            continue
+        observed_traits.add(trait_id)
+        layer = assigned_trait_layer(layers, count)
+        if layer is not None:
+            assigned[trait_id] = layer
+    return assigned
+
+
+@dataclass
+class BondStats:
+    """Accumulated statistics for every bond layer."""
+
+    observed_traits: set[int] = field(default_factory=set[int])
+    layer_counts: Counter[tuple[int, int]] = field(
+        default_factory=Counter[tuple[int, int]],
+    )
+    layer_hps: dict[tuple[int, int], list[float]] = field(
+        default_factory=lambda: defaultdict(list),
+    )
+    layer_damages: dict[tuple[int, int], list[float]] = field(
+        default_factory=lambda: defaultdict(list),
+    )
+    layer_total_coins: dict[tuple[int, int], list[float]] = field(
+        default_factory=lambda: defaultdict(list),
+    )
+    layer_lineup_coins: dict[tuple[int, int], list[float]] = field(
+        default_factory=lambda: defaultdict(list),
+    )
+    layer_char_counts: dict[tuple[int, int], Counter[int]] = field(
+        default_factory=lambda: defaultdict(Counter),
+    )
+    layer_char_hps: dict[
+        tuple[int, int],
+        dict[int, list[float]],
+    ] = field(default_factory=lambda: defaultdict(dict))
+    layer_pair_counts: dict[
+        tuple[int, int],
+        Counter[tuple[int, int]],
+    ] = field(default_factory=lambda: defaultdict(Counter))
+    layer_pair_hps: dict[
+        tuple[int, int],
+        dict[tuple[int, int], list[float]],
+    ] = field(default_factory=lambda: defaultdict(dict))
+
+    def add_run(
+        self,
+        run: CWRun,
+        trait_layers: dict[int, list[int]],
+        npcs: DefinitionMap,
+    ) -> None:
+        """Accumulate one run's bond statistics."""
+        assigned = get_assigned_bond_layers(
+            run,
+            trait_layers,
+            self.observed_traits,
+        )
+        if not assigned:
+            return
+        remain_hp = float(run.remain_hp)
+        role_ids = [
+            role_id for role_id in group_role_uses(run) if str(role_id) not in npcs
+        ]
+        for trait_id, layer in assigned.items():
+            key = (trait_id, layer)
+            self.add_layer(run, key, remain_hp, role_ids)
+            self.add_pairs(key, remain_hp, assigned)
+
+    def add_layer(
+        self,
+        run: CWRun,
+        key: tuple[int, int],
+        remain_hp: float,
+        role_ids: list[int],
+    ) -> None:
+        """Record a run's statistics for one bond layer."""
+        trait_id = key[0]
+        self.layer_counts[key] += 1
+        self.layer_hps[key].append(remain_hp)
+        self.layer_damages[key].append(
+            float(run.damage.trait.get(trait_id, 0.0)),
+        )
+        self.layer_total_coins[key].append(float(run.total_coin))
+        self.layer_lineup_coins[key].append(float(run.lineup_coin))
+        for role_id in role_ids:
+            self.layer_char_counts[key][role_id] += 1
+            self.layer_char_hps[key].setdefault(role_id, []).append(remain_hp)
+
+    def add_pairs(
+        self,
+        key: tuple[int, int],
+        remain_hp: float,
+        assigned: dict[int, int],
+    ) -> None:
+        """Record a run's co-occurring bond layers for one bond layer."""
+        for other_trait_id, other_layer in assigned.items():
+            if other_trait_id == key[0]:
+                continue
+            other_key = (other_trait_id, other_layer)
+            if other_key in HIDDEN_BOND_LAYERS:
+                continue
+            self.layer_pair_counts[key][other_key] += 1
+            self.layer_pair_hps[key].setdefault(other_key, []).append(
+                remain_hp,
+            )
+
+
 def build_bond_results(
     runs: list[CWRun],
     roles: DefinitionMap,
     characters: CharacterMap,
     traits: DefinitionMap,
-    trait_layers: dict[int, list[int]],
     npcs: DefinitionMap,
 ) -> dict[str, dict[str, object]]:
     """Build per-bond, per-layer results."""
     total_runs = len(runs)
-    observed_traits: set[int] = set()
-    layer_counts: Counter[tuple[int, int]] = Counter()
-    layer_hps: dict[tuple[int, int], list[float]] = defaultdict(list)
-    layer_damages: dict[tuple[int, int], list[float]] = defaultdict(list)
-    layer_total_coins: dict[tuple[int, int], list[float]] = defaultdict(list)
-    layer_lineup_coins: dict[tuple[int, int], list[float]] = defaultdict(list)
-    layer_char_counts: dict[tuple[int, int], Counter[int]] = defaultdict(Counter)
-    layer_char_hps: dict[
-        tuple[int, int],
-        dict[int, list[float]],
-    ] = defaultdict(dict)
-    layer_pair_counts: dict[
-        tuple[int, int],
-        Counter[tuple[int, int]],
-    ] = defaultdict(Counter)
-    layer_pair_hps: dict[
-        tuple[int, int],
-        dict[tuple[int, int], list[float]],
-    ] = defaultdict(dict)
-
+    trait_layers = get_trait_layers(traits)
+    stats = BondStats()
     for run in runs:
-        if run.traits is None:
-            continue
-        assigned: dict[int, int] = {}
-        for trait_id, count in run.traits:
-            layers = trait_layers.get(trait_id)
-            if layers is None:
-                continue
-            observed_traits.add(trait_id)
-            layer = assigned_trait_layer(layers, count)
-            if layer is not None:
-                assigned[trait_id] = layer
-
-        remain_hp = float(run.remain_hp)
-        role_ids = [
-            role_id
-            for role_id in group_role_uses(run)
-            if str(role_id) not in npcs
-        ]
-        for trait_id, layer in assigned.items():
-            key = (trait_id, layer)
-            layer_counts[key] += 1
-            layer_hps[key].append(remain_hp)
-            layer_damages[key].append(
-                float(run.damage.trait.get(trait_id, 0.0)),
-            )
-            layer_total_coins[key].append(float(run.total_coin))
-            layer_lineup_coins[key].append(float(run.lineup_coin))
-            for role_id in role_ids:
-                layer_char_counts[key][role_id] += 1
-                layer_char_hps[key].setdefault(role_id, []).append(remain_hp)
-            for other_trait_id, other_layer in assigned.items():
-                if other_trait_id == trait_id:
-                    continue
-                other_key = (other_trait_id, other_layer)
-                if other_key in HIDDEN_BOND_LAYERS:
-                    continue
-                layer_pair_counts[key][other_key] += 1
-                layer_pair_hps[key].setdefault(other_key, []).append(remain_hp)
+        stats.add_run(run, trait_layers, npcs)
 
     bonds_out: dict[str, dict[str, object]] = {}
     ordered_traits = sorted(
-        observed_traits,
+        stats.observed_traits,
         key=lambda trait_id: (
             -sum(
-                layer_counts.get((trait_id, layer), 0)
+                stats.layer_counts.get((trait_id, layer), 0)
                 for layer in trait_layers.get(trait_id, [])
                 if (trait_id, layer) not in HIDDEN_BOND_LAYERS
             ),
@@ -616,23 +677,30 @@ def build_bond_results(
                 continue
             key = (trait_id, layer)
             layers_out[str(layer)] = {
-                "app_rate": appearance_rate(layer_counts.get(key, 0), total_runs),
-                "avg_remain_hp": average(layer_hps.get(key, [])),
-                "avg_damage": average(layer_damages.get(key, [])),
-                "avg_total_coin": average(layer_total_coins.get(key, [])),
-                "avg_lineup_coin": average(layer_lineup_coins.get(key, [])),
+                "app_rate": appearance_rate(
+                    stats.layer_counts.get(key, 0),
+                    total_runs,
+                ),
+                "avg_remain_hp": average(stats.layer_hps.get(key, [])),
+                "avg_damage": average(stats.layer_damages.get(key, [])),
+                "avg_total_coin": average(
+                    stats.layer_total_coins.get(key, []),
+                ),
+                "avg_lineup_coin": average(
+                    stats.layer_lineup_coins.get(key, []),
+                ),
                 "characters": make_character_usage_list(
-                    layer_char_counts.get(key, Counter()),
-                    layer_char_hps.get(key, {}),
+                    stats.layer_char_counts.get(key, Counter()),
+                    stats.layer_char_hps.get(key, {}),
                     roles,
                     characters,
-                    denominator=layer_counts.get(key, 0),
+                    denominator=stats.layer_counts.get(key, 0),
                 ),
                 "bonds": make_paired_bond_list(
-                    layer_pair_counts.get(key, Counter()),
-                    layer_pair_hps.get(key, {}),
+                    stats.layer_pair_counts.get(key, Counter()),
+                    stats.layer_pair_hps.get(key, {}),
                     traits,
-                    denominator=layer_counts.get(key, 0),
+                    denominator=stats.layer_counts.get(key, 0),
                 ),
             }
         bonds_out[str(trait_id)] = {
@@ -739,7 +807,6 @@ def main() -> None:
     npcs = load_definition_file("npc.json")
     portals = load_definition_file("buff.json")
     augments = load_definition_file("augment.json")
-    trait_layers = get_trait_layers(traits)
 
     runs = load_cw_pickle_data(PICKLE_PATH).runs
     total_runs = len(runs)
@@ -770,7 +837,6 @@ def main() -> None:
         roles,
         characters,
         traits,
-        trait_layers,
         npcs,
     )
     augments_out = build_augment_results(runs, augments)
