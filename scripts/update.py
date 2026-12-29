@@ -62,7 +62,7 @@ for relic in relic_sets.values():
     if relic["id"][0] == "1":
         affix = relic["desc"][0]
 
-        if affix[-1] == ".":
+        if len(affix) > 0 and affix[-1] == ".":
             affix = affix[:-1]
 
         if "Increases " in affix:
