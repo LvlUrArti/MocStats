@@ -30,6 +30,7 @@ class EndgameContext:
 
     existing: dict[str, dict[str, dict[str, str]]]
     labels: dict[str, dict[str, str]]
+    live_version: str
 
 
 SPECS = (
@@ -127,14 +128,18 @@ def build_labels_from_groups(
     kind: str,
     groups: dict[str, list[Any]],
     metadata: dict[str, dict[str, Any]],
-) -> tuple[dict[str, str], set[str]]:
+) -> tuple[dict[str, str], set[str], list[str]]:
     """Build labels and ignored IDs from a version.json group file."""
     labels: dict[str, str] = {}
     ignored_ids: set[str] = set()
+    unknown_ids: list[str] = []
     used_ids: set[str] = set()
     for patch, raw_ids in groups.items():
-        if patch in {"static", "unknown"}:
+        if patch == "static":
             ignored_ids.update(str(raw_id) for raw_id in raw_ids)
+            continue
+        if patch == "unknown":
+            unknown_ids.extend(str(raw_id) for raw_id in raw_ids)
             continue
         for index, raw_id in enumerate(raw_ids, start=1):
             version_id = str(raw_id)
@@ -147,7 +152,7 @@ def build_labels_from_groups(
             label = f"{patch}.{index}"
             labels[label] = version_id
             used_ids.add(version_id)
-    return labels, ignored_ids
+    return labels, ignored_ids, unknown_ids
 
 
 def seed_labels(
@@ -281,6 +286,87 @@ def prompt_for_labels(
         )
         print("Saved: " + saved)
         remaining = remaining[count:]
+
+
+def try_predict_unknown_label(
+    kind: str,
+    version_id: str,
+    metadata: dict[str, dict[str, Any]],
+    context: EndgameContext,
+    used_labels: set[str],
+) -> str | None:
+    """Predict a label for an unknown version from the live version."""
+    patch = context.live_version
+    if not re.fullmatch(r"\d+\.\d+", patch):
+        return None
+    label = f"{patch}.{get_next_phase(patch, used_labels)}"
+    name = get_name(metadata[version_id])
+    print(
+        f"{kind}: predicted label {label} for unknown version "
+        f"{version_id} ({name or 'unknown'})",
+    )
+    return label
+
+
+def prompt_for_unknown_label(
+    kind: str,
+    version_id: str,
+    metadata: dict[str, dict[str, Any]],
+    used_labels: set[str],
+) -> str | None:
+    """Prompt for a label for a version in the unknown group."""
+    name = get_name(metadata[version_id])
+    print(f"\n{kind} {version_id} ({name or 'unknown'}) has no known version.")
+    while True:
+        answer = input(
+            "Enter version label (e.g. '4.8.1'), or leave blank to skip: ",
+        ).strip()
+        if not answer:
+            print(f"{kind} {version_id}: skipping unknown version")
+            return None
+        if not re.fullmatch(r"\d+\.\d+\.\d+", answer):
+            print("Invalid label. Use '<major>.<minor>.<phase>'.")
+            continue
+        if answer in used_labels:
+            print(f"{kind}: label {answer} is already in use.")
+            continue
+        return answer
+
+
+def assign_unknown_labels(
+    kind: str,
+    unlabeled_ids: list[str],
+    metadata: dict[str, dict[str, Any]],
+    context: EndgameContext,
+    used_labels: set[str],
+) -> None:
+    """Predict or prompt for labels of unknown version IDs."""
+    if not unlabeled_ids:
+        return
+    mapping = context.labels.setdefault(kind, {})
+    changed = False
+    for version_id in unlabeled_ids:
+        label = try_predict_unknown_label(
+            kind,
+            version_id,
+            metadata,
+            context,
+            used_labels,
+        )
+        if label is None:
+            label = prompt_for_unknown_label(
+                kind,
+                version_id,
+                metadata,
+                used_labels,
+            )
+        if label is None:
+            continue
+        mapping[version_id] = label
+        used_labels.add(label)
+        changed = True
+    if changed:
+        save_version_labels(context.labels)
 
 
 def is_date(value: str) -> bool:
@@ -418,8 +504,9 @@ def build_endgame(
     if groups is None:
         version_labels: dict[str, str] = {}
         ignored_ids: set[str] = set()
+        unknown_ids: list[str] = []
     else:
-        version_labels, ignored_ids = build_labels_from_groups(
+        version_labels, ignored_ids, unknown_ids = build_labels_from_groups(
             spec.name,
             groups,
             metadata,
@@ -459,6 +546,17 @@ def build_endgame(
         context,
         used_labels,
     )
+    unknown_set = set(unknown_ids)
+    assign_unknown_labels(
+        spec.name,
+        [version_id for version_id in unlabeled_ids if version_id in unknown_set],
+        metadata,
+        context,
+        used_labels,
+    )
+    unlabeled_ids = [
+        version_id for version_id in unlabeled_ids if version_id not in unknown_set
+    ]
     if unlabeled_ids:
         prompt_for_labels(
             spec.name,
@@ -491,6 +589,7 @@ def update_endgame_versions(
     context = EndgameContext(
         existing=load_existing_versions(),
         labels=load_version_labels(),
+        live_version=live_version,
     )
     save_entries: dict[str, dict[str, dict[str, str]]] = {}
     for spec in SPECS:
