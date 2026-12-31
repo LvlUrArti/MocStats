@@ -1,6 +1,10 @@
 {
   "100101": {
     "id": 100101,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 1,
     "quality": "Silver",
     "name": "Special Ops Fund",
@@ -16,6 +20,10 @@
   },
   "100102": {
     "id": 100102,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 1,
     "quality": "Silver",
     "name": "Special Ops Funds+",
@@ -31,6 +39,10 @@
   },
   "100201": {
     "id": 100201,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 2,
     "quality": "Silver",
     "name": "Experience Surge",
@@ -46,6 +58,10 @@
   },
   "100301": {
     "id": 100301,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 3,
     "quality": "Silver",
     "name": "Free Lunch",
@@ -62,6 +78,10 @@
   },
   "100401": {
     "id": 100401,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 4,
     "quality": "Silver",
     "name": "2-Cost Reinforcement",
@@ -77,6 +97,10 @@
   },
   "100402": {
     "id": 100402,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 4,
     "quality": "Silver",
     "name": "3-Cost Reinforcement",
@@ -92,6 +116,10 @@
   },
   "100403": {
     "id": 100403,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 4,
     "quality": "Silver",
     "name": "4-Cost Reinforcement",
@@ -107,6 +135,10 @@
   },
   "100501": {
     "id": 100501,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 5,
     "quality": "Silver",
     "name": "Deposit Returns",
@@ -122,6 +154,10 @@
   },
   "100601": {
     "id": 100601,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 6,
     "quality": "Silver",
     "name": "Final Payment",
@@ -138,6 +174,10 @@
   },
   "100701": {
     "id": 100701,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 7,
     "quality": "Silver",
     "name": "Scout Talent Pool",
@@ -151,6 +191,10 @@
   },
   "100702": {
     "id": 100702,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 8,
     "quality": "Silver",
     "name": "Scout Talent Pool+",
@@ -167,6 +211,10 @@
   },
   "100901": {
     "id": 100901,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 9,
     "quality": "Silver",
     "name": "Victories After Victories",
@@ -183,6 +231,10 @@
   },
   "101001": {
     "id": 101001,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 10,
     "quality": "Silver",
     "name": "Hope of the Team",
@@ -200,6 +252,10 @@
   },
   "101101": {
     "id": 101101,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 11,
     "quality": "Silver",
     "name": "Gold Futures",
@@ -215,6 +271,10 @@
   },
   "101201": {
     "id": 101201,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 12,
     "quality": "Silver",
     "name": "Cashback",
@@ -231,6 +291,10 @@
   },
   "101301": {
     "id": 101301,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 13,
     "quality": "Silver",
     "name": "Economies of Scale",
@@ -248,6 +312,10 @@
   },
   "101401": {
     "id": 101401,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 14,
     "quality": "Silver",
     "name": "Arms Trade",
@@ -264,6 +332,10 @@
   },
   "101402": {
     "id": 101402,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 14,
     "quality": "Silver",
     "name": "Arms Trade+",
@@ -280,6 +352,10 @@
   },
   "101601": {
     "id": 101601,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 15,
     "quality": "Silver",
     "name": "Talent Motivation",
@@ -297,6 +373,10 @@
   },
   "101602": {
     "id": 101602,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 15,
     "quality": "Silver",
     "name": "Talent Motivation+",
@@ -314,6 +394,10 @@
   },
   "101701": {
     "id": 101701,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 1,
     "quality": "Silver",
     "name": "Growth Fund",
@@ -330,6 +414,10 @@
   },
   "101801": {
     "id": 101801,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 1,
     "quality": "Silver",
     "name": "Power Refresh",
@@ -345,6 +433,10 @@
   },
   "101901": {
     "id": 101901,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 1,
     "quality": "Silver",
     "name": "Hot-Desking",
@@ -362,6 +454,10 @@
   },
   "102001": {
     "id": 102001,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 3,
     "quality": "Silver",
     "name": "Bare Minimum",
@@ -378,6 +474,10 @@
   },
   "102101": {
     "id": 102101,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 4,
     "quality": "Silver",
     "name": "Personnel Changes",
@@ -393,6 +493,10 @@
   },
   "102201": {
     "id": 102201,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 4,
     "quality": "Silver",
     "name": "Market Intervention",
@@ -410,6 +514,10 @@
   },
   "102301": {
     "id": 102301,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 4,
     "quality": "Silver",
     "name": "Restore Vitality",
@@ -425,6 +533,10 @@
   },
   "102401": {
     "id": 102401,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 5,
     "quality": "Silver",
     "name": "Team Expansion",
@@ -442,6 +554,10 @@
   },
   "102501": {
     "id": 102501,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 6,
     "quality": "Silver",
     "name": "Weapon Support",
@@ -459,6 +575,10 @@
   },
   "102502": {
     "id": 102502,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 7,
     "quality": "Silver",
     "name": "Weapon Support+",
@@ -476,6 +596,10 @@
   },
   "102601": {
     "id": 102601,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 8,
     "quality": "Silver",
     "name": "Cracked Quartz: Silver",
@@ -494,6 +618,10 @@
   },
   "110101": {
     "id": 110101,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 9,
     "quality": "Silver",
     "name": "Lottery Purchase",
@@ -509,6 +637,10 @@
   },
   "110102": {
     "id": 110102,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 10,
     "quality": "Silver",
     "name": "Lottery Purchase+",
@@ -526,6 +658,10 @@
   },
   "130101": {
     "id": 130101,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 11,
     "quality": "Silver",
     "name": "IPC Armory Update: Silver",
@@ -542,6 +678,10 @@
   },
   "130201": {
     "id": 130201,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 12,
     "quality": "Silver",
     "name": "Promised Privileges",
@@ -558,6 +698,10 @@
   },
   "130301": {
     "id": 130301,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 13,
     "quality": "Silver",
     "name": "Ace Gambler: Silver",
@@ -572,6 +716,10 @@
   },
   "150101": {
     "id": 150101,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 14,
     "quality": "Silver",
     "name": "Team Strength: Silver",
@@ -588,6 +736,10 @@
   },
   "150201": {
     "id": 150201,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 1,
     "quality": "Silver",
     "name": "Fan Club",
@@ -605,6 +757,10 @@
   },
   "150301": {
     "id": 150301,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 1,
     "quality": "Silver",
     "name": "Positive Energy",
@@ -619,6 +775,10 @@
   },
   "200201": {
     "id": 200201,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 2,
     "quality": "Gold",
     "name": "Twin Primes",
@@ -638,6 +798,10 @@
   },
   "200301": {
     "id": 200301,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 3,
     "quality": "Gold",
     "name": "Gas Station",
@@ -654,6 +818,10 @@
   },
   "200401": {
     "id": 200401,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 4,
     "quality": "Gold",
     "name": "Value Investing: Gold",
@@ -669,6 +837,10 @@
   },
   "200501": {
     "id": 200501,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 5,
     "quality": "Gold",
     "name": "Guns Ready",
@@ -685,6 +857,10 @@
   },
   "200601": {
     "id": 200601,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 6,
     "quality": "Gold",
     "name": "Small Copy",
@@ -701,6 +877,10 @@
   },
   "200602": {
     "id": 200602,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 6,
     "quality": "Gold",
     "name": "Small Copy+",
@@ -717,6 +897,10 @@
   },
   "200701": {
     "id": 200701,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 7,
     "quality": "Gold",
     "name": "Delayed Returns",
@@ -735,6 +919,10 @@
   },
   "200801": {
     "id": 200801,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 8,
     "quality": "Gold",
     "name": "Market Vitality",
@@ -751,6 +939,10 @@
   },
   "200901": {
     "id": 200901,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 9,
     "quality": "Gold",
     "name": "Don't Underestimate Our Bond",
@@ -767,6 +959,10 @@
   },
   "201001": {
     "id": 201001,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 10,
     "quality": "Gold",
     "name": "Star Rating Suppression",
@@ -782,6 +978,10 @@
   },
   "201101": {
     "id": 201101,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 11,
     "quality": "Gold",
     "name": "Prismatic Futures",
@@ -797,6 +997,10 @@
   },
   "201201": {
     "id": 201201,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 12,
     "quality": "Gold",
     "name": "Procurement Specialist: Gold",
@@ -810,6 +1014,10 @@
   },
   "201301": {
     "id": 201301,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 13,
     "quality": "Gold",
     "name": "Longtermism",
@@ -826,6 +1034,10 @@
   },
   "201302": {
     "id": 201302,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 14,
     "quality": "Gold",
     "name": "Longtermism+",
@@ -842,6 +1054,9 @@
   },
   "201501": {
     "id": 201501,
+    "season": [
+      1
+    ],
     "category_id": 15,
     "quality": "Gold",
     "name": "Gold Panning",
@@ -860,6 +1075,10 @@
   },
   "201601": {
     "id": 201601,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 16,
     "quality": "Gold",
     "name": "Star Shifting",
@@ -877,6 +1096,10 @@
   },
   "201701": {
     "id": 201701,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 17,
     "quality": "Gold",
     "name": "Obstinate",
@@ -894,6 +1117,10 @@
   },
   "201801": {
     "id": 201801,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 17,
     "quality": "Gold",
     "name": "Fixed Investment",
@@ -910,6 +1137,10 @@
   },
   "201802": {
     "id": 201802,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 17,
     "quality": "Gold",
     "name": "Fixed Investment+",
@@ -926,6 +1157,10 @@
   },
   "201901": {
     "id": 201901,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 17,
     "quality": "Gold",
     "name": "Market Chaos",
@@ -942,6 +1177,9 @@
   },
   "210101": {
     "id": 210101,
+    "season": [
+      1
+    ],
     "category_id": 6,
     "quality": "Gold",
     "name": "Express Cohort Emblem",
@@ -958,6 +1196,9 @@
   },
   "210301": {
     "id": 210301,
+    "season": [
+      1
+    ],
     "category_id": 8,
     "quality": "Gold",
     "name": "Cosmic Scholar Emblem",
@@ -974,6 +1215,9 @@
   },
   "210501": {
     "id": 210501,
+    "season": [
+      1
+    ],
     "category_id": 10,
     "quality": "Gold",
     "name": "Belobog Emblem",
@@ -990,6 +1234,9 @@
   },
   "210601": {
     "id": 210601,
+    "season": [
+      1
+    ],
     "category_id": 11,
     "quality": "Gold",
     "name": "Galactic Voyager Emblem",
@@ -1006,6 +1253,9 @@
   },
   "210701": {
     "id": 210701,
+    "season": [
+      1
+    ],
     "category_id": 12,
     "quality": "Gold",
     "name": "Xianzhou Emblem",
@@ -1022,6 +1272,9 @@
   },
   "210801": {
     "id": 210801,
+    "season": [
+      1
+    ],
     "category_id": 13,
     "quality": "Gold",
     "name": "Wolf Hunt Emblem",
@@ -1038,6 +1291,9 @@
   },
   "211001": {
     "id": 211001,
+    "season": [
+      1
+    ],
     "category_id": 15,
     "quality": "Gold",
     "name": "Planet of Festivities Emblem",
@@ -1054,6 +1310,9 @@
   },
   "211101": {
     "id": 211101,
+    "season": [
+      1
+    ],
     "category_id": 16,
     "quality": "Gold",
     "name": "Day Demigod Emblem",
@@ -1070,6 +1329,9 @@
   },
   "211201": {
     "id": 211201,
+    "season": [
+      1
+    ],
     "category_id": 17,
     "quality": "Gold",
     "name": "Night Demigod Emblem",
@@ -1086,6 +1348,9 @@
   },
   "220101": {
     "id": 220101,
+    "season": [
+      1
+    ],
     "category_id": 6,
     "quality": "Gold",
     "name": "Follow-Up ATK Emblem",
@@ -1102,6 +1367,9 @@
   },
   "220201": {
     "id": 220201,
+    "season": [
+      1
+    ],
     "category_id": 7,
     "quality": "Gold",
     "name": "Break Emblem",
@@ -1118,6 +1386,9 @@
   },
   "220301": {
     "id": 220301,
+    "season": [
+      1
+    ],
     "category_id": 8,
     "quality": "Gold",
     "name": "AoE Emblem",
@@ -1134,6 +1405,9 @@
   },
   "220401": {
     "id": 220401,
+    "season": [
+      1
+    ],
     "category_id": 9,
     "quality": "Gold",
     "name": "Energy Emblem",
@@ -1150,6 +1424,9 @@
   },
   "220501": {
     "id": 220501,
+    "season": [
+      1
+    ],
     "category_id": 10,
     "quality": "Gold",
     "name": "Healing Emblem",
@@ -1166,6 +1443,9 @@
   },
   "220601": {
     "id": 220601,
+    "season": [
+      1
+    ],
     "category_id": 11,
     "quality": "Gold",
     "name": "Bloodflame Emblem",
@@ -1182,6 +1462,9 @@
   },
   "220701": {
     "id": 220701,
+    "season": [
+      1
+    ],
     "category_id": 12,
     "quality": "Gold",
     "name": "Debuff Emblem",
@@ -1198,6 +1481,9 @@
   },
   "220801": {
     "id": 220801,
+    "season": [
+      1
+    ],
     "category_id": 13,
     "quality": "Gold",
     "name": "DoT Emblem",
@@ -1214,6 +1500,9 @@
   },
   "220901": {
     "id": 220901,
+    "season": [
+      1
+    ],
     "category_id": 14,
     "quality": "Gold",
     "name": "Quantum Resonance Emblem",
@@ -1230,6 +1519,9 @@
   },
   "221001": {
     "id": 221001,
+    "season": [
+      1
+    ],
     "category_id": 15,
     "quality": "Gold",
     "name": "Shield Emblem",
@@ -1246,6 +1538,9 @@
   },
   "221101": {
     "id": 221101,
+    "season": [
+      1
+    ],
     "category_id": 16,
     "quality": "Gold",
     "name": "Skill Point Emblem",
@@ -1262,6 +1557,10 @@
   },
   "230101": {
     "id": 230101,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 17,
     "quality": "Gold",
     "name": "Lucky Star Blessing",
@@ -1277,6 +1576,10 @@
   },
   "230201": {
     "id": 230201,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 18,
     "quality": "Gold",
     "name": "Folding Knife Blessing",
@@ -1292,6 +1595,10 @@
   },
   "230301": {
     "id": 230301,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 19,
     "quality": "Gold",
     "name": "Peace Pistol Blessing",
@@ -1307,6 +1614,9 @@
   },
   "230401": {
     "id": 230401,
+    "season": [
+      1
+    ],
     "category_id": 20,
     "quality": "Gold",
     "name": "Flower of Life Blessing",
@@ -1322,6 +1632,9 @@
   },
   "230501": {
     "id": 230501,
+    "season": [
+      1
+    ],
     "category_id": 21,
     "quality": "Gold",
     "name": "Batch Produced Armor Blessing",
@@ -1337,6 +1650,10 @@
   },
   "300101": {
     "id": 300101,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 1,
     "quality": "Prismatic",
     "name": "Cut Costs & Increase Revenue",
@@ -1353,6 +1670,10 @@
   },
   "300201": {
     "id": 300201,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 2,
     "quality": "Prismatic",
     "name": "Business Spy",
@@ -1369,6 +1690,10 @@
   },
   "300401": {
     "id": 300401,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 3,
     "quality": "Prismatic",
     "name": "Probability Event",
@@ -1385,6 +1710,10 @@
   },
   "300501": {
     "id": 300501,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 4,
     "quality": "Prismatic",
     "name": "Help from Above",
@@ -1400,6 +1729,10 @@
   },
   "300601": {
     "id": 300601,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 5,
     "quality": "Prismatic",
     "name": "Passive Income",
@@ -1413,6 +1746,10 @@
   },
   "300701": {
     "id": 300701,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 6,
     "quality": "Prismatic",
     "name": "Just in Time",
@@ -1430,6 +1767,10 @@
   },
   "300801": {
     "id": 300801,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 1,
     "quality": "Prismatic",
     "name": "Interest Rate Increase",
@@ -1446,6 +1787,10 @@
   },
   "300901": {
     "id": 300901,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 2,
     "quality": "Prismatic",
     "name": "Buy-Out",
@@ -1462,6 +1807,10 @@
   },
   "301001": {
     "id": 301001,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 3,
     "quality": "Prismatic",
     "name": "Surplus Capital",
@@ -1478,6 +1827,10 @@
   },
   "301002": {
     "id": 301002,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 4,
     "quality": "Prismatic",
     "name": "Surplus Capital+",
@@ -1494,6 +1847,10 @@
   },
   "301101": {
     "id": 301101,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 5,
     "quality": "Prismatic",
     "name": "Climbing the Ranks",
@@ -1509,6 +1866,10 @@
   },
   "301201": {
     "id": 301201,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 6,
     "quality": "Prismatic",
     "name": "Prismatic Ore",
@@ -1524,6 +1885,10 @@
   },
   "301301": {
     "id": 301301,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 1,
     "quality": "Prismatic",
     "name": "Promotion Quota",
@@ -1538,6 +1903,10 @@
   },
   "301401": {
     "id": 301401,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 2,
     "quality": "Prismatic",
     "name": "IPC Curated",
@@ -1555,6 +1924,10 @@
   },
   "301601": {
     "id": 301601,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 2,
     "quality": "Prismatic",
     "name": "Goldgrubber",
@@ -1571,6 +1944,9 @@
   },
   "310101": {
     "id": 310101,
+    "season": [
+      1
+    ],
     "category_id": 6,
     "quality": "Prismatic",
     "name": "Express Cohort Emblem Set",
@@ -1589,6 +1965,9 @@
   },
   "310301": {
     "id": 310301,
+    "season": [
+      1
+    ],
     "category_id": 8,
     "quality": "Prismatic",
     "name": "Cosmic Scholar Emblem Set",
@@ -1607,6 +1986,9 @@
   },
   "310501": {
     "id": 310501,
+    "season": [
+      1
+    ],
     "category_id": 10,
     "quality": "Prismatic",
     "name": "Belobog Emblem Set",
@@ -1625,6 +2007,9 @@
   },
   "310601": {
     "id": 310601,
+    "season": [
+      1
+    ],
     "category_id": 11,
     "quality": "Prismatic",
     "name": "Galactic Voyager Emblem Set",
@@ -1643,6 +2028,9 @@
   },
   "310701": {
     "id": 310701,
+    "season": [
+      1
+    ],
     "category_id": 12,
     "quality": "Prismatic",
     "name": "Xianzhou Emblem Set",
@@ -1661,6 +2049,9 @@
   },
   "310801": {
     "id": 310801,
+    "season": [
+      1
+    ],
     "category_id": 13,
     "quality": "Prismatic",
     "name": "Wolf Hunt Emblem Set",
@@ -1679,6 +2070,9 @@
   },
   "311001": {
     "id": 311001,
+    "season": [
+      1
+    ],
     "category_id": 15,
     "quality": "Prismatic",
     "name": "Planet of Festivities Emblem Set",
@@ -1697,6 +2091,9 @@
   },
   "311101": {
     "id": 311101,
+    "season": [
+      1
+    ],
     "category_id": 16,
     "quality": "Prismatic",
     "name": "Day Demigod Emblem Set",
@@ -1715,6 +2112,9 @@
   },
   "311201": {
     "id": 311201,
+    "season": [
+      1
+    ],
     "category_id": 17,
     "quality": "Prismatic",
     "name": "Night Demigod Emblem Set",
@@ -1733,6 +2133,9 @@
   },
   "320101": {
     "id": 320101,
+    "season": [
+      1
+    ],
     "category_id": 6,
     "quality": "Prismatic",
     "name": "Follow-Up ATK Emblem Set",
@@ -1751,6 +2154,9 @@
   },
   "320201": {
     "id": 320201,
+    "season": [
+      1
+    ],
     "category_id": 7,
     "quality": "Prismatic",
     "name": "Break Emblem Set",
@@ -1769,6 +2175,9 @@
   },
   "320301": {
     "id": 320301,
+    "season": [
+      1
+    ],
     "category_id": 8,
     "quality": "Prismatic",
     "name": "AoE Emblem Set",
@@ -1787,6 +2196,9 @@
   },
   "320401": {
     "id": 320401,
+    "season": [
+      1
+    ],
     "category_id": 9,
     "quality": "Prismatic",
     "name": "Energy Emblem Set",
@@ -1805,6 +2217,9 @@
   },
   "320501": {
     "id": 320501,
+    "season": [
+      1
+    ],
     "category_id": 10,
     "quality": "Prismatic",
     "name": "Healing Emblem Set",
@@ -1823,6 +2238,9 @@
   },
   "320601": {
     "id": 320601,
+    "season": [
+      1
+    ],
     "category_id": 11,
     "quality": "Prismatic",
     "name": "Bloodflame Emblem Set",
@@ -1841,6 +2259,9 @@
   },
   "320701": {
     "id": 320701,
+    "season": [
+      1
+    ],
     "category_id": 12,
     "quality": "Prismatic",
     "name": "Debuff Emblem Set",
@@ -1859,6 +2280,9 @@
   },
   "320801": {
     "id": 320801,
+    "season": [
+      1
+    ],
     "category_id": 13,
     "quality": "Prismatic",
     "name": "DoT Emblem Set",
@@ -1877,6 +2301,9 @@
   },
   "320901": {
     "id": 320901,
+    "season": [
+      1
+    ],
     "category_id": 14,
     "quality": "Prismatic",
     "name": "Quantum Resonance Emblem Set",
@@ -1895,6 +2322,9 @@
   },
   "321001": {
     "id": 321001,
+    "season": [
+      1
+    ],
     "category_id": 15,
     "quality": "Prismatic",
     "name": "Shield Emblem Set",
@@ -1913,6 +2343,9 @@
   },
   "321101": {
     "id": 321101,
+    "season": [
+      1
+    ],
     "category_id": 16,
     "quality": "Prismatic",
     "name": "Skill Point Emblem Set",
@@ -1931,6 +2364,10 @@
   },
   "330101": {
     "id": 330101,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 4,
     "quality": "Prismatic",
     "name": "Superior Firepower Theory",
@@ -1948,6 +2385,10 @@
   },
   "330201": {
     "id": 330201,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 5,
     "quality": "Prismatic",
     "name": "Wealth Is Power",
@@ -1965,6 +2406,10 @@
   },
   "330301": {
     "id": 330301,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 6,
     "quality": "Prismatic",
     "name": "Copy",
@@ -1981,6 +2426,10 @@
   },
   "330401": {
     "id": 330401,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 1,
     "quality": "Prismatic",
     "name": "Customization Service",
@@ -1994,6 +2443,10 @@
   },
   "330501": {
     "id": 330501,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 2,
     "quality": "Prismatic",
     "name": "Military Supply Chain",
@@ -2012,6 +2465,10 @@
   },
   "330601": {
     "id": 330601,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 3,
     "quality": "Prismatic",
     "name": "IPC Armory Update: Prismatic",
@@ -2028,6 +2485,10 @@
   },
   "330701": {
     "id": 330701,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 3,
     "quality": "Prismatic",
     "name": "Pistol Enthusiast",
@@ -2046,6 +2507,10 @@
   },
   "350101": {
     "id": 350101,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 4,
     "quality": "Prismatic",
     "name": "Lucky One",
@@ -2061,6 +2526,10 @@
   },
   "350301": {
     "id": 350301,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 6,
     "quality": "Prismatic",
     "name": "Faster-Than-Light Promotion",
@@ -2077,6 +2546,10 @@
   },
   "350601": {
     "id": 350601,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 4,
     "quality": "Prismatic",
     "name": "Peppy Has Arrived",
@@ -2092,6 +2565,10 @@
   },
   "101501": {
     "id": 101501,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 15,
     "quality": "Silver",
     "name": "Breed War With War",
@@ -2108,6 +2585,10 @@
   },
   "102701": {
     "id": 102701,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 8,
     "quality": "Silver",
     "name": "Full Promotion",
@@ -2123,6 +2604,9 @@
   },
   "102801": {
     "id": 102801,
+    "season": [
+      1
+    ],
     "category_id": 8,
     "quality": "Silver",
     "name": "Personnel Restructuring",
@@ -2140,6 +2624,10 @@
   },
   "102901": {
     "id": 102901,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 8,
     "quality": "Silver",
     "name": "Combine Like Terms",
@@ -2156,6 +2644,10 @@
   },
   "103001": {
     "id": 103001,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 8,
     "quality": "Silver",
     "name": "Cleared With No DMG Taken",
@@ -2172,6 +2664,10 @@
   },
   "103101": {
     "id": 103101,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 8,
     "quality": "Silver",
     "name": "Recruitment Funds",
@@ -2188,6 +2684,10 @@
   },
   "103102": {
     "id": 103102,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 8,
     "quality": "Silver",
     "name": "Recruitment Funds+",
@@ -2204,6 +2704,10 @@
   },
   "103201": {
     "id": 103201,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 8,
     "quality": "Silver",
     "name": "Hype Squad",
@@ -2219,6 +2723,10 @@
   },
   "103202": {
     "id": 103202,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 8,
     "quality": "Silver",
     "name": "Hype Squad+",
@@ -2235,6 +2743,10 @@
   },
   "103301": {
     "id": 103301,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 8,
     "quality": "Silver",
     "name": "Health Recharge",
@@ -2251,6 +2763,10 @@
   },
   "103401": {
     "id": 103401,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 8,
     "quality": "Silver",
     "name": "Peppy's Stroll",
@@ -2267,6 +2783,10 @@
   },
   "103402": {
     "id": 103402,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 8,
     "quality": "Silver",
     "name": "Peppy's Stroll+",
@@ -2284,6 +2804,10 @@
   },
   "103501": {
     "id": 103501,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 8,
     "quality": "Silver",
     "name": "Fortune Puppy",
@@ -2297,6 +2821,10 @@
   },
   "130401": {
     "id": 130401,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 13,
     "quality": "Silver",
     "name": "Diamond Dealer",
@@ -2311,6 +2839,10 @@
   },
   "130501": {
     "id": 130501,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 13,
     "quality": "Silver",
     "name": "Insurance",
@@ -2328,6 +2860,10 @@
   },
   "130601": {
     "id": 130601,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 13,
     "quality": "Silver",
     "name": "Free Market",
@@ -2343,6 +2879,10 @@
   },
   "130701": {
     "id": 130701,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 13,
     "quality": "Silver",
     "name": "Pain for Gains",
@@ -2361,6 +2901,10 @@
   },
   "150501": {
     "id": 150501,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 1,
     "quality": "Silver",
     "name": "Perfect Start",
@@ -2379,6 +2923,9 @@
   },
   "150601": {
     "id": 150601,
+    "season": [
+      1
+    ],
     "category_id": 1,
     "quality": "Silver",
     "name": "Staff of the Month",
@@ -2393,6 +2940,10 @@
   },
   "150701": {
     "id": 150701,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 1,
     "quality": "Silver",
     "name": "Grassroots Contribution",
@@ -2410,6 +2961,10 @@
   },
   "150801": {
     "id": 150801,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 1,
     "quality": "Silver",
     "name": "Role Model: Silver",
@@ -2424,6 +2979,10 @@
   },
   "150901": {
     "id": 150901,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 1,
     "quality": "Silver",
     "name": "Sucker Punch",
@@ -2439,6 +2998,10 @@
   },
   "151001": {
     "id": 151001,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 1,
     "quality": "Silver",
     "name": "Easy Mode",
@@ -2455,6 +3018,10 @@
   },
   "151101": {
     "id": 151101,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 1,
     "quality": "Silver",
     "name": "Difficulty Modifier",
@@ -2471,6 +3038,10 @@
   },
   "202001": {
     "id": 202001,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 17,
     "quality": "Gold",
     "name": "Bursting Ore: Gold",
@@ -2489,6 +3060,10 @@
   },
   "202101": {
     "id": 202101,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 17,
     "quality": "Gold",
     "name": "Massive Layoffs",
@@ -2504,6 +3079,10 @@
   },
   "202201": {
     "id": 202201,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 17,
     "quality": "Gold",
     "name": "4-Cost Promotion",
@@ -2519,6 +3098,9 @@
   },
   "202301": {
     "id": 202301,
+    "season": [
+      1
+    ],
     "category_id": 17,
     "quality": "Gold",
     "name": "Downsizing",
@@ -2534,6 +3116,10 @@
   },
   "202401": {
     "id": 202401,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 17,
     "quality": "Gold",
     "name": "Empty Stock",
@@ -2550,6 +3136,10 @@
   },
   "202501": {
     "id": 202501,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 17,
     "quality": "Gold",
     "name": "Hyperinflation",
@@ -2566,6 +3156,10 @@
   },
   "202601": {
     "id": 202601,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 17,
     "quality": "Gold",
     "name": "Talent Vacuum",
@@ -2582,6 +3176,10 @@
   },
   "202701": {
     "id": 202701,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 17,
     "quality": "Gold",
     "name": "Talent Pool",
@@ -2598,6 +3196,10 @@
   },
   "202801": {
     "id": 202801,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 17,
     "quality": "Gold",
     "name": "Surplus Value",
@@ -2614,6 +3216,10 @@
   },
   "202901": {
     "id": 202901,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 17,
     "quality": "Gold",
     "name": "Cost Control",
@@ -2632,6 +3238,10 @@
   },
   "203001": {
     "id": 203001,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 17,
     "quality": "Gold",
     "name": "Top <unbreak>500</unbreak>",
@@ -2649,6 +3259,10 @@
   },
   "203101": {
     "id": 203101,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 17,
     "quality": "Gold",
     "name": "Hiring Spree",
@@ -2666,6 +3280,10 @@
   },
   "203201": {
     "id": 203201,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 17,
     "quality": "Gold",
     "name": "Silver Investment",
@@ -2683,6 +3301,10 @@
   },
   "203301": {
     "id": 203301,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 17,
     "quality": "Gold",
     "name": "Expert Recruitment",
@@ -2699,6 +3321,10 @@
   },
   "230601": {
     "id": 230601,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 15,
     "quality": "Gold",
     "name": "IPC Armory Update: Gold",
@@ -2712,6 +3338,10 @@
   },
   "230701": {
     "id": 230701,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 16,
     "quality": "Gold",
     "name": "Recycling Program",
@@ -2729,6 +3359,10 @@
   },
   "230801": {
     "id": 230801,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 17,
     "quality": "Gold",
     "name": "Boiler Upgrade",
@@ -2745,6 +3379,10 @@
   },
   "230901": {
     "id": 230901,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 18,
     "quality": "Gold",
     "name": "Secret Codex",
@@ -2761,6 +3399,10 @@
   },
   "230902": {
     "id": 230902,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 18,
     "quality": "Gold",
     "name": "Secret Codex+",
@@ -2778,6 +3420,10 @@
   },
   "231001": {
     "id": 231001,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 19,
     "quality": "Gold",
     "name": "All-Out Arms",
@@ -2797,6 +3443,10 @@
   },
   "231101": {
     "id": 231101,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 20,
     "quality": "Gold",
     "name": "What a Diamond",
@@ -2811,6 +3461,10 @@
   },
   "250101": {
     "id": 250101,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 16,
     "quality": "Gold",
     "name": "Strength in Numbers",
@@ -2830,6 +3484,10 @@
   },
   "250201": {
     "id": 250201,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 16,
     "quality": "Gold",
     "name": "Supply Chain Creation: Gold",
@@ -2846,6 +3504,9 @@
   },
   "250301": {
     "id": 250301,
+    "season": [
+      1
+    ],
     "category_id": 16,
     "quality": "Gold",
     "name": "Liquidation",
@@ -2862,6 +3523,10 @@
   },
   "250401": {
     "id": 250401,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 16,
     "quality": "Gold",
     "name": "Lone Wolf",
@@ -2878,6 +3543,10 @@
   },
   "250501": {
     "id": 250501,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 16,
     "quality": "Gold",
     "name": "Middle Class",
@@ -2895,6 +3564,10 @@
   },
   "250601": {
     "id": 250601,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 16,
     "quality": "Gold",
     "name": "Early Push",
@@ -2914,6 +3587,10 @@
   },
   "250701": {
     "id": 250701,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 16,
     "quality": "Gold",
     "name": "Triple Threes",
@@ -2931,6 +3608,10 @@
   },
   "250801": {
     "id": 250801,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 16,
     "quality": "Gold",
     "name": "Trauma Team",
@@ -2947,6 +3628,10 @@
   },
   "250901": {
     "id": 250901,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 16,
     "quality": "Gold",
     "name": "Tongue Twister",
@@ -2965,6 +3650,9 @@
   },
   "251001": {
     "id": 251001,
+    "season": [
+      1
+    ],
     "category_id": 16,
     "quality": "Gold",
     "name": "Storm Rider",
@@ -2983,6 +3671,9 @@
   },
   "251101": {
     "id": 251101,
+    "season": [
+      1
+    ],
     "category_id": 16,
     "quality": "Gold",
     "name": "Beyond Lucky",
@@ -2998,6 +3689,10 @@
   },
   "251201": {
     "id": 251201,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 16,
     "quality": "Gold",
     "name": "Role Model: Gold",
@@ -3013,6 +3708,10 @@
   },
   "251301": {
     "id": 251301,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 16,
     "quality": "Gold",
     "name": "OOTD: Gold",
@@ -3030,6 +3729,10 @@
   },
   "251401": {
     "id": 251401,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 16,
     "quality": "Gold",
     "name": "Hit Where It Hurts: Gold",
@@ -3049,6 +3752,10 @@
   },
   "251501": {
     "id": 251501,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 16,
     "quality": "Gold",
     "name": "Team Power: Gold",
@@ -3063,6 +3770,10 @@
   },
   "251601": {
     "id": 251601,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 16,
     "quality": "Gold",
     "name": "Diamonds Are Eternal",
@@ -3077,6 +3788,10 @@
   },
   "202402": {
     "id": 202402,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 17,
     "quality": "Gold",
     "name": "Empty Stock+",
@@ -3094,6 +3809,10 @@
   },
   "301202": {
     "id": 301202,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 6,
     "quality": "Prismatic",
     "name": "Prismatic Ore+",
@@ -3110,6 +3829,10 @@
   },
   "301501": {
     "id": 301501,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 2,
     "quality": "Prismatic",
     "name": "Bursting Ore: Prismatic",
@@ -3128,6 +3851,10 @@
   },
   "301701": {
     "id": 301701,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 2,
     "quality": "Prismatic",
     "name": "Efficient Decision",
@@ -3145,6 +3872,10 @@
   },
   "301801": {
     "id": 301801,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 2,
     "quality": "Prismatic",
     "name": "Struggle Protocol",
@@ -3161,6 +3892,10 @@
   },
   "301901": {
     "id": 301901,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 2,
     "quality": "Prismatic",
     "name": "Temp Contract",
@@ -3176,6 +3911,10 @@
   },
   "302001": {
     "id": 302001,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 2,
     "quality": "Prismatic",
     "name": "Armed Entry",
@@ -3192,6 +3931,10 @@
   },
   "302101": {
     "id": 302101,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 2,
     "quality": "Prismatic",
     "name": "Gold Miner",
@@ -3209,6 +3952,10 @@
   },
   "302201": {
     "id": 302201,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 2,
     "quality": "Prismatic",
     "name": "Gold Investment",
@@ -3226,6 +3973,10 @@
   },
   "302301": {
     "id": 302301,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 2,
     "quality": "Prismatic",
     "name": "Resolution: Planet of Entertainment",
@@ -3243,6 +3994,10 @@
   },
   "302401": {
     "id": 302401,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 2,
     "quality": "Prismatic",
     "name": "The Great Conquest",
@@ -3259,6 +4014,10 @@
   },
   "302501": {
     "id": 302501,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 2,
     "quality": "Prismatic",
     "name": "Peppy & Peppi",
@@ -3273,6 +4032,10 @@
   },
   "302601": {
     "id": 302601,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 2,
     "quality": "Prismatic",
     "name": "Value Investing: Prismatic",
@@ -3288,6 +4051,10 @@
   },
   "302701": {
     "id": 302701,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 2,
     "quality": "Prismatic",
     "name": "Holiday Giftbox",
@@ -3303,6 +4070,10 @@
   },
   "302801": {
     "id": 302801,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 2,
     "quality": "Prismatic",
     "name": "Ace in the Hole",
@@ -3320,6 +4091,10 @@
   },
   "302901": {
     "id": 302901,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 2,
     "quality": "Prismatic",
     "name": "Scale Management",
@@ -3337,6 +4112,10 @@
   },
   "303001": {
     "id": 303001,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 2,
     "quality": "Prismatic",
     "name": "Interastral Peace Insurance",
@@ -3352,6 +4131,10 @@
   },
   "350401": {
     "id": 350401,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 2,
     "quality": "Prismatic",
     "name": "Tactical Eyepiece",
@@ -3369,6 +4152,10 @@
   },
   "350501": {
     "id": 350501,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 2,
     "quality": "Prismatic",
     "name": "Role Model: Prismatic",
@@ -3384,6 +4171,10 @@
   },
   "350701": {
     "id": 350701,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 2,
     "quality": "Prismatic",
     "name": "Volley of Arrows",
@@ -3402,6 +4193,10 @@
   },
   "350801": {
     "id": 350801,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 2,
     "quality": "Prismatic",
     "name": "Logistics Overdrive",
@@ -3418,6 +4213,10 @@
   },
   "350901": {
     "id": 350901,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 2,
     "quality": "Prismatic",
     "name": "In Threes and Fives",
@@ -3437,6 +4236,9 @@
   },
   "351001": {
     "id": 351001,
+    "season": [
+      1
+    ],
     "category_id": 2,
     "quality": "Prismatic",
     "name": "Basic Provision",
@@ -3451,6 +4253,10 @@
   },
   "351101": {
     "id": 351101,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 2,
     "quality": "Prismatic",
     "name": "Faster, Luckier",
@@ -3470,6 +4276,9 @@
   },
   "351201": {
     "id": 351201,
+    "season": [
+      1
+    ],
     "category_id": 2,
     "quality": "Prismatic",
     "name": "Bloody Ascent",
@@ -3486,6 +4295,10 @@
   },
   "350403": {
     "id": 350403,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 2,
     "quality": "Prismatic",
     "name": "Tactical Eyepiece++",
@@ -3503,6 +4316,10 @@
   },
   "351301": {
     "id": 351301,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 2,
     "quality": "Prismatic",
     "name": "Supply Chain: Prismatic",
@@ -3519,6 +4336,10 @@
   },
   "351401": {
     "id": 351401,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 2,
     "quality": "Prismatic",
     "name": "Savage Growth",
@@ -3537,6 +4358,9 @@
   },
   "351501": {
     "id": 351501,
+    "season": [
+      1
+    ],
     "category_id": 2,
     "quality": "Prismatic",
     "name": "The Conservatives",
@@ -3552,6 +4376,10 @@
   },
   "351601": {
     "id": 351601,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 2,
     "quality": "Prismatic",
     "name": "Integrated Combat",
@@ -3569,6 +4397,10 @@
   },
   "351701": {
     "id": 351701,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 2,
     "quality": "Prismatic",
     "name": "Lucky Dodge EX",
@@ -3587,6 +4419,10 @@
   },
   "351801": {
     "id": 351801,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 2,
     "quality": "Prismatic",
     "name": "Power of Bonds",
@@ -3601,6 +4437,10 @@
   },
   "330801": {
     "id": 330801,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 2,
     "quality": "Prismatic",
     "name": "Diversified Team",
@@ -3618,6 +4458,10 @@
   },
   "330901": {
     "id": 330901,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 2,
     "quality": "Prismatic",
     "name": "Lifelong Learning",
@@ -3631,6 +4475,10 @@
   },
   "331001": {
     "id": 331001,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 2,
     "quality": "Prismatic",
     "name": "Peppy's Cameo",
@@ -3647,6 +4495,9 @@
   },
   "331101": {
     "id": 331101,
+    "season": [
+      1
+    ],
     "category_id": 2,
     "quality": "Prismatic",
     "name": "Loadout A",
@@ -3662,6 +4513,9 @@
   },
   "331201": {
     "id": 331201,
+    "season": [
+      1
+    ],
     "category_id": 2,
     "quality": "Prismatic",
     "name": "Loadout B",
@@ -3677,6 +4531,10 @@
   },
   "331301": {
     "id": 331301,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 2,
     "quality": "Prismatic",
     "name": "Onboarding Package",
@@ -3694,6 +4552,10 @@
   },
   "331401": {
     "id": 331401,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 2,
     "quality": "Prismatic",
     "name": "Exclusive Endorsement",
@@ -3709,6 +4571,10 @@
   },
   "200101": {
     "id": 200101,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 2,
     "quality": "Gold",
     "name": "Regular Benefits",
@@ -3725,6 +4591,10 @@
   },
   "230702": {
     "id": 230702,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 16,
     "quality": "Gold",
     "name": "Recycling Program+",
@@ -3743,6 +4613,10 @@
   },
   "101102": {
     "id": 101102,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 11,
     "quality": "Silver",
     "name": "Gold Futures+",
@@ -3758,6 +4632,10 @@
   },
   "101202": {
     "id": 101202,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 12,
     "quality": "Silver",
     "name": "Rebate+",
@@ -3775,6 +4653,10 @@
   },
   "200502": {
     "id": 200502,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 5,
     "quality": "Gold",
     "name": "Guns Ready+",
@@ -3791,6 +4673,10 @@
   },
   "201102": {
     "id": 201102,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 11,
     "quality": "Gold",
     "name": "Prismatic Futures+",
@@ -3806,6 +4692,10 @@
   },
   "203302": {
     "id": 203302,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 17,
     "quality": "Gold",
     "name": "Expert Recruitment+",
@@ -3822,6 +4712,10 @@
   },
   "350402": {
     "id": 350402,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 2,
     "quality": "Prismatic",
     "name": "Tactical Eyepiece+",
@@ -3839,6 +4733,10 @@
   },
   "303101": {
     "id": 303101,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 12,
     "quality": "Prismatic",
     "name": "Procurement Specialist: Prismatic",
@@ -3852,6 +4750,10 @@
   },
   "231201": {
     "id": 231201,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 2,
     "quality": "Gold",
     "name": "Shining Red Gem",
@@ -3866,6 +4768,10 @@
   },
   "231301": {
     "id": 231301,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 2,
     "quality": "Gold",
     "name": "Shining Blue Gem",
@@ -3880,6 +4786,10 @@
   },
   "130801": {
     "id": 130801,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 2,
     "quality": "Silver",
     "name": "Precision Disassembly: Silver",
@@ -3894,6 +4804,10 @@
   },
   "231401": {
     "id": 231401,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 2,
     "quality": "Gold",
     "name": "Precision Disassembly: Gold",
@@ -3909,6 +4823,10 @@
   },
   "331501": {
     "id": 331501,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 2,
     "quality": "Prismatic",
     "name": "Precision Disassembly: Prismatic",
@@ -3923,6 +4841,10 @@
   },
   "303201": {
     "id": 303201,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 2,
     "quality": "Prismatic",
     "name": "Owlbert, Emissary of Gold",
@@ -3937,6 +4859,9 @@
   },
   "303301": {
     "id": 303301,
+    "season": [
+      1
+    ],
     "category_id": 2,
     "quality": "Prismatic",
     "name": "Owlbert, Emissary of Emblems",
@@ -3951,6 +4876,10 @@
   },
   "130901": {
     "id": 130901,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 2,
     "quality": "Silver",
     "name": "Good Fortune Token: Silver",
@@ -3968,6 +4897,10 @@
   },
   "231501": {
     "id": 231501,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 2,
     "quality": "Gold",
     "name": "Good Fortune Token: Gold",
@@ -3982,6 +4915,10 @@
   },
   "331601": {
     "id": 331601,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 2,
     "quality": "Prismatic",
     "name": "Good Fortune Token: Prismatic",
@@ -3999,6 +4936,10 @@
   },
   "253101": {
     "id": 253101,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 2,
     "quality": "Gold",
     "name": "Eidolon Ascension",
@@ -4012,6 +4953,10 @@
   },
   "131001": {
     "id": 131001,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 2,
     "quality": "Silver",
     "name": "I Want It ALL: Silver",
@@ -4029,6 +4974,9 @@
   },
   "131101": {
     "id": 131101,
+    "season": [
+      1
+    ],
     "category_id": 2,
     "quality": "Silver",
     "name": "Diamonds Always Shine",
@@ -4042,6 +4990,10 @@
   },
   "151201": {
     "id": 151201,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 2,
     "quality": "Silver",
     "name": "Lucky Spray",
@@ -4058,6 +5010,10 @@
   },
   "203501": {
     "id": 203501,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 2,
     "quality": "Gold",
     "name": "I Want It ALL: Gold",
@@ -4074,6 +5030,10 @@
   },
   "231601": {
     "id": 231601,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 2,
     "quality": "Gold",
     "name": "Fortune's Favor",
@@ -4091,6 +5051,10 @@
   },
   "253301": {
     "id": 253301,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 2,
     "quality": "Gold",
     "name": "Liquidate",
@@ -4108,6 +5072,9 @@
   },
   "303401": {
     "id": 303401,
+    "season": [
+      1
+    ],
     "category_id": 2,
     "quality": "Prismatic",
     "name": "Idol Economy",
@@ -4123,6 +5090,10 @@
   },
   "331701": {
     "id": 331701,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 2,
     "quality": "Prismatic",
     "name": "I Want It ALL: Prismatic",
@@ -4139,6 +5110,10 @@
   },
   "331801": {
     "id": 331801,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 2,
     "quality": "Prismatic",
     "name": "Complete Disassembly",
@@ -4160,6 +5135,9 @@
   },
   "331901": {
     "id": 331901,
+    "season": [
+      1
+    ],
     "category_id": 2,
     "quality": "Prismatic",
     "name": "Perfect Evolution",
@@ -4173,6 +5151,10 @@
   },
   "332001": {
     "id": 332001,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 2,
     "quality": "Prismatic",
     "name": "Rise Above All",
@@ -4189,6 +5171,9 @@
   },
   "332101": {
     "id": 332101,
+    "season": [
+      1
+    ],
     "category_id": 2,
     "quality": "Prismatic",
     "name": "Dominating Stats",
@@ -4203,6 +5188,9 @@
   },
   "332201": {
     "id": 332201,
+    "season": [
+      1
+    ],
     "category_id": 2,
     "quality": "Prismatic",
     "name": "Endless Cycles",
@@ -4218,6 +5206,10 @@
   },
   "332301": {
     "id": 332301,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 2,
     "quality": "Prismatic",
     "name": "Fusion Summon",
@@ -4233,6 +5225,10 @@
   },
   "351901": {
     "id": 351901,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 2,
     "quality": "Prismatic",
     "name": "Precise Demolition",
@@ -4248,6 +5244,9 @@
   },
   "260101": {
     "id": 260101,
+    "season": [
+      1
+    ],
     "category_id": 2,
     "quality": "Gold",
     "name": "Taking It Easy I",
@@ -4264,6 +5263,9 @@
   },
   "260201": {
     "id": 260201,
+    "season": [
+      1
+    ],
     "category_id": 3,
     "quality": "Gold",
     "name": "Taking It Easy II",
@@ -4279,6 +5281,9 @@
   },
   "360101": {
     "id": 360101,
+    "season": [
+      1
+    ],
     "category_id": 4,
     "quality": "Prismatic",
     "name": "Taking It Easy III",
@@ -4293,6 +5298,9 @@
   },
   "260301": {
     "id": 260301,
+    "season": [
+      1
+    ],
     "category_id": 6,
     "quality": "Gold",
     "name": "Advisor Gallagher",
@@ -4306,6 +5314,9 @@
   },
   "260401": {
     "id": 260401,
+    "season": [
+      1
+    ],
     "category_id": 7,
     "quality": "Gold",
     "name": "Call an Expert: Gold",
@@ -4324,6 +5335,9 @@
   },
   "360201": {
     "id": 360201,
+    "season": [
+      1
+    ],
     "category_id": 8,
     "quality": "Prismatic",
     "name": "Call an Expert: Prismatic",
@@ -4339,6 +5353,9 @@
   },
   "360301": {
     "id": 360301,
+    "season": [
+      1
+    ],
     "category_id": 9,
     "quality": "Prismatic",
     "name": "Celestial Jade Expert: Qingque",
@@ -4355,6 +5372,9 @@
   },
   "360401": {
     "id": 360401,
+    "season": [
+      1
+    ],
     "category_id": 10,
     "quality": "Prismatic",
     "name": "Trading Expert: Tingyun",
@@ -4369,6 +5389,9 @@
   },
   "360501": {
     "id": 360501,
+    "season": [
+      1
+    ],
     "category_id": 11,
     "quality": "Prismatic",
     "name": "Expert Drinksmith: Gallagher",
@@ -4383,6 +5406,9 @@
   },
   "260501": {
     "id": 260501,
+    "season": [
+      1
+    ],
     "category_id": 5,
     "quality": "Gold",
     "name": "Advisor Tingyun",
@@ -4396,6 +5422,10 @@
   },
   "103701": {
     "id": 103701,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 1,
     "quality": "Silver",
     "name": "The Joy of Growth",
@@ -4413,6 +5443,10 @@
   },
   "103802": {
     "id": 103802,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 1,
     "quality": "Silver",
     "name": "Diode",
@@ -4429,6 +5463,10 @@
   },
   "103901": {
     "id": 103901,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 1,
     "quality": "Silver",
     "name": "Complimentary Upgrade",
@@ -4447,6 +5485,10 @@
   },
   "131201": {
     "id": 131201,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 2,
     "quality": "Silver",
     "name": "Harmless Trash",
@@ -4463,6 +5505,10 @@
   },
   "151301": {
     "id": 151301,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 2,
     "quality": "Silver",
     "name": "\"Get Out of Battle Free\" Card",
@@ -4479,6 +5525,9 @@
   },
   "211301": {
     "id": 211301,
+    "season": [
+      1
+    ],
     "category_id": 17,
     "quality": "Gold",
     "name": "Aha is Amused",
@@ -4499,6 +5548,10 @@
   },
   "203601": {
     "id": 203601,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 2,
     "quality": "Gold",
     "name": "Talents From Across The Stars",
@@ -4514,6 +5567,9 @@
   },
   "203701": {
     "id": 203701,
+    "season": [
+      1
+    ],
     "category_id": 2,
     "quality": "Gold",
     "name": "Elation Emblem",
@@ -4534,6 +5590,10 @@
   },
   "231701": {
     "id": 231701,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 2,
     "quality": "Gold",
     "name": "Golden Trash",
@@ -4549,6 +5609,10 @@
   },
   "260601": {
     "id": 260601,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 5,
     "quality": "Gold",
     "name": "Regression",
@@ -4566,6 +5630,9 @@
   },
   "260701": {
     "id": 260701,
+    "season": [
+      1
+    ],
     "category_id": 5,
     "quality": "Gold",
     "name": "A Fool's Prank",
@@ -4585,10 +5652,14 @@
   },
   "352101": {
     "id": 352101,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 2,
     "quality": "Prismatic",
     "name": "Complete Chaos",
-    "desc": "When entering a new node, the <unbreak>6</unbreak> character(s) in the leftmost position(s) of the preparation area will be replaced with random character(s) of the same cost. Immediately obtain <unbreak>5</unbreak> free reset(s) and <unbreak>10</unbreak> Gold Coins.",
+    "desc": "When entering a new node, the <unbreak>6</unbreak> character(s) in the leftmost position(s) of the preparation area will be replaced with random character(s) of the same cost. Immediately obtain <unbreak>5</unbreak> free refresh(es) and <unbreak>10</unbreak> Gold Coins.",
     "icon_path": "SpriteOutput/GridFight/AugmentBig/352101.png",
     "param_list": [
       6,
@@ -4602,6 +5673,9 @@
   },
   "352201": {
     "id": 352201,
+    "season": [
+      1
+    ],
     "category_id": 2,
     "quality": "Gold",
     "name": "Companion in White",
@@ -4619,6 +5693,9 @@
   },
   "352301": {
     "id": 352301,
+    "season": [
+      1
+    ],
     "category_id": 2,
     "quality": "Gold",
     "name": "Twin Dragons",
@@ -4634,6 +5711,9 @@
   },
   "352401": {
     "id": 352401,
+    "season": [
+      1
+    ],
     "category_id": 2,
     "quality": "Prismatic",
     "name": "Identity Theft",
@@ -4650,6 +5730,9 @@
   },
   "253401": {
     "id": 253401,
+    "season": [
+      1
+    ],
     "category_id": 2,
     "quality": "Gold",
     "name": "Hacker Expert: Silver Wolf",
@@ -4668,6 +5751,9 @@
   },
   "253501": {
     "id": 253501,
+    "season": [
+      1
+    ],
     "category_id": 2,
     "quality": "Gold",
     "name": "Infiltration Expert: Moze",
@@ -4686,6 +5772,9 @@
   },
   "253601": {
     "id": 253601,
+    "season": [
+      1
+    ],
     "category_id": 2,
     "quality": "Gold",
     "name": "Lost Traveler",
@@ -4703,6 +5792,10 @@
   },
   "303501": {
     "id": 303501,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 2,
     "quality": "Prismatic",
     "name": "Weapon Wholesaler",
@@ -4719,6 +5812,10 @@
   },
   "303601": {
     "id": 303601,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 2,
     "quality": "Prismatic",
     "name": "Visionary",
@@ -4735,6 +5832,10 @@
   },
   "303701": {
     "id": 303701,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 2,
     "quality": "Prismatic",
     "name": "Extraction Shooter",
@@ -4750,6 +5851,10 @@
   },
   "303801": {
     "id": 303801,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 2,
     "quality": "Prismatic",
     "name": "Inequivalent Exchange",
@@ -4765,6 +5870,10 @@
   },
   "303901": {
     "id": 303901,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 2,
     "quality": "Prismatic",
     "name": "Focus on the Present",
@@ -4782,6 +5891,10 @@
   },
   "332401": {
     "id": 332401,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 2,
     "quality": "Prismatic",
     "name": "Owlbert, Emissary of Environmental Preservation",
@@ -4795,6 +5908,9 @@
   },
   "103601": {
     "id": 103601,
+    "season": [
+      1
+    ],
     "category_id": 1,
     "quality": "Silver",
     "name": "Experience Is Wealth",
@@ -4810,6 +5926,9 @@
   },
   "352501": {
     "id": 352501,
+    "season": [
+      1
+    ],
     "category_id": 2,
     "quality": "Prismatic",
     "name": "I am Luocha!",
@@ -4829,10 +5948,14 @@
   },
   "352102": {
     "id": 352102,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 2,
     "quality": "Prismatic",
     "name": "Complete Chaos +",
-    "desc": "When entering a new node, the <unbreak>6</unbreak> character(s) in the leftmost position(s) of the preparation area will be replaced with random character(s) of the same cost. Immediately obtain <unbreak>7</unbreak> free reset(s) and <unbreak>14</unbreak> Gold Coins.",
+    "desc": "When entering a new node, the <unbreak>6</unbreak> character(s) in the leftmost position(s) of the preparation area will be replaced with random character(s) of the same cost. Immediately obtain <unbreak>7</unbreak> free refresh(es) and <unbreak>14</unbreak> Gold Coins.",
     "icon_path": "SpriteOutput/GridFight/AugmentBig/352101.png",
     "param_list": [
       6,
@@ -4846,6 +5969,9 @@
   },
   "251801": {
     "id": 251801,
+    "season": [
+      1
+    ],
     "category_id": 16,
     "quality": "Gold",
     "name": "Pas de Deux",
@@ -4863,6 +5989,9 @@
   },
   "251901": {
     "id": 251901,
+    "season": [
+      1
+    ],
     "category_id": 16,
     "quality": "Gold",
     "name": "Doctoral Studies",
@@ -4877,6 +6006,9 @@
   },
   "252001": {
     "id": 252001,
+    "season": [
+      1
+    ],
     "category_id": 16,
     "quality": "Gold",
     "name": "Steel Aesthetics",
@@ -4892,6 +6024,9 @@
   },
   "252101": {
     "id": 252101,
+    "season": [
+      1
+    ],
     "category_id": 16,
     "quality": "Gold",
     "name": "On the Road",
@@ -4909,6 +6044,9 @@
   },
   "252201": {
     "id": 252201,
+    "season": [
+      1
+    ],
     "category_id": 16,
     "quality": "Gold",
     "name": "Gearhead",
@@ -4926,6 +6064,9 @@
   },
   "252301": {
     "id": 252301,
+    "season": [
+      1
+    ],
     "category_id": 16,
     "quality": "Gold",
     "name": "The Grand Dreamstage",
@@ -4943,6 +6084,9 @@
   },
   "252401": {
     "id": 252401,
+    "season": [
+      1
+    ],
     "category_id": 16,
     "quality": "Gold",
     "name": "Praise the Sun",
@@ -4958,6 +6102,9 @@
   },
   "252501": {
     "id": 252501,
+    "season": [
+      1
+    ],
     "category_id": 16,
     "quality": "Gold",
     "name": "Moonlight Chest",
@@ -4975,6 +6122,9 @@
   },
   "252601": {
     "id": 252601,
+    "season": [
+      1
+    ],
     "category_id": 16,
     "quality": "Gold",
     "name": "Borrowed Power",
@@ -4991,6 +6141,9 @@
   },
   "252701": {
     "id": 252701,
+    "season": [
+      1
+    ],
     "category_id": 16,
     "quality": "Gold",
     "name": "Supercharge Station",
@@ -5010,6 +6163,9 @@
   },
   "252801": {
     "id": 252801,
+    "season": [
+      1
+    ],
     "category_id": 16,
     "quality": "Gold",
     "name": "All Fired Up",
@@ -5027,6 +6183,9 @@
   },
   "252901": {
     "id": 252901,
+    "season": [
+      1
+    ],
     "category_id": 16,
     "quality": "Gold",
     "name": "Quantum Mechanics",
@@ -5045,6 +6204,9 @@
   },
   "203401": {
     "id": 203401,
+    "season": [
+      1
+    ],
     "category_id": 2,
     "quality": "Gold",
     "name": "Quid Pro Quo",
@@ -5063,6 +6225,9 @@
   },
   "253201": {
     "id": 253201,
+    "season": [
+      1
+    ],
     "category_id": 2,
     "quality": "Gold",
     "name": "Divine Aid",
@@ -5078,6 +6243,10 @@
   },
   "104001": {
     "id": 104001,
+    "season": [
+      1,
+      2
+    ],
     "category_id": 1,
     "quality": "Silver",
     "name": "Stars To Stars",
@@ -5095,6 +6264,9 @@
   },
   "203801": {
     "id": 203801,
+    "season": [
+      1
+    ],
     "category_id": 2,
     "quality": "Gold",
     "name": "Asta's Hellhound!",
@@ -5110,6 +6282,9 @@
   },
   "203901": {
     "id": 203901,
+    "season": [
+      1
+    ],
     "category_id": 2,
     "quality": "Gold",
     "name": "Mystery of Furbosin Village",
@@ -5121,6 +6296,9 @@
   },
   "204001": {
     "id": 204001,
+    "season": [
+      1
+    ],
     "category_id": 2,
     "quality": "Gold",
     "name": "Resignation Furbo-cedures",
@@ -5140,6 +6318,9 @@
   },
   "204101": {
     "id": 204101,
+    "season": [
+      1
+    ],
     "category_id": 2,
     "quality": "Gold",
     "name": "Hands Furb-off the Keyboard!",
@@ -5158,6 +6339,9 @@
   },
   "211401": {
     "id": 211401,
+    "season": [
+      1
+    ],
     "category_id": 2,
     "quality": "Gold",
     "name": "Holy Grail of Destiny Emblem",
@@ -5172,6 +6356,9 @@
   },
   "253701": {
     "id": 253701,
+    "season": [
+      1
+    ],
     "category_id": 2,
     "quality": "Gold",
     "name": "On the Journey",
@@ -5187,6 +6374,9 @@
   },
   "253801": {
     "id": 253801,
+    "season": [
+      1
+    ],
     "category_id": 2,
     "quality": "Gold",
     "name": "Blazing Prairie",
@@ -5202,6 +6392,9 @@
   },
   "260801": {
     "id": 260801,
+    "season": [
+      1
+    ],
     "category_id": 2,
     "quality": "Gold",
     "name": "Tactical Expert: Pela",
@@ -5218,6 +6411,9 @@
   },
   "260901": {
     "id": 260901,
+    "season": [
+      1
+    ],
     "category_id": 2,
     "quality": "Gold",
     "name": "Navigation Expert: Himeko",
@@ -5240,6 +6436,9 @@
   },
   "304001": {
     "id": 304001,
+    "season": [
+      1
+    ],
     "category_id": 2,
     "quality": "Prismatic",
     "name": "Fur-nancial Manager",
@@ -5258,6 +6457,9 @@
   },
   "304101": {
     "id": 304101,
+    "season": [
+      1
+    ],
     "category_id": 2,
     "quality": "Prismatic",
     "name": "Furlee Bros",
@@ -5274,6 +6476,9 @@
   },
   "304201": {
     "id": 304201,
+    "season": [
+      1
+    ],
     "category_id": 2,
     "quality": "Prismatic",
     "name": "Furbo's Morning",
@@ -5290,6 +6495,9 @@
   },
   "304301": {
     "id": 304301,
+    "season": [
+      1
+    ],
     "category_id": 2,
     "quality": "Prismatic",
     "name": "Furry Magic Trick",
@@ -5307,6 +6515,9 @@
   },
   "352601": {
     "id": 352601,
+    "season": [
+      1
+    ],
     "category_id": 2,
     "quality": "Prismatic",
     "name": "Herta Era",
@@ -5323,6 +6534,9 @@
   },
   "352701": {
     "id": 352701,
+    "season": [
+      1
+    ],
     "category_id": 2,
     "quality": "Prismatic",
     "name": "A Flash: Moonlit Reflection",
@@ -5336,6 +6550,9 @@
   },
   "352702": {
     "id": 352702,
+    "season": [
+      1
+    ],
     "category_id": 2,
     "quality": "Prismatic",
     "name": "A Flash: Sword Legacy",
@@ -5353,6 +6570,9 @@
   },
   "352801": {
     "id": 352801,
+    "season": [
+      1
+    ],
     "category_id": 2,
     "quality": "Prismatic",
     "name": "This Guy's To Blame!",
@@ -5367,6 +6587,9 @@
   },
   "360601": {
     "id": 360601,
+    "season": [
+      1
+    ],
     "category_id": 2,
     "quality": "Prismatic",
     "name": "Forging Expert: Blade",
@@ -5381,6 +6604,9 @@
   },
   "211501": {
     "id": 211501,
+    "season": [
+      2
+    ],
     "category_id": 6,
     "quality": "Gold",
     "name": "Xianzhou Fleet Emblem",
@@ -5397,6 +6623,9 @@
   },
   "211601": {
     "id": 211601,
+    "season": [
+      2
+    ],
     "category_id": 6,
     "quality": "Gold",
     "name": "Beast Garden Emblem",
@@ -5413,6 +6642,9 @@
   },
   "211701": {
     "id": 211701,
+    "season": [
+      2
+    ],
     "category_id": 6,
     "quality": "Gold",
     "name": "Phantasmoon Games Emblem",
@@ -5429,6 +6661,9 @@
   },
   "211801": {
     "id": 211801,
+    "season": [
+      2
+    ],
     "category_id": 6,
     "quality": "Gold",
     "name": "Galactic Voyager Emblem",
@@ -5445,6 +6680,9 @@
   },
   "211901": {
     "id": 211901,
+    "season": [
+      2
+    ],
     "category_id": 6,
     "quality": "Gold",
     "name": "Trailblaze Silver Rail Emblem",
@@ -5461,6 +6699,9 @@
   },
   "212101": {
     "id": 212101,
+    "season": [
+      2
+    ],
     "category_id": 6,
     "quality": "Gold",
     "name": "Stellaron Hunters Emblem",
@@ -5477,6 +6718,9 @@
   },
   "212201": {
     "id": 212201,
+    "season": [
+      2
+    ],
     "category_id": 6,
     "quality": "Gold",
     "name": "Little Giant Emblem",
@@ -5493,6 +6737,9 @@
   },
   "212301": {
     "id": 212301,
+    "season": [
+      2
+    ],
     "category_id": 6,
     "quality": "Gold",
     "name": "Intertwined Dreamscapes Emblem",
@@ -5509,6 +6756,9 @@
   },
   "212401": {
     "id": 212401,
+    "season": [
+      2
+    ],
     "category_id": 6,
     "quality": "Gold",
     "name": "The Grand Restaurant Emblem",
@@ -5525,6 +6775,9 @@
   },
   "221201": {
     "id": 221201,
+    "season": [
+      2
+    ],
     "category_id": 6,
     "quality": "Gold",
     "name": "Follow-Up ATK Emblem",
@@ -5541,6 +6794,9 @@
   },
   "221301": {
     "id": 221301,
+    "season": [
+      2
+    ],
     "category_id": 6,
     "quality": "Gold",
     "name": "DoT Emblem",
@@ -5557,6 +6813,9 @@
   },
   "221401": {
     "id": 221401,
+    "season": [
+      2
+    ],
     "category_id": 6,
     "quality": "Gold",
     "name": "AoE Emblem",
@@ -5573,6 +6832,9 @@
   },
   "221501": {
     "id": 221501,
+    "season": [
+      2
+    ],
     "category_id": 6,
     "quality": "Gold",
     "name": "Combo Emblem",
@@ -5589,6 +6851,9 @@
   },
   "221601": {
     "id": 221601,
+    "season": [
+      2
+    ],
     "category_id": 6,
     "quality": "Gold",
     "name": "Break Emblem",
@@ -5605,6 +6870,9 @@
   },
   "221701": {
     "id": 221701,
+    "season": [
+      2
+    ],
     "category_id": 6,
     "quality": "Gold",
     "name": "Summon Emblem",
@@ -5621,6 +6889,9 @@
   },
   "221801": {
     "id": 221801,
+    "season": [
+      2
+    ],
     "category_id": 6,
     "quality": "Gold",
     "name": "Elation Emblem",
@@ -5637,6 +6908,9 @@
   },
   "221901": {
     "id": 221901,
+    "season": [
+      2
+    ],
     "category_id": 6,
     "quality": "Gold",
     "name": "Counter Emblem",
@@ -5653,6 +6927,9 @@
   },
   "222001": {
     "id": 222001,
+    "season": [
+      2
+    ],
     "category_id": 6,
     "quality": "Gold",
     "name": "Energy Emblem",
@@ -5669,6 +6946,9 @@
   },
   "222101": {
     "id": 222101,
+    "season": [
+      2
+    ],
     "category_id": 6,
     "quality": "Gold",
     "name": "Healing Emblem",
@@ -5685,6 +6965,9 @@
   },
   "222201": {
     "id": 222201,
+    "season": [
+      2
+    ],
     "category_id": 6,
     "quality": "Gold",
     "name": "Defender Emblem",
@@ -5701,6 +6984,9 @@
   },
   "311501": {
     "id": 311501,
+    "season": [
+      2
+    ],
     "category_id": 6,
     "quality": "Prismatic",
     "name": "Xianzhou Fleet Emblem Set",
@@ -5719,6 +7005,9 @@
   },
   "311601": {
     "id": 311601,
+    "season": [
+      2
+    ],
     "category_id": 6,
     "quality": "Prismatic",
     "name": "Beast Garden Emblem Set",
@@ -5737,6 +7026,9 @@
   },
   "311701": {
     "id": 311701,
+    "season": [
+      2
+    ],
     "category_id": 6,
     "quality": "Prismatic",
     "name": "Phantasmoon Games Emblem Set",
@@ -5755,6 +7047,9 @@
   },
   "311801": {
     "id": 311801,
+    "season": [
+      2
+    ],
     "category_id": 6,
     "quality": "Prismatic",
     "name": "Galactic Voyager Emblem Set",
@@ -5773,6 +7068,9 @@
   },
   "311901": {
     "id": 311901,
+    "season": [
+      2
+    ],
     "category_id": 6,
     "quality": "Prismatic",
     "name": "Trailblaze Silver Rail Emblem Set",
@@ -5791,6 +7089,9 @@
   },
   "312101": {
     "id": 312101,
+    "season": [
+      2
+    ],
     "category_id": 6,
     "quality": "Prismatic",
     "name": "Stellaron Hunters Emblem Set",
@@ -5809,6 +7110,9 @@
   },
   "312201": {
     "id": 312201,
+    "season": [
+      2
+    ],
     "category_id": 6,
     "quality": "Prismatic",
     "name": "Little Giant Emblem Set",
@@ -5827,6 +7131,9 @@
   },
   "312301": {
     "id": 312301,
+    "season": [
+      2
+    ],
     "category_id": 6,
     "quality": "Prismatic",
     "name": "Intertwined Dreamscapes Emblem Set",
@@ -5845,6 +7152,9 @@
   },
   "312401": {
     "id": 312401,
+    "season": [
+      2
+    ],
     "category_id": 6,
     "quality": "Prismatic",
     "name": "The Grand Restaurant Emblem Set",
@@ -5863,6 +7173,9 @@
   },
   "321201": {
     "id": 321201,
+    "season": [
+      2
+    ],
     "category_id": 6,
     "quality": "Prismatic",
     "name": "Follow-Up ATK Emblem Set",
@@ -5881,6 +7194,9 @@
   },
   "321301": {
     "id": 321301,
+    "season": [
+      2
+    ],
     "category_id": 6,
     "quality": "Prismatic",
     "name": "DoT Emblem Set",
@@ -5899,6 +7215,9 @@
   },
   "321401": {
     "id": 321401,
+    "season": [
+      2
+    ],
     "category_id": 6,
     "quality": "Prismatic",
     "name": "AoE Emblem Set",
@@ -5917,6 +7236,9 @@
   },
   "321501": {
     "id": 321501,
+    "season": [
+      2
+    ],
     "category_id": 6,
     "quality": "Prismatic",
     "name": "Combo Emblem Set",
@@ -5935,6 +7257,9 @@
   },
   "321601": {
     "id": 321601,
+    "season": [
+      2
+    ],
     "category_id": 6,
     "quality": "Prismatic",
     "name": "Break Emblem Set",
@@ -5953,6 +7278,9 @@
   },
   "321701": {
     "id": 321701,
+    "season": [
+      2
+    ],
     "category_id": 6,
     "quality": "Prismatic",
     "name": "Summon Emblem Set",
@@ -5971,6 +7299,9 @@
   },
   "321801": {
     "id": 321801,
+    "season": [
+      2
+    ],
     "category_id": 6,
     "quality": "Prismatic",
     "name": "Elation Emblem Set",
@@ -5989,6 +7320,9 @@
   },
   "321901": {
     "id": 321901,
+    "season": [
+      2
+    ],
     "category_id": 6,
     "quality": "Prismatic",
     "name": "Counter Emblem Set",
@@ -6007,6 +7341,9 @@
   },
   "322001": {
     "id": 322001,
+    "season": [
+      2
+    ],
     "category_id": 6,
     "quality": "Prismatic",
     "name": "Energy Emblem Set",
@@ -6025,6 +7362,9 @@
   },
   "322101": {
     "id": 322101,
+    "season": [
+      2
+    ],
     "category_id": 6,
     "quality": "Prismatic",
     "name": "Healing Emblem Set",
@@ -6043,6 +7383,9 @@
   },
   "322201": {
     "id": 322201,
+    "season": [
+      2
+    ],
     "category_id": 6,
     "quality": "Prismatic",
     "name": "Defender Emblem Set",
@@ -6061,6 +7404,9 @@
   },
   "204701": {
     "id": 204701,
+    "season": [
+      2
+    ],
     "category_id": 6,
     "quality": "Gold",
     "name": "Gift of Twin Stars",
@@ -6074,6 +7420,9 @@
   },
   "204801": {
     "id": 204801,
+    "season": [
+      2
+    ],
     "category_id": 6,
     "quality": "Gold",
     "name": "Talent Bundle",
@@ -6090,6 +7439,9 @@
   },
   "204802": {
     "id": 204802,
+    "season": [
+      2
+    ],
     "category_id": 6,
     "quality": "Gold",
     "name": "Talent Bundle+",
@@ -6106,6 +7458,9 @@
   },
   "204803": {
     "id": 204803,
+    "season": [
+      2
+    ],
     "category_id": 6,
     "quality": "Gold",
     "name": "Talent Bundle++",
@@ -6122,6 +7477,9 @@
   },
   "204901": {
     "id": 204901,
+    "season": [
+      2
+    ],
     "category_id": 6,
     "quality": "Gold",
     "name": "Newbie Reporting In",
@@ -6139,6 +7497,9 @@
   },
   "205001": {
     "id": 205001,
+    "season": [
+      2
+    ],
     "category_id": 6,
     "quality": "Gold",
     "name": "New Cast Performance",
@@ -6156,6 +7517,9 @@
   },
   "205101": {
     "id": 205101,
+    "season": [
+      2
+    ],
     "category_id": 6,
     "quality": "Gold",
     "name": "Refresh Chain",
@@ -6172,6 +7536,9 @@
   },
   "205102": {
     "id": 205102,
+    "season": [
+      2
+    ],
     "category_id": 6,
     "quality": "Gold",
     "name": "Refresh Chain+",
@@ -6188,6 +7555,9 @@
   },
   "304701": {
     "id": 304701,
+    "season": [
+      2
+    ],
     "category_id": 6,
     "quality": "Prismatic",
     "name": "Equipment Liquidation",
@@ -6204,6 +7574,9 @@
   },
   "304702": {
     "id": 304702,
+    "season": [
+      2
+    ],
     "category_id": 6,
     "quality": "Prismatic",
     "name": "Equipment Liquidation+",
@@ -6220,6 +7593,9 @@
   },
   "304901": {
     "id": 304901,
+    "season": [
+      2
+    ],
     "category_id": 6,
     "quality": "Prismatic",
     "name": "Sturdy Relay",
@@ -6235,6 +7611,9 @@
   },
   "240101": {
     "id": 240101,
+    "season": [
+      2
+    ],
     "category_id": 6,
     "quality": "Gold",
     "name": "Chimera Growth Log",
@@ -6253,6 +7632,9 @@
   },
   "240201": {
     "id": 240201,
+    "season": [
+      2
+    ],
     "category_id": 6,
     "quality": "Gold",
     "name": "Ship Equipment Upgrade",
@@ -6267,6 +7649,9 @@
   },
   "240301": {
     "id": 240301,
+    "season": [
+      2
+    ],
     "category_id": 6,
     "quality": "Gold",
     "name": "Phantasmoon Assemble",
@@ -6283,6 +7668,9 @@
   },
   "240401": {
     "id": 240401,
+    "season": [
+      2
+    ],
     "category_id": 6,
     "quality": "Gold",
     "name": "Full Speed Trailblaze",
@@ -6300,6 +7688,9 @@
   },
   "240402": {
     "id": 240402,
+    "season": [
+      2
+    ],
     "category_id": 6,
     "quality": "Gold",
     "name": "Full Speed Trailblaze+",
@@ -6317,6 +7708,9 @@
   },
   "240601": {
     "id": 240601,
+    "season": [
+      2
+    ],
     "category_id": 6,
     "quality": "Gold",
     "name": "Final Encore",
@@ -6332,6 +7726,9 @@
   },
   "240701": {
     "id": 240701,
+    "season": [
+      2
+    ],
     "category_id": 6,
     "quality": "Gold",
     "name": "Companions Mobilization",
@@ -6347,6 +7744,9 @@
   },
   "240801": {
     "id": 240801,
+    "season": [
+      2
+    ],
     "category_id": 6,
     "quality": "Gold",
     "name": "Strength Through Setbacks",
@@ -6362,6 +7762,9 @@
   },
   "104101": {
     "id": 104101,
+    "season": [
+      2
+    ],
     "category_id": 6,
     "quality": "Silver",
     "name": "It's A Wrap",
@@ -6376,6 +7779,9 @@
   },
   "340101": {
     "id": 340101,
+    "season": [
+      2
+    ],
     "category_id": 6,
     "quality": "Prismatic",
     "name": "Social Network",
@@ -6392,6 +7798,9 @@
   },
   "340102": {
     "id": 340102,
+    "season": [
+      2
+    ],
     "category_id": 6,
     "quality": "Prismatic",
     "name": "Social Network+",
@@ -6409,6 +7818,9 @@
   },
   "332501": {
     "id": 332501,
+    "season": [
+      2
+    ],
     "category_id": 6,
     "quality": "Prismatic",
     "name": "Crossover Bundle",
@@ -6424,6 +7836,9 @@
   },
   "352901": {
     "id": 352901,
+    "season": [
+      2
+    ],
     "category_id": 6,
     "quality": "Prismatic",
     "name": "Cost of Expansion",
@@ -6441,6 +7856,9 @@
   },
   "340201": {
     "id": 340201,
+    "season": [
+      2
+    ],
     "category_id": 6,
     "quality": "Prismatic",
     "name": "Expansion Preparations",
@@ -6456,6 +7874,9 @@
   },
   "340301": {
     "id": 340301,
+    "season": [
+      2
+    ],
     "category_id": 6,
     "quality": "Prismatic",
     "name": "Network Ascension",
@@ -6471,6 +7892,9 @@
   },
   "104201": {
     "id": 104201,
+    "season": [
+      2
+    ],
     "category_id": 6,
     "quality": "Silver",
     "name": "Investment Level Up",
@@ -6485,6 +7909,9 @@
   },
   "253901": {
     "id": 253901,
+    "season": [
+      2
+    ],
     "category_id": 6,
     "quality": "Gold",
     "name": "Lifetime Employment",
@@ -6500,6 +7927,9 @@
   },
   "205301": {
     "id": 205301,
+    "season": [
+      2
+    ],
     "category_id": 6,
     "quality": "Gold",
     "name": "Renegotiation: Gold",
@@ -6515,6 +7945,9 @@
   },
   "305001": {
     "id": 305001,
+    "season": [
+      2
+    ],
     "category_id": 6,
     "quality": "Prismatic",
     "name": "Renegotiation: Prismatic",
@@ -6530,6 +7963,9 @@
   },
   "305101": {
     "id": 305101,
+    "season": [
+      2
+    ],
     "category_id": 6,
     "quality": "Prismatic",
     "name": "Batch Recruitment",
@@ -6546,6 +7982,9 @@
   },
   "104301": {
     "id": 104301,
+    "season": [
+      2
+    ],
     "category_id": 6,
     "quality": "Silver",
     "name": "Intern Development Plan",
@@ -6565,6 +8004,9 @@
   },
   "254001": {
     "id": 254001,
+    "season": [
+      2
+    ],
     "category_id": 6,
     "quality": "Gold",
     "name": "Elite Talent Investment",
@@ -6581,6 +8023,9 @@
   },
   "340401": {
     "id": 340401,
+    "season": [
+      2
+    ],
     "category_id": 6,
     "quality": "Prismatic",
     "name": "Spread Joy, Not Hoard It",
@@ -6594,6 +8039,9 @@
   },
   "254101": {
     "id": 254101,
+    "season": [
+      2
+    ],
     "category_id": 6,
     "quality": "Gold",
     "name": "Overflowing Luck",
@@ -6610,6 +8058,9 @@
   },
   "240901": {
     "id": 240901,
+    "season": [
+      2
+    ],
     "category_id": 17,
     "quality": "Gold",
     "name": "Aha is Amused",
@@ -6630,6 +8081,9 @@
   },
   "305201": {
     "id": 305201,
+    "season": [
+      2
+    ],
     "category_id": 2,
     "quality": "Prismatic",
     "name": "Owlbert, Emissary of Emblems",

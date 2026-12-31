@@ -1,6 +1,10 @@
 {
   "101": {
     "id": 101,
+    "season": [
+      1,
+      2
+    ],
     "name": "Scent of Gunpowder",
     "desc": "Starts with 2 Basic Weapon Box(es).",
     "icon_path": "SpriteOutput/GridFight/Portal/101.png",
@@ -21,6 +25,10 @@
   },
   "102": {
     "id": 102,
+    "season": [
+      1,
+      2
+    ],
     "name": "Privileged Class",
     "desc": "Gains 1 Privilege Weapon Box(es) at the start of the Second Plane.",
     "icon_path": "SpriteOutput/GridFight/Portal/102.png",
@@ -32,6 +40,10 @@
   },
   "103": {
     "id": 103,
+    "season": [
+      1,
+      2
+    ],
     "name": "Print More Money",
     "desc": "Gains a crystal ore worth 6/8/12 Gold Coin(s) at the start of Plane 1/2/3 respectively.",
     "icon_path": "SpriteOutput/GridFight/Portal/103.png",
@@ -45,6 +57,10 @@
   },
   "104": {
     "id": 104,
+    "season": [
+      1,
+      2
+    ],
     "name": "The Sunken Arena",
     "desc": "Obtain a \"Wealth Gem\" upon achieving the first 5-win streak in this round.",
     "icon_path": "SpriteOutput/GridFight/Portal/104.png",
@@ -56,6 +72,10 @@
   },
   "105": {
     "id": 105,
+    "season": [
+      1,
+      2
+    ],
     "name": "Economic Overheat",
     "desc": "All reward nodes in this game are replaced with a Warp Trotter theme. Warp Trotters will drop more loot.",
     "icon_path": "SpriteOutput/GridFight/Portal/105.png",
@@ -65,6 +85,10 @@
   },
   "106": {
     "id": 106,
+    "season": [
+      1,
+      2
+    ],
     "name": "Second-Hand Market",
     "desc": "After the Store refreshes 20 time(s), obtain 30 Gold Coin(s) and a \"Staff Projector.\"",
     "icon_path": "SpriteOutput/GridFight/Portal/106.png",
@@ -77,6 +101,10 @@
   },
   "107": {
     "id": 107,
+    "season": [
+      1,
+      2
+    ],
     "name": "Personal Accident Insurance",
     "desc": "An extra supply phase is added before every Boss Node.",
     "icon_path": "SpriteOutput/GridFight/Portal/107.png",
@@ -86,6 +114,10 @@
   },
   "108": {
     "id": 108,
+    "season": [
+      1,
+      2
+    ],
     "name": "Excess Budget",
     "desc": "In supply phases, characters will carry two items.",
     "icon_path": "SpriteOutput/GridFight/Portal/108.png",
@@ -97,6 +129,10 @@
   },
   "109": {
     "id": 109,
+    "season": [
+      1,
+      2
+    ],
     "name": "Talent Recruitment",
     "desc": "Start with 1 random <color=#927fe7>4-cost character(s)</color>.",
     "icon_path": "SpriteOutput/GridFight/Portal/109.png",
@@ -108,6 +144,10 @@
   },
   "110": {
     "id": 110,
+    "season": [
+      1,
+      2
+    ],
     "name": "The Rainbow Age",
     "desc": "All Investment Strategies in this round are of Prismatic quality.",
     "icon_path": "SpriteOutput/GridFight/Portal/110.png",
@@ -117,6 +157,10 @@
   },
   "111": {
     "id": 111,
+    "season": [
+      1,
+      2
+    ],
     "name": "The Golden Age",
     "desc": "All Investment Strategies in this round are of Gold quality.",
     "icon_path": "SpriteOutput/GridFight/Portal/111.png",
@@ -126,6 +170,10 @@
   },
   "112": {
     "id": 112,
+    "season": [
+      1,
+      2
+    ],
     "name": "The Silver Age",
     "desc": "All Investment Strategies in this round are of Silver quality, so enemy difficulty will not increase with selecting higher quality Investment Strategies.",
     "icon_path": "SpriteOutput/GridFight/Portal/112.png",
@@ -135,6 +183,10 @@
   },
   "113": {
     "id": 113,
+    "season": [
+      1,
+      2
+    ],
     "name": "Blue Ocean",
     "desc": "Enter a random investment environment and gain 6 Gold Coin(s) at the start.",
     "icon_path": "SpriteOutput/GridFight/Portal/113.png",
@@ -146,6 +198,10 @@
   },
   "114": {
     "id": 114,
+    "season": [
+      1,
+      2
+    ],
     "name": "Shift Rotation",
     "desc": "At the start of each preparation phase, the drop rate for characters of a random cost is doubled. This is re-randomized in every preparation phase.",
     "icon_path": "SpriteOutput/GridFight/Portal/114.png",
@@ -155,6 +211,10 @@
   },
   "115": {
     "id": 115,
+    "season": [
+      1,
+      2
+    ],
     "name": "3-Star Peppy",
     "desc": "Obtain a Peppy wearing three random emblems.",
     "icon_path": "SpriteOutput/GridFight/Portal/115.png",
@@ -164,6 +224,10 @@
   },
   "116": {
     "id": 116,
+    "season": [
+      1,
+      2
+    ],
     "name": "Clumsy Peppy",
     "desc": "Gets a Peppy wearing three random Emblems. The clumsy Peppy sometimes drops Emblems in your inventory.",
     "icon_path": "SpriteOutput/GridFight/Portal/116.png",
@@ -173,6 +237,10 @@
   },
   "117": {
     "id": 117,
+    "season": [
+      1,
+      2
+    ],
     "name": "War Frontier",
     "desc": "All Combat Nodes in the Third Plane are replaced with Encounter Nodes.",
     "icon_path": "SpriteOutput/GridFight/Portal/117.png",
@@ -182,6 +250,10 @@
   },
   "118": {
     "id": 118,
+    "season": [
+      1,
+      2
+    ],
     "name": "Labor Dispatch Contract",
     "desc": "Gain a random emblem. Each time you enter a Boss Node, receive a random character with the corresponding Bond.",
     "icon_path": "SpriteOutput/GridFight/Portal/118.png",
@@ -195,6 +267,10 @@
   },
   "119": {
     "id": 119,
+    "season": [
+      1,
+      2
+    ],
     "name": "Economic Hyperheat",
     "desc": "All reward nodes in this game are replaced with a Super Warp Trotter theme! They drop tons of treasure, but they run super fast!",
     "icon_path": "SpriteOutput/GridFight/Portal/119.png",
@@ -204,6 +280,10 @@
   },
   "120": {
     "id": 120,
+    "season": [
+      1,
+      2
+    ],
     "name": "Long-Term Gains",
     "desc": "After refreshing 30 time(s) by spending Gold Coins, receives 20 Gold Coins. Afterwards, refreshing only costs 1 Gold Coin in this run.",
     "icon_path": "SpriteOutput/GridFight/Portal/120.png",
@@ -216,6 +296,10 @@
   },
   "121": {
     "id": 121,
+    "season": [
+      1,
+      2
+    ],
     "name": "Downward Mobility of Talent",
     "desc": "2-star characters may appear in the Store.",
     "icon_path": "SpriteOutput/GridFight/Portal/121.png",
@@ -228,6 +312,10 @@
   },
   "122": {
     "id": 122,
+    "season": [
+      1,
+      2
+    ],
     "name": "Joint Decision",
     "desc": "At Node 2-6, gain an additional choice and choose one of three Investment Strategies.",
     "icon_path": "SpriteOutput/GridFight/Portal/122.png",
@@ -237,6 +325,10 @@
   },
   "123": {
     "id": 123,
+    "season": [
+      1,
+      2
+    ],
     "name": "Jackpot",
     "desc": "The first investment strategy is of Prismatic quality.",
     "icon_path": "SpriteOutput/GridFight/Portal/123.png",
@@ -246,6 +338,10 @@
   },
   "124": {
     "id": 124,
+    "season": [
+      1,
+      2
+    ],
     "name": "Last Chance",
     "desc": "The third investment strategy is of Prismatic quality.",
     "icon_path": "SpriteOutput/GridFight/Portal/124.png",
@@ -255,6 +351,9 @@
   },
   "125": {
     "id": 125,
+    "season": [
+      1
+    ],
     "name": "Quantum Resonance Pact",
     "desc": "When ranking up Sparkle's and Tribbie's star rating, randomly obtains <color=#927fe7>\"Fu Xuan\"</color> or <color=#7196ff>\"Seele\"</color>.",
     "icon_path": "SpriteOutput/GridFight/Portal/125.png",
@@ -266,6 +365,9 @@
   },
   "126": {
     "id": 126,
+    "season": [
+      1
+    ],
     "name": "IPC Contract",
     "desc": "Obtains <color=#b4b4b4>\"Jade\"</color> and <color=#6cce9f>\"Aventurine\"</color>. After gaining a total interest of <unbreak>40</unbreak>, obtains <color=#ffd471>\"Topaz & Numby\"</color>.",
     "icon_path": "SpriteOutput/GridFight/Portal/126.png",
@@ -290,6 +392,9 @@
   },
   "127": {
     "id": 127,
+    "season": [
+      1
+    ],
     "name": "DoT Contract",
     "desc": "Obtains <color=#b4b4b4>\"Jiaoqiu\"</color> and <color=#6cce9f>\"Kafka\"</color>. When an enemy is defeated, gains 1 tally for each different DoT state inflicted. When the tally reaches <unbreak>180</unbreak>, obtains <color=#ffd471>\"Black Swan\"</color>.",
     "icon_path": "SpriteOutput/GridFight/Portal/127.png",
@@ -312,6 +417,9 @@
   },
   "128": {
     "id": 128,
+    "season": [
+      1
+    ],
     "name": "Skill Point Contract",
     "desc": "Obtain <color=#6cce9f>\"Dan Heng \u2022 Imbibitor Lunae\"</color> and <color=#6cce9f>\"Sparkle\"</color>. After opening 20 crystal ore(s), obtain <color=#927fe7>\"Sparxie\"</color> and 1 random Skill Point Bond character. Afterward, repeating the character reward for every 10 crystal ore(s) opened.",
     "icon_path": "SpriteOutput/GridFight/Portal/128.png",
@@ -335,6 +443,9 @@
   },
   "129": {
     "id": 129,
+    "season": [
+      1
+    ],
     "name": "Stellaron Hunter Contract",
     "desc": "Obtain <color=#6cce9f>\"Kafka\"</color>. After <color=#b4b4b4>\"Blade\"</color> or <color=#6cce9f>\"Mortenax Blade\"</color>, <color=#6cce9f>\"Kafka\"</color>, and <color=#7196ff>\"Silver Wolf LV.<unbreak>999</unbreak>\"</color> or <color=#927fe7>\"Silver Wolf\"</color> fight together in a battle, obtain <color=#ffd471>\"Firefly\"</color> who can only be deployed after 2 Node(s).",
     "icon_path": "SpriteOutput/GridFight/Portal/129.png",
@@ -346,6 +457,9 @@
   },
   "1001": {
     "id": 1001,
+    "season": [
+      1
+    ],
     "name": "Follow-Up ATK Index Funds",
     "desc": "Start with \"Follow-Up ATK\" character and basic equipment. Increased drop rate of \"Follow-Up ATK\" characters.",
     "icon_path": "SpriteOutput/GridFight/Portal/1001.png",
@@ -376,6 +490,9 @@
   },
   "1002": {
     "id": 1002,
+    "season": [
+      1
+    ],
     "name": "Bloodflame Index Funds",
     "desc": "Gains a \"Bloodflame\" character and basic equipment when the round starts. Drop rate for \"Bloodflame\" characters is increased.",
     "icon_path": "SpriteOutput/GridFight/Portal/1002.png",
@@ -406,6 +523,9 @@
   },
   "1003": {
     "id": 1003,
+    "season": [
+      1
+    ],
     "name": "Energy Index Funds",
     "desc": "Start with \"Energy\" character and basic equipment. Increased drop rate of \"Energy\" characters.",
     "icon_path": "SpriteOutput/GridFight/Portal/1003.png",
@@ -436,6 +556,9 @@
   },
   "1004": {
     "id": 1004,
+    "season": [
+      1
+    ],
     "name": "Express Cohort Index Funds",
     "desc": "Start with \"Express Cohort\" character and basic equipment. Increased drop rate of \"Express Cohort\" characters.",
     "icon_path": "SpriteOutput/GridFight/Portal/1004.png",
@@ -466,6 +589,9 @@
   },
   "1005": {
     "id": 1005,
+    "season": [
+      1
+    ],
     "name": "Cosmic Scholar Index Funds",
     "desc": "Start with \"Cosmic Scholar\" character and basic equipment. Increased drop rate of \"Cosmic Scholar\" characters.",
     "icon_path": "SpriteOutput/GridFight/Portal/1005.png",
@@ -496,6 +622,9 @@
   },
   "1006": {
     "id": 1006,
+    "season": [
+      1
+    ],
     "name": "Belobog Index Funds",
     "desc": "Start with \"Belobog\" character and basic equipment. Increased drop rate of \"Belobog\" characters.",
     "icon_path": "SpriteOutput/GridFight/Portal/1006.png",
@@ -526,6 +655,9 @@
   },
   "1007": {
     "id": 1007,
+    "season": [
+      1
+    ],
     "name": "Galactic Voyager Index Funds",
     "desc": "Start with \"Galactic Voyager\" character and basic equipment. Increased drop rate of \"Galactic Voyager\" characters.",
     "icon_path": "SpriteOutput/GridFight/Portal/1007.png",
@@ -556,6 +688,9 @@
   },
   "1008": {
     "id": 1008,
+    "season": [
+      1
+    ],
     "name": "Xianzhou Index Funds",
     "desc": "Gains a \"Xianzhou\" character and initial basic equipment when the round starts. Drop rate for \"Xianzhou\" characters is increased.",
     "icon_path": "SpriteOutput/GridFight/Portal/1008.png",
@@ -586,6 +721,9 @@
   },
   "1009": {
     "id": 1009,
+    "season": [
+      1
+    ],
     "name": "Wolf Hunt Index Funds",
     "desc": "Start with \"Wolf Hunt\" character and basic equipment. Increased drop rate of \"Wolf Hunt\" characters.",
     "icon_path": "SpriteOutput/GridFight/Portal/1009.png",
@@ -616,6 +754,9 @@
   },
   "1010": {
     "id": 1010,
+    "season": [
+      1
+    ],
     "name": "Day Demigod Index Funds",
     "desc": "Start with \"Day Demigod\" character and basic equipment. Increased drop rate of \"Day Demigod\" characters.",
     "icon_path": "SpriteOutput/GridFight/Portal/1010.png",
@@ -646,6 +787,9 @@
   },
   "1011": {
     "id": 1011,
+    "season": [
+      1
+    ],
     "name": "Night Demigod Index Funds",
     "desc": "Start with \"Night Demigod\" character and basic equipment. Increased drop rate of \"Night Demigod\" characters.",
     "icon_path": "SpriteOutput/GridFight/Portal/1011.png",
@@ -676,6 +820,9 @@
   },
   "1012": {
     "id": 1012,
+    "season": [
+      1
+    ],
     "name": "Break Index Funds",
     "desc": "Start with \"Break\" character and basic equipment. Increased drop rate of \"Break\" characters.",
     "icon_path": "SpriteOutput/GridFight/Portal/1012.png",
@@ -706,6 +853,9 @@
   },
   "1013": {
     "id": 1013,
+    "season": [
+      1
+    ],
     "name": "AoE ATK Index Funds",
     "desc": "Start with \"AoE ATK\" character and basic equipment. Increased drop rate of \"AoE ATK\" characters.",
     "icon_path": "SpriteOutput/GridFight/Portal/1013.png",
@@ -736,6 +886,9 @@
   },
   "1014": {
     "id": 1014,
+    "season": [
+      1
+    ],
     "name": "Debuff Index Funds",
     "desc": "Start with \"Debuff\" character and basic equipment. Increased drop rate of \"Debuff\" characters.",
     "icon_path": "SpriteOutput/GridFight/Portal/1014.png",
@@ -766,6 +919,10 @@
   },
   "1015": {
     "id": 1015,
+    "season": [
+      1,
+      2
+    ],
     "name": "AoE ATK Index Funds",
     "desc": "Gains an \"AoE ATK\" character when the round starts. Drop rate for \"AoE ATK\" characters is increased.",
     "icon_path": "SpriteOutput/GridFight/Portal/1013.png",
@@ -792,6 +949,9 @@
   },
   "1016": {
     "id": 1016,
+    "season": [
+      1
+    ],
     "name": "Skill Point Index Funds",
     "desc": "Start with \"Skill Point\" character and basic equipment. Increased drop rate of \"Skill Point\" characters.",
     "icon_path": "SpriteOutput/GridFight/Portal/1015.png",
@@ -822,6 +982,9 @@
   },
   "1101": {
     "id": 1101,
+    "season": [
+      1
+    ],
     "name": "Express Cohort Invitation",
     "desc": "Obtain an \"Express Cohort Emblem.\"",
     "icon_path": "SpriteOutput/GridFight/Portal/1101.png",
@@ -833,6 +996,9 @@
   },
   "1102": {
     "id": 1102,
+    "season": [
+      1
+    ],
     "name": "Cosmic Scholar's Invitation",
     "desc": "Obtain a \"Cosmic Scholar Emblem.\"",
     "icon_path": "SpriteOutput/GridFight/Portal/1102.png",
@@ -844,6 +1010,9 @@
   },
   "1103": {
     "id": 1103,
+    "season": [
+      1
+    ],
     "name": "Belobog's Invitation",
     "desc": "Obtain a \"Belobog Emblem.\"",
     "icon_path": "SpriteOutput/GridFight/Portal/1103.png",
@@ -855,6 +1024,9 @@
   },
   "1104": {
     "id": 1104,
+    "season": [
+      1
+    ],
     "name": "Galactic Voyager's Invitation",
     "desc": "Obtain a \"Galactic Voyager Emblem.\"",
     "icon_path": "SpriteOutput/GridFight/Portal/1104.png",
@@ -866,6 +1038,9 @@
   },
   "1105": {
     "id": 1105,
+    "season": [
+      1
+    ],
     "name": "Xianzhou's Invitation",
     "desc": "Obtain a \"Xianzhou Emblem.\"",
     "icon_path": "SpriteOutput/GridFight/Portal/1105.png",
@@ -877,6 +1052,9 @@
   },
   "1106": {
     "id": 1106,
+    "season": [
+      1
+    ],
     "name": "Wolf Hunt's Invitation",
     "desc": "Obtain a \"Wolf Hunt Emblem.\"",
     "icon_path": "SpriteOutput/GridFight/Portal/1106.png",
@@ -888,6 +1066,9 @@
   },
   "1107": {
     "id": 1107,
+    "season": [
+      1
+    ],
     "name": "Planet of Festivities's Invitation",
     "desc": "Obtain a \"Planet of Festivities Emblem.\"",
     "icon_path": "SpriteOutput/GridFight/Portal/1107.png",
@@ -899,6 +1080,9 @@
   },
   "1108": {
     "id": 1108,
+    "season": [
+      1
+    ],
     "name": "Day Demigod's Invitation",
     "desc": "Obtain a \"Day Demigod Emblem.\"",
     "icon_path": "SpriteOutput/GridFight/Portal/1108.png",
@@ -910,6 +1094,9 @@
   },
   "1109": {
     "id": 1109,
+    "season": [
+      1
+    ],
     "name": "Night Demigod's Invitation",
     "desc": "Obtain a \"Night Demigod Emblem.\"",
     "icon_path": "SpriteOutput/GridFight/Portal/1109.png",
@@ -921,6 +1108,9 @@
   },
   "1110": {
     "id": 1110,
+    "season": [
+      1
+    ],
     "name": "Follow-Up ATK's Invitation",
     "desc": "Obtain a \"Follow-Up ATK Emblem.\"",
     "icon_path": "SpriteOutput/GridFight/Portal/1110.png",
@@ -932,6 +1122,9 @@
   },
   "1111": {
     "id": 1111,
+    "season": [
+      1
+    ],
     "name": "Break's Invitation",
     "desc": "Obtain a \"Break Emblem.\"",
     "icon_path": "SpriteOutput/GridFight/Portal/1111.png",
@@ -943,6 +1136,9 @@
   },
   "1112": {
     "id": 1112,
+    "season": [
+      1
+    ],
     "name": "AoE ATK's Invitation",
     "desc": "Obtain an \"AoE Emblem.\"",
     "icon_path": "SpriteOutput/GridFight/Portal/1112.png",
@@ -954,6 +1150,9 @@
   },
   "1113": {
     "id": 1113,
+    "season": [
+      1
+    ],
     "name": "Energy's Invitation",
     "desc": "Obtain an \"Energy Emblem.\"",
     "icon_path": "SpriteOutput/GridFight/Portal/1113.png",
@@ -965,6 +1164,9 @@
   },
   "1114": {
     "id": 1114,
+    "season": [
+      1
+    ],
     "name": "Bloodflame's Invitation",
     "desc": "Obtain a \"Bloodflame Emblem.\"",
     "icon_path": "SpriteOutput/GridFight/Portal/1114.png",
@@ -976,6 +1178,9 @@
   },
   "1115": {
     "id": 1115,
+    "season": [
+      1
+    ],
     "name": "Debuff's Invitation",
     "desc": "Obtain a \"Debuff Emblem.\"",
     "icon_path": "SpriteOutput/GridFight/Portal/1115.png",
@@ -987,6 +1192,9 @@
   },
   "1116": {
     "id": 1116,
+    "season": [
+      1
+    ],
     "name": "DoT's Invitation",
     "desc": "Obtain a \"DoT Emblem.\"",
     "icon_path": "SpriteOutput/GridFight/Portal/1116.png",
@@ -998,6 +1206,9 @@
   },
   "1117": {
     "id": 1117,
+    "season": [
+      1
+    ],
     "name": "Quantum Resonance's Invitation",
     "desc": "Obtain a \"Quantum Resonance Emblem.\"",
     "icon_path": "SpriteOutput/GridFight/Portal/1117.png",
@@ -1009,6 +1220,9 @@
   },
   "1118": {
     "id": 1118,
+    "season": [
+      1
+    ],
     "name": "Skill Point's Invitation",
     "desc": "Obtain a \"Skill Point Emblem.\"",
     "icon_path": "SpriteOutput/GridFight/Portal/1118.png",
@@ -1020,6 +1234,9 @@
   },
   "1119": {
     "id": 1119,
+    "season": [
+      1
+    ],
     "name": "Elation Invitation",
     "desc": "Obtains an \"Elation Emblem.\"",
     "icon_path": "SpriteOutput/GridFight/Portal/1119.png",
@@ -1031,6 +1248,9 @@
   },
   "1120": {
     "id": 1120,
+    "season": [
+      1
+    ],
     "name": "Holy Grail of Destiny Invitation",
     "desc": "Obtain 1 \"Holy Grail of Destiny Emblem\".",
     "icon_path": "SpriteOutput/GridFight/Portal/1120.png",
@@ -1042,6 +1262,9 @@
   },
   "1201": {
     "id": 1201,
+    "season": [
+      1
+    ],
     "name": "Covenant of Elation",
     "desc": "Gains \"Silver Wolf LV.<unbreak>999</unbreak>\". Each time she triggers the Independent Bond option \"Top Player\", gains <color=#927fe7>\"Sparxie\"</color> or <color=#927fe7>\"Trailblazer: Elation\"</color>.",
     "icon_path": "SpriteOutput/GridFight/Portal/1201.png",
@@ -1051,6 +1274,9 @@
   },
   "1202": {
     "id": 1202,
+    "season": [
+      1
+    ],
     "name": "Holy Grail of Destiny Contract",
     "desc": "Obtain <color=#b4b4b4>\"Rin Tohsaka\"</color> and <color=#6cce9f>\"Gilgamesh\"</color>, then complete the Holy Grail trial twice to obtain <color=#ffd471>\"Archer\"</color>.",
     "icon_path": "SpriteOutput/GridFight/Portal/1202.png",
@@ -1060,6 +1286,10 @@
   },
   "131": {
     "id": 131,
+    "season": [
+      1,
+      2
+    ],
     "name": "Red Gem Aristocrat",
     "desc": "Starts with a \"Red Gem\" and a \"Basic Weapon Box.\"",
     "icon_path": "SpriteOutput/GridFight/Portal/131.png",
@@ -1069,6 +1299,10 @@
   },
   "132": {
     "id": 132,
+    "season": [
+      1,
+      2
+    ],
     "name": "Blue Gem Aristocrat",
     "desc": "Starts with a \"Blue Gem\" and a \"Basic Weapon Box.\"",
     "icon_path": "SpriteOutput/GridFight/Portal/132.png",
@@ -1078,6 +1312,10 @@
   },
   "133": {
     "id": 133,
+    "season": [
+      1,
+      2
+    ],
     "name": "Heroic Entrance",
     "desc": "Obtains a 2-star <color=#ffd471>5-cost character</color> that can be deployed after 19 Node(s). After a perfect victory in combat, deployment Node additionally advances by 1. ",
     "icon_path": "SpriteOutput/GridFight/Portal/133.png",
@@ -1089,6 +1327,10 @@
   },
   "134": {
     "id": 134,
+    "season": [
+      1,
+      2
+    ],
     "name": "Gift of Destiny",
     "desc": "Immediately receives a \"Surprise Box.\" The present opens after 12 Node(s). After a perfect victory in combat, additionally reduces the countdown by 1.",
     "icon_path": "SpriteOutput/GridFight/Portal/134.png",
@@ -1100,6 +1342,10 @@
   },
   "135": {
     "id": 135,
+    "season": [
+      1,
+      2
+    ],
     "name": "Silver \u2022 Gold \u2022 Iridescence",
     "desc": "In this round, when selecting Investment Strategies at fixed Nodes, the left, middle, and right options will be Silver, Gold, and Prismatic quality respectively, and Investment Strategy refresh count increases by 2.",
     "icon_path": "SpriteOutput/GridFight/Portal/135.png",
@@ -1111,6 +1357,10 @@
   },
   "136": {
     "id": 136,
+    "season": [
+      1,
+      2
+    ],
     "name": "Combat Power Level Up",
     "desc": "Get 1 random 2-star 1-cost damage-dealing character. When entering a new Node, this character permanently gains a random stat bonus.",
     "icon_path": "SpriteOutput/GridFight/Portal/136.png",
@@ -1122,6 +1372,10 @@
   },
   "137": {
     "id": 137,
+    "season": [
+      1,
+      2
+    ],
     "name": "Combat Power Surge",
     "desc": "Get 1 random 2-star <color=#6cce9f>2-cost character</color>. When entering a new Node, this character permanently gains a random stat bonus.",
     "icon_path": "SpriteOutput/GridFight/Portal/137.png",
@@ -1133,6 +1387,10 @@
   },
   "138": {
     "id": 138,
+    "season": [
+      1,
+      2
+    ],
     "name": "Success Experience",
     "desc": "After reaching level 8, gains 12 Experience when entering the next 3 Node(s).",
     "icon_path": "SpriteOutput/GridFight/Portal/138.png",
@@ -1146,6 +1404,9 @@
   },
   "139": {
     "id": 139,
+    "season": [
+      1
+    ],
     "name": "Expert Workshop",
     "desc": "Obtains 1 \"Expert Invitation(s)\" and 1 \"Basic Weapon Box(es).\"",
     "icon_path": "SpriteOutput/GridFight/Portal/139.png",
@@ -1158,6 +1419,9 @@
   },
   "141": {
     "id": 141,
+    "season": [
+      1
+    ],
     "name": "Special Guest Expert: Tingyun",
     "desc": "Obtains Expert Advisor <color=#b4b4b4>\"Tingyun\"</color> and add her to the Store for this run. When Tingyun uses her Ultimate, the target teammate gains On-Field Strength equal to <unbreak>60%</unbreak> of Tingyun's Off-Field Strength. This effect only applies to the most recent target teammate.",
     "icon_path": "SpriteOutput/GridFight/Portal/141.png",
@@ -1169,6 +1433,9 @@
   },
   "142": {
     "id": 142,
+    "season": [
+      1
+    ],
     "name": "Special Guest Expert: Gallagher",
     "desc": "Obtains Expert Advisor <color=#b4b4b4>Gallagher</color> and add him to the Store for this run. Activate 2/4/6/9 Break Bond to receive 1 \"Aether Drill.\"",
     "icon_path": "SpriteOutput/GridFight/Portal/142.png",
@@ -1180,6 +1447,9 @@
   },
   "143": {
     "id": 143,
+    "season": [
+      1
+    ],
     "name": "Special Guest Expert: Silver Wolf",
     "desc": "When you first obtain <color=#7196ff>\"Silver Wolf LV.<unbreak>999</unbreak>\"</color>, gains the Expert Advisor <color=#927fe7>\"Silver Wolf\"</color> and add her to the Store for this run.",
     "icon_path": "SpriteOutput/GridFight/Portal/143.png",
@@ -1189,6 +1459,10 @@
   },
   "144": {
     "id": 144,
+    "season": [
+      1,
+      2
+    ],
     "name": "Talent Reserve",
     "desc": "Starting supplies are replaced with 3 random <color=#7196ff>3-cost characters</color>. When a <color=#7196ff>3-cost character's</color> star rating upgrades to 2/3, gain <unbreak>11%</unbreak>/<unbreak>33%</unbreak> SPD Amplification and <unbreak>22%</unbreak>/<unbreak>66%</unbreak> DMG Amplification.",
     "icon_path": "SpriteOutput/GridFight/Portal/144.png",
@@ -1203,6 +1477,10 @@
   },
   "145": {
     "id": 145,
+    "season": [
+      1,
+      2
+    ],
     "name": "Evolutionary Algorithm",
     "desc": "When entering a new Node, all characters on the field gain <unbreak>4%</unbreak> On/Off-Field Strength and <unbreak>2%</unbreak> DMG Mitigation. This effect is stackable.",
     "icon_path": "SpriteOutput/GridFight/Portal/145.png",
@@ -1215,6 +1493,10 @@
   },
   "146": {
     "id": 146,
+    "season": [
+      1,
+      2
+    ],
     "name": "Flank Destruction",
     "desc": "Start with disabling one enemy's affixes that have already spawned. Disabled this run: x",
     "icon_path": "SpriteOutput/GridFight/Portal/146.png",
@@ -1224,6 +1506,10 @@
   },
   "147": {
     "id": 147,
+    "season": [
+      1,
+      2
+    ],
     "name": "Strategy Master",
     "desc": "When obtaining an Investment Strategy, gain (<unbreak>2</unbreak> \u00d7 current number of Investment Strategies owned) Gold Coins. At Node 3-5, gain an additional Investment Strategy.",
     "icon_path": "SpriteOutput/GridFight/Portal/147.png",
@@ -1235,6 +1521,9 @@
   },
   "148": {
     "id": 148,
+    "season": [
+      1
+    ],
     "name": "Special Guest Expert: Sampo",
     "desc": "Obtain Expert Advisor <color=#b4b4b4>\"Sampo\"</color> and add him to the Store for this run. Every time you enter a new Node, good ol' Sampo will bring you a little gift! The higher <color=#b4b4b4>\"Sampo's\"</color> star rating when he enters the fray, the better the gift!",
     "icon_path": "SpriteOutput/GridFight/Portal/148.png",
@@ -1244,6 +1533,9 @@
   },
   "149": {
     "id": 149,
+    "season": [
+      2
+    ],
     "name": "Early Entrance",
     "desc": "The Plot Armor selection stage has been moved up to Nodes 1-6 and 2-4.",
     "icon_path": "SpriteOutput/GridFight/Portal/149.png",
@@ -1253,6 +1545,9 @@
   },
   "150": {
     "id": 150,
+    "season": [
+      2
+    ],
     "name": "Re-Re-Refresh",
     "desc": "At the start of the First, Second, and Third Planes, respectively, gain <unbreak>2</unbreak>, <unbreak>3</unbreak>, and <unbreak>4</unbreak> free Store refreshes.",
     "icon_path": "SpriteOutput/GridFight/Portal/150.png",
@@ -1266,6 +1561,9 @@
   },
   "151": {
     "id": 151,
+    "season": [
+      2
+    ],
     "name": "Plot Armor Procurement",
     "desc": "The Plot Armor refresh cost for this run is fixed at <unbreak>1</unbreak> Gold Coin(s), and you'll receive <unbreak>6</unbreak> free Plot Armor refreshes.",
     "icon_path": "SpriteOutput/GridFight/Portal/151.png",
@@ -1278,6 +1576,9 @@
   },
   "152": {
     "id": 152,
+    "season": [
+      2
+    ],
     "name": "Rookie Veterans",
     "desc": "Gains <unbreak>2</unbreak> \"Intern Projector.\" The first time you simultaneously have <unbreak>2</unbreak> 3-star <color=#b4b4b4>1-cost characters</color>, gains <unbreak>1</unbreak> \"Perfect Projector(s).\"",
     "icon_path": "SpriteOutput/GridFight/Portal/152.png",
@@ -1291,6 +1592,9 @@
   },
   "2101": {
     "id": 2101,
+    "season": [
+      2
+    ],
     "name": "Xianzhou Fleet's Invitation",
     "desc": "Obtain a \"Xianzhou Fleet Emblem.\"",
     "icon_path": "SpriteOutput/GridFight/Portal/2101.png",
@@ -1302,6 +1606,9 @@
   },
   "2102": {
     "id": 2102,
+    "season": [
+      2
+    ],
     "name": "Beast Garden's Invitation",
     "desc": "Obtain a \"Beast Garden Emblem.\"",
     "icon_path": "SpriteOutput/GridFight/Portal/2102.png",
@@ -1313,6 +1620,9 @@
   },
   "2103": {
     "id": 2103,
+    "season": [
+      2
+    ],
     "name": "Phantasmoon Games' Invitation",
     "desc": "Obtains a \"Phantasmoon Games Emblem.\"",
     "icon_path": "SpriteOutput/GridFight/Portal/2103.png",
@@ -1324,6 +1634,9 @@
   },
   "2104": {
     "id": 2104,
+    "season": [
+      2
+    ],
     "name": "Galactic Voyager's Invitation",
     "desc": "Obtain a \"Galactic Voyager Emblem.\"",
     "icon_path": "SpriteOutput/GridFight/Portal/2104.png",
@@ -1335,6 +1648,9 @@
   },
   "2105": {
     "id": 2105,
+    "season": [
+      2
+    ],
     "name": "Trailblaze Silver Rail's Invitation",
     "desc": "Obtain a \"Trailblaze Silver Rail Emblem.\"",
     "icon_path": "SpriteOutput/GridFight/Portal/2105.png",
@@ -1346,6 +1662,9 @@
   },
   "2107": {
     "id": 2107,
+    "season": [
+      2
+    ],
     "name": "Stellaron Hunters' Invitation",
     "desc": "Obtain 1 \"Stellaron Hunters Emblem.\"",
     "icon_path": "SpriteOutput/GridFight/Portal/2107.png",
@@ -1357,6 +1676,9 @@
   },
   "2108": {
     "id": 2108,
+    "season": [
+      2
+    ],
     "name": "Little Giant's Invitation",
     "desc": "Obtain a \"Little Giant Emblem.\"",
     "icon_path": "SpriteOutput/GridFight/Portal/2108.png",
@@ -1368,6 +1690,9 @@
   },
   "2109": {
     "id": 2109,
+    "season": [
+      2
+    ],
     "name": "Intertwined Dreamscapes' Invitation",
     "desc": "Obtain a \"Intertwined Dreamscapes Emblem.\"",
     "icon_path": "SpriteOutput/GridFight/Portal/2109.png",
@@ -1379,6 +1704,9 @@
   },
   "2110": {
     "id": 2110,
+    "season": [
+      2
+    ],
     "name": "The Grand Restaurant's Invitation",
     "desc": "Obtain a \"The Grand Restaurant Emblem.\"",
     "icon_path": "SpriteOutput/GridFight/Portal/2110.png",
@@ -1390,6 +1718,9 @@
   },
   "2111": {
     "id": 2111,
+    "season": [
+      2
+    ],
     "name": "Follow-Up ATK's Invitation",
     "desc": "Obtain a \"Follow-Up ATK Emblem.\"",
     "icon_path": "SpriteOutput/GridFight/Portal/2111.png",
@@ -1401,6 +1732,9 @@
   },
   "2112": {
     "id": 2112,
+    "season": [
+      2
+    ],
     "name": "DoT's Invitation",
     "desc": "Obtain a \"DoT Emblem.\"",
     "icon_path": "SpriteOutput/GridFight/Portal/2112.png",
@@ -1412,6 +1746,9 @@
   },
   "2113": {
     "id": 2113,
+    "season": [
+      2
+    ],
     "name": "AoE ATK's Invitation",
     "desc": "Obtain an \"AoE Emblem.\"",
     "icon_path": "SpriteOutput/GridFight/Portal/2113.png",
@@ -1423,6 +1760,9 @@
   },
   "2114": {
     "id": 2114,
+    "season": [
+      2
+    ],
     "name": "Combo's Invitation",
     "desc": "Obtain a \"Combo Emblem.\"",
     "icon_path": "SpriteOutput/GridFight/Portal/2114.png",
@@ -1434,6 +1774,9 @@
   },
   "2115": {
     "id": 2115,
+    "season": [
+      2
+    ],
     "name": "Break's Invitation",
     "desc": "Obtain a \"Break Emblem.\"",
     "icon_path": "SpriteOutput/GridFight/Portal/2115.png",
@@ -1445,6 +1788,9 @@
   },
   "2116": {
     "id": 2116,
+    "season": [
+      2
+    ],
     "name": "Summon's Invitation",
     "desc": "Obtain a \"Summon Emblem.\"",
     "icon_path": "SpriteOutput/GridFight/Portal/2116.png",
@@ -1456,6 +1802,9 @@
   },
   "2117": {
     "id": 2117,
+    "season": [
+      2
+    ],
     "name": "Elation's Invitation",
     "desc": "Obtains an \"Elation Emblem.\"",
     "icon_path": "SpriteOutput/GridFight/Portal/2117.png",
@@ -1467,6 +1816,9 @@
   },
   "2118": {
     "id": 2118,
+    "season": [
+      2
+    ],
     "name": "Counter's Invitation",
     "desc": "Obtain a \"Counter Emblem.\"",
     "icon_path": "SpriteOutput/GridFight/Portal/2118.png",
@@ -1478,6 +1830,9 @@
   },
   "2119": {
     "id": 2119,
+    "season": [
+      2
+    ],
     "name": "Energy's Invitation",
     "desc": "Obtain an \"Energy Emblem.\"",
     "icon_path": "SpriteOutput/GridFight/Portal/2119.png",
@@ -1489,6 +1844,9 @@
   },
   "2201": {
     "id": 2201,
+    "season": [
+      2
+    ],
     "name": "Xianzhou Fleet Index Funds",
     "desc": "Gains a \"Xianzhou Fleet\" character and initial basic equipment when the round starts. Drop rate for \"Xianzhou Fleet\" characters is increased.",
     "icon_path": "SpriteOutput/GridFight/Portal/2201.png",
@@ -1502,6 +1860,9 @@
   },
   "2202": {
     "id": 2202,
+    "season": [
+      2
+    ],
     "name": "Beast Garden Index Funds",
     "desc": "Start with \"Beast Garden\" character and basic equipment. Increased drop rate of \"Beast Garden\" characters.",
     "icon_path": "SpriteOutput/GridFight/Portal/2202.png",
@@ -1515,6 +1876,9 @@
   },
   "2203": {
     "id": 2203,
+    "season": [
+      2
+    ],
     "name": "Phantasmoon Games Index Funds",
     "desc": "Start with \"Phantasmoon Games\" character and basic equipment. Increased drop rate of \"Phantasmoon Games\" characters.",
     "icon_path": "SpriteOutput/GridFight/Portal/2203.png",
@@ -1528,6 +1892,9 @@
   },
   "2204": {
     "id": 2204,
+    "season": [
+      2
+    ],
     "name": "Trailblaze Silver Rail Index Funds",
     "desc": "Start with \"Trailblaze Silver Rail\" character and basic equipment. Increased drop rate of \"Trailblaze Silver Rail\" characters.",
     "icon_path": "SpriteOutput/GridFight/Portal/2204.png",
@@ -1541,6 +1908,9 @@
   },
   "2205": {
     "id": 2205,
+    "season": [
+      2
+    ],
     "name": "Astropolis Merchant Guild Index Funds",
     "desc": "Start with \"Astropolis Merchant Guild\" character and basic equipment. Increased drop rate of \"Astropolis Merchant Guild\" characters.",
     "icon_path": "SpriteOutput/GridFight/Portal/2205.png",
@@ -1554,6 +1924,9 @@
   },
   "2206": {
     "id": 2206,
+    "season": [
+      2
+    ],
     "name": "Follow-Up ATK Index Funds",
     "desc": "Start with \"Follow-Up ATK\" character and basic equipment. Increased drop rate of \"Follow-Up ATK\" characters.",
     "icon_path": "SpriteOutput/GridFight/Portal/2206.png",
@@ -1567,6 +1940,9 @@
   },
   "2207": {
     "id": 2207,
+    "season": [
+      2
+    ],
     "name": "DoT Index Funds",
     "desc": "Start with \"DoT\" character and basic equipment. Increased drop rate of \"DoT\" characters.",
     "icon_path": "SpriteOutput/GridFight/Portal/2207.png",
@@ -1580,6 +1956,9 @@
   },
   "2208": {
     "id": 2208,
+    "season": [
+      2
+    ],
     "name": "AoE ATK Index Funds",
     "desc": "Start with \"AoE ATK\" character and basic equipment. Increased drop rate of \"AoE ATK\" characters.",
     "icon_path": "SpriteOutput/GridFight/Portal/2208.png",
@@ -1593,6 +1972,9 @@
   },
   "2209": {
     "id": 2209,
+    "season": [
+      2
+    ],
     "name": "Combo Index Funds",
     "desc": "Start with \"Combo\" character and basic equipment. Increased drop rate of \"Combo\" characters.",
     "icon_path": "SpriteOutput/GridFight/Portal/2209.png",
@@ -1606,6 +1988,9 @@
   },
   "2210": {
     "id": 2210,
+    "season": [
+      2
+    ],
     "name": "Break Index Funds",
     "desc": "Start with \"Break\" character and basic equipment. Increased drop rate of \"Break\" characters.",
     "icon_path": "SpriteOutput/GridFight/Portal/2210.png",
@@ -1619,6 +2004,9 @@
   },
   "2211": {
     "id": 2211,
+    "season": [
+      2
+    ],
     "name": "Summon Index Funds",
     "desc": "Start with \"Summon\" character and basic equipment. Increased drop rate of \"Summon\" characters.",
     "icon_path": "SpriteOutput/GridFight/Portal/2211.png",
@@ -1632,6 +2020,9 @@
   },
   "2212": {
     "id": 2212,
+    "season": [
+      2
+    ],
     "name": "Elation Index Funds",
     "desc": "Start with \"Elation\" character and basic equipment. Increased drop rate of \"Elation\" characters.",
     "icon_path": "SpriteOutput/GridFight/Portal/2212.png",
@@ -1645,6 +2036,9 @@
   },
   "2213": {
     "id": 2213,
+    "season": [
+      2
+    ],
     "name": "Counter Index Funds",
     "desc": "Start with \"Counter\" character and basic equipment. Increased drop rate of \"Counter\" characters.",
     "icon_path": "SpriteOutput/GridFight/Portal/2213.png",
@@ -1658,6 +2052,9 @@
   },
   "2214": {
     "id": 2214,
+    "season": [
+      2
+    ],
     "name": "Energy Index Funds",
     "desc": "Start with \"Energy\" character and basic equipment. Increased drop rate of \"Energy\" characters.",
     "icon_path": "SpriteOutput/GridFight/Portal/2214.png",

@@ -1,6 +1,9 @@
 {
   "1001": {
     "id": 1001,
+    "season": [
+      1
+    ],
     "activation_type": "GreaterEqualThan",
     "icon_path": "SpriteOutput/GridFight/TraitIcon/Icon/1001.png",
     "name": "Express Cohort",
@@ -66,6 +69,9 @@
   },
   "1002": {
     "id": 1002,
+    "season": [
+      1
+    ],
     "activation_type": "GreaterEqualThan",
     "icon_path": "SpriteOutput/GridFight/TraitIcon/Icon/1002.png",
     "name": "Stellaron Hunters",
@@ -350,6 +356,9 @@
   },
   "1003": {
     "id": 1003,
+    "season": [
+      1
+    ],
     "activation_type": "GreaterEqualThan",
     "icon_path": "SpriteOutput/GridFight/TraitIcon/Icon/1003.png",
     "name": "Cosmic Scholar",
@@ -609,6 +618,9 @@
   },
   "1004": {
     "id": 1004,
+    "season": [
+      1
+    ],
     "activation_type": "GreaterEqualThan",
     "icon_path": "SpriteOutput/GridFight/TraitIcon/Icon/1004.png",
     "name": "IPC",
@@ -686,6 +698,9 @@
   },
   "1005": {
     "id": 1005,
+    "season": [
+      1
+    ],
     "activation_type": "GreaterEqualThan",
     "icon_path": "SpriteOutput/GridFight/TraitIcon/Icon/1005.png",
     "name": "Belobog",
@@ -763,6 +778,9 @@
   },
   "1006": {
     "id": 1006,
+    "season": [
+      1
+    ],
     "activation_type": "GreaterEqualThan",
     "icon_path": "SpriteOutput/GridFight/TraitIcon/Icon/1006.png",
     "name": "Galactic Voyager",
@@ -1234,6 +1252,9 @@
   },
   "1007": {
     "id": 1007,
+    "season": [
+      1
+    ],
     "activation_type": "GreaterEqualThan",
     "icon_path": "SpriteOutput/GridFight/TraitIcon/Icon/1007.png",
     "name": "Xianzhou",
@@ -1419,6 +1440,9 @@
   },
   "1008": {
     "id": 1008,
+    "season": [
+      1
+    ],
     "activation_type": "GreaterEqualThan",
     "icon_path": "SpriteOutput/GridFight/TraitIcon/Icon/1008.png",
     "name": "Wolf Hunt",
@@ -1771,6 +1795,9 @@
   },
   "1009": {
     "id": 1009,
+    "season": [
+      1
+    ],
     "activation_type": "GreaterEqualThan",
     "icon_path": "SpriteOutput/GridFight/TraitIcon/Icon/1009.png",
     "name": "Galaxy Ranger",
@@ -1940,6 +1967,9 @@
   },
   "1010": {
     "id": 1010,
+    "season": [
+      1
+    ],
     "activation_type": "GreaterEqualThan",
     "icon_path": "SpriteOutput/GridFight/TraitIcon/Icon/1010.png",
     "name": "The Planet of Festivities",
@@ -2128,6 +2158,9 @@
   },
   "1011": {
     "id": 1011,
+    "season": [
+      1
+    ],
     "activation_type": "GreaterEqualThan",
     "icon_path": "SpriteOutput/GridFight/TraitIcon/Icon/1011.png",
     "name": "Day Demigod",
@@ -2299,6 +2332,9 @@
   },
   "1012": {
     "id": 1012,
+    "season": [
+      1
+    ],
     "activation_type": "GreaterEqualThan",
     "icon_path": "SpriteOutput/GridFight/TraitIcon/Icon/1012.png",
     "name": "Night Demigod",
@@ -2527,6 +2563,9 @@
   },
   "2001": {
     "id": 2001,
+    "season": [
+      1
+    ],
     "activation_type": "GreaterEqualThan",
     "icon_path": "SpriteOutput/GridFight/TraitIcon/Icon/2001.png",
     "name": "Follow-Up ATK",
@@ -2674,6 +2713,9 @@
   },
   "2002": {
     "id": 2002,
+    "season": [
+      1
+    ],
     "activation_type": "GreaterEqualThan",
     "icon_path": "SpriteOutput/GridFight/TraitIcon/Icon/2002.png",
     "name": "Break",
@@ -2838,6 +2880,9 @@
   },
   "2003": {
     "id": 2003,
+    "season": [
+      1
+    ],
     "activation_type": "GreaterEqualThan",
     "icon_path": "SpriteOutput/GridFight/TraitIcon/Icon/2003.png",
     "name": "AoE ATK",
@@ -3004,6 +3049,9 @@
   },
   "2004": {
     "id": 2004,
+    "season": [
+      1
+    ],
     "activation_type": "GreaterEqualThan",
     "icon_path": "SpriteOutput/GridFight/TraitIcon/Icon/2004.png",
     "name": "Energy",
@@ -3144,6 +3192,9 @@
   },
   "2005": {
     "id": 2005,
+    "season": [
+      1
+    ],
     "activation_type": "GreaterEqualThan",
     "icon_path": "SpriteOutput/GridFight/TraitIcon/Icon/2005.png",
     "name": "Heal",
@@ -3243,6 +3294,9 @@
   },
   "2006": {
     "id": 2006,
+    "season": [
+      1
+    ],
     "activation_type": "GreaterEqualThan",
     "icon_path": "SpriteOutput/GridFight/TraitIcon/Icon/2006.png",
     "name": "Bloodflame",
@@ -3422,6 +3476,9 @@
   },
   "2007": {
     "id": 2007,
+    "season": [
+      1
+    ],
     "activation_type": "GreaterEqualThan",
     "icon_path": "SpriteOutput/GridFight/TraitIcon/Icon/2007.png",
     "name": "Debuff",
@@ -3588,6 +3645,9 @@
   },
   "2008": {
     "id": 2008,
+    "season": [
+      1
+    ],
     "activation_type": "GreaterEqualThan",
     "icon_path": "SpriteOutput/GridFight/TraitIcon/Icon/2008.png",
     "name": "DoT",
@@ -3701,6 +3761,9 @@
   },
   "2009": {
     "id": 2009,
+    "season": [
+      1
+    ],
     "activation_type": "GreaterEqualThan",
     "icon_path": "SpriteOutput/GridFight/TraitIcon/Icon/2009.png",
     "name": "Quantum Resonance",
@@ -3796,6 +3859,9 @@
   },
   "2010": {
     "id": 2010,
+    "season": [
+      1
+    ],
     "activation_type": "GreaterEqualThan",
     "icon_path": "SpriteOutput/GridFight/TraitIcon/Icon/2010.png",
     "name": "Shield",
@@ -3866,6 +3932,9 @@
   },
   "2011": {
     "id": 2011,
+    "season": [
+      1
+    ],
     "activation_type": "GreaterEqualThan",
     "icon_path": "SpriteOutput/GridFight/TraitIcon/Icon/2011.png",
     "name": "Skill Points",
@@ -4128,6 +4197,9 @@
   },
   "3001": {
     "id": 3001,
+    "season": [
+      1
+    ],
     "activation_type": "GreaterEqualThan",
     "icon_path": "SpriteOutput/GridFight/TraitIcon/Icon/3001.png",
     "name": "Supreme Guardian",
@@ -4174,6 +4246,9 @@
   },
   "3002": {
     "id": 3002,
+    "season": [
+      1
+    ],
     "activation_type": "GreaterEqualThan",
     "icon_path": "SpriteOutput/GridFight/TraitIcon/Icon/3002.png",
     "name": "Destiny Diviner",
@@ -4204,6 +4279,9 @@
   },
   "3003": {
     "id": 3003,
+    "season": [
+      1
+    ],
     "activation_type": "GreaterEqualThan",
     "icon_path": "SpriteOutput/GridFight/TraitIcon/Icon/3003.png",
     "name": "Magician",
@@ -4245,6 +4323,9 @@
   },
   "3004": {
     "id": 3004,
+    "season": [
+      1
+    ],
     "activation_type": "GreaterEqualThan",
     "icon_path": "SpriteOutput/GridFight/TraitIcon/Icon/3004.png",
     "name": "Beloved One",
@@ -4273,6 +4354,9 @@
   },
   "3005": {
     "id": 3005,
+    "season": [
+      1
+    ],
     "activation_type": "GreaterEqualThan",
     "icon_path": "SpriteOutput/GridFight/TraitIcon/Icon/3005.png",
     "name": "Deliverer",
@@ -4301,6 +4385,9 @@
   },
   "2012": {
     "id": 2012,
+    "season": [
+      1
+    ],
     "activation_type": "GreaterEqualThan",
     "icon_path": "SpriteOutput/GridFight/TraitIcon/Icon/2012.png",
     "name": "Elation",
@@ -4415,6 +4502,9 @@
   },
   "3006": {
     "id": 3006,
+    "season": [
+      1
+    ],
     "activation_type": "GreaterEqualThan",
     "icon_path": "SpriteOutput/GridFight/TraitIcon/Icon/3006.png",
     "name": "Top Player",
@@ -4445,6 +4535,9 @@
   },
   "200402": {
     "id": 200402,
+    "season": [
+      2
+    ],
     "activation_type": "GreaterEqualThan",
     "icon_path": "SpriteOutput/GridFight/TraitIcon/Icon/200402.png",
     "name": "Combo",
@@ -4591,6 +4684,9 @@
   },
   "200102": {
     "id": 200102,
+    "season": [
+      2
+    ],
     "activation_type": "GreaterEqualThan",
     "icon_path": "SpriteOutput/GridFight/TraitIcon/Icon/200102.png",
     "name": "Follow-Up ATK",
@@ -4754,6 +4850,9 @@
   },
   "200202": {
     "id": 200202,
+    "season": [
+      2
+    ],
     "activation_type": "GreaterEqualThan",
     "icon_path": "SpriteOutput/GridFight/TraitIcon/Icon/200202.png",
     "name": "DoT",
@@ -4922,6 +5021,9 @@
   },
   "200302": {
     "id": 200302,
+    "season": [
+      2
+    ],
     "activation_type": "GreaterEqualThan",
     "icon_path": "SpriteOutput/GridFight/TraitIcon/Icon/200302.png",
     "name": "AoE ATK",
@@ -5069,6 +5171,9 @@
   },
   "200502": {
     "id": 200502,
+    "season": [
+      2
+    ],
     "activation_type": "GreaterEqualThan",
     "icon_path": "SpriteOutput/GridFight/TraitIcon/Icon/200502.png",
     "name": "Break",
@@ -5232,6 +5337,9 @@
   },
   "200602": {
     "id": 200602,
+    "season": [
+      2
+    ],
     "activation_type": "GreaterEqualThan",
     "icon_path": "SpriteOutput/GridFight/TraitIcon/Icon/200602.png",
     "name": "Summon",
@@ -5416,6 +5524,9 @@
   },
   "200702": {
     "id": 200702,
+    "season": [
+      2
+    ],
     "activation_type": "GreaterEqualThan",
     "icon_path": "SpriteOutput/GridFight/TraitIcon/Icon/200702.png",
     "name": "Elation",
@@ -5544,6 +5655,9 @@
   },
   "200802": {
     "id": 200802,
+    "season": [
+      2
+    ],
     "activation_type": "GreaterEqualThan",
     "icon_path": "SpriteOutput/GridFight/TraitIcon/Icon/200802.png",
     "name": "Counter",
@@ -5669,6 +5783,9 @@
   },
   "200902": {
     "id": 200902,
+    "season": [
+      2
+    ],
     "activation_type": "GreaterEqualThan",
     "icon_path": "SpriteOutput/GridFight/TraitIcon/Icon/200902.png",
     "name": "Energy",
@@ -5746,6 +5863,9 @@
   },
   "201002": {
     "id": 201002,
+    "season": [
+      2
+    ],
     "activation_type": "GreaterEqualThan",
     "icon_path": "SpriteOutput/GridFight/TraitIcon/Icon/201002.png",
     "name": "Heal",
@@ -5845,6 +5965,9 @@
   },
   "201102": {
     "id": 201102,
+    "season": [
+      2
+    ],
     "activation_type": "GreaterEqualThan",
     "icon_path": "SpriteOutput/GridFight/TraitIcon/Icon/201102.png",
     "name": "Defender",
@@ -5916,6 +6039,9 @@
   },
   "100102": {
     "id": 100102,
+    "season": [
+      2
+    ],
     "activation_type": "GreaterEqualThan",
     "icon_path": "SpriteOutput/GridFight/TraitIcon/Icon/100102.png",
     "name": "Xianzhou Fleet",
@@ -6168,6 +6294,9 @@
   },
   "100202": {
     "id": 100202,
+    "season": [
+      2
+    ],
     "activation_type": "GreaterEqualThan",
     "icon_path": "SpriteOutput/GridFight/TraitIcon/Icon/100202.png",
     "name": "Beast Garden",
@@ -6327,6 +6456,9 @@
   },
   "100302": {
     "id": 100302,
+    "season": [
+      2
+    ],
     "activation_type": "GreaterEqualThan",
     "icon_path": "SpriteOutput/GridFight/TraitIcon/Icon/100302.png",
     "name": "Phantasmoon Games",
@@ -6442,6 +6574,9 @@
   },
   "100402": {
     "id": 100402,
+    "season": [
+      2
+    ],
     "activation_type": "GreaterEqualThan",
     "icon_path": "SpriteOutput/GridFight/TraitIcon/Icon/100402.png",
     "name": "Galactic Voyager",
@@ -6791,6 +6926,9 @@
   },
   "100502": {
     "id": 100502,
+    "season": [
+      2
+    ],
     "activation_type": "GreaterEqualThan",
     "icon_path": "SpriteOutput/GridFight/TraitIcon/Icon/100502.png",
     "name": "Trailblaze Silver Rail",
@@ -6909,6 +7047,9 @@
   },
   "100602": {
     "id": 100602,
+    "season": [
+      2
+    ],
     "activation_type": "GreaterEqualThan",
     "icon_path": "SpriteOutput/GridFight/TraitIcon/Icon/100602.png",
     "name": "Astropolis Merchant Guild",
@@ -7021,6 +7162,9 @@
   },
   "100702": {
     "id": 100702,
+    "season": [
+      2
+    ],
     "activation_type": "GreaterEqualThan",
     "icon_path": "SpriteOutput/GridFight/TraitIcon/Icon/100702.png",
     "name": "High-Cloud Quintet",
@@ -7191,6 +7335,9 @@
   },
   "100802": {
     "id": 100802,
+    "season": [
+      2
+    ],
     "activation_type": "GreaterEqualThan",
     "icon_path": "SpriteOutput/GridFight/TraitIcon/Icon/100802.png",
     "name": "Stellaron Hunters",
@@ -7289,6 +7436,9 @@
   },
   "100902": {
     "id": 100902,
+    "season": [
+      2
+    ],
     "activation_type": "GreaterEqualThan",
     "icon_path": "SpriteOutput/GridFight/TraitIcon/Icon/100902.png",
     "name": "Little Giant",
@@ -7404,6 +7554,9 @@
   },
   "101002": {
     "id": 101002,
+    "season": [
+      2
+    ],
     "activation_type": "GreaterEqualThan",
     "icon_path": "SpriteOutput/GridFight/TraitIcon/Icon/101002.png",
     "name": "Intertwined Dreamscapes",
@@ -7771,6 +7924,9 @@
   },
   "101102": {
     "id": 101102,
+    "season": [
+      2
+    ],
     "activation_type": "Equal",
     "icon_path": "SpriteOutput/GridFight/TraitIcon/Icon/101102.png",
     "name": "Girls Band",
@@ -7954,6 +8110,9 @@
   },
   "101202": {
     "id": 101202,
+    "season": [
+      2
+    ],
     "activation_type": "GreaterEqualThan",
     "icon_path": "SpriteOutput/GridFight/TraitIcon/Icon/101202.png",
     "name": "The Grand Restaurant",
@@ -8026,6 +8185,9 @@
   },
   "3007": {
     "id": 3007,
+    "season": [
+      1
+    ],
     "activation_type": "GreaterEqualThan",
     "icon_path": "SpriteOutput/GridFight/TraitIcon/Icon/3007.png",
     "name": "Navigator",
@@ -8193,6 +8355,9 @@
   },
   "1013": {
     "id": 1013,
+    "season": [
+      1
+    ],
     "activation_type": "GreaterEqualThan",
     "icon_path": "SpriteOutput/GridFight/TraitIcon/Icon/1013.png",
     "name": "Holy Grail of Destiny",
@@ -8281,6 +8446,9 @@
   },
   "1014": {
     "id": 1014,
+    "season": [
+      1
+    ],
     "activation_type": "GreaterEqualThan",
     "icon_path": "SpriteOutput/GridFight/TraitIcon/Icon/1014.png",
     "name": "Master and Disciple",
@@ -8332,6 +8500,9 @@
   },
   "300102": {
     "id": 300102,
+    "season": [
+      2
+    ],
     "activation_type": "GreaterEqualThan",
     "icon_path": "SpriteOutput/GridFight/TraitIcon/Icon/300102.png",
     "name": "Twin Dragons' Call",
@@ -8420,6 +8591,9 @@
   },
   "300202": {
     "id": 300202,
+    "season": [
+      2
+    ],
     "activation_type": "GreaterEqualThan",
     "icon_path": "SpriteOutput/GridFight/TraitIcon/Icon/300202.png",
     "name": "Flame Reaver",
@@ -8564,6 +8738,9 @@
   },
   "400102": {
     "id": 400102,
+    "season": [
+      2
+    ],
     "activation_type": "GreaterEqualThan",
     "icon_path": "SpriteOutput/GridFight/TraitIcon/Icon/400102.png",
     "name": "Joint Follow-Up ATK",
@@ -8620,6 +8797,9 @@
   },
   "300302": {
     "id": 300302,
+    "season": [
+      2
+    ],
     "activation_type": "GreaterEqualThan",
     "icon_path": "SpriteOutput/GridFight/TraitIcon/Icon/300302.png",
     "name": "Galaxy Ranger",
@@ -8682,6 +8862,9 @@
   },
   "300402": {
     "id": 300402,
+    "season": [
+      2
+    ],
     "activation_type": "GreaterEqualThan",
     "icon_path": "SpriteOutput/GridFight/TraitIcon/Icon/300402.png",
     "name": "Black Market Manager",
@@ -8736,6 +8919,9 @@
   },
   "300502": {
     "id": 300502,
+    "season": [
+      2
+    ],
     "activation_type": "GreaterEqualThan",
     "icon_path": "SpriteOutput/GridFight/TraitIcon/Icon/300502.png",
     "name": "Ingenious Artificer",
@@ -8780,6 +8966,9 @@
   },
   "400202": {
     "id": 400202,
+    "season": [
+      2
+    ],
     "activation_type": "GreaterEqualThan",
     "icon_path": "SpriteOutput/GridFight/TraitIcon/Icon/400101.png",
     "name": "Four-Dimensional Frenzy",
@@ -8836,6 +9025,9 @@
   },
   "400302": {
     "id": 400302,
+    "season": [
+      2
+    ],
     "activation_type": "GreaterEqualThan",
     "icon_path": "SpriteOutput/GridFight/TraitIcon/Icon/400302.png",
     "name": "Star Hunt Oath",
@@ -8894,6 +9086,9 @@
   },
   "400402": {
     "id": 400402,
+    "season": [
+      2
+    ],
     "activation_type": "GreaterEqualThan",
     "icon_path": "SpriteOutput/GridFight/TraitIcon/Icon/3005.png",
     "name": "Deliverer",
@@ -8922,6 +9117,9 @@
   },
   "300602": {
     "id": 300602,
+    "season": [
+      2
+    ],
     "activation_type": "GreaterEqualThan",
     "icon_path": "SpriteOutput/GridFight/TraitIcon/Icon/300602.png",
     "name": "Master of Phantasia",
@@ -8974,6 +9172,9 @@
   },
   "400502": {
     "id": 400502,
+    "season": [
+      2
+    ],
     "activation_type": "GreaterEqualThan",
     "icon_path": "SpriteOutput/GridFight/TraitIcon/Icon/400103.png",
     "name": "Apprenticeship",

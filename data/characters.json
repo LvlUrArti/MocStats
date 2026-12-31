@@ -1160,5 +1160,29 @@
     "role": [
       "amplifier"
     ]
+  },
+  "Ellen": {
+    "id": "1514",
+    "rarity": 5,
+    "path": "Destruction",
+    "element": "Ice",
+    "availability": "Limited 5*",
+    "slug": "ellen",
+    "release": 1798020000,
+    "role": [
+      "dps"
+    ]
+  },
+  "Astra Yao": {
+    "id": "1515",
+    "rarity": 5,
+    "path": "Harmony",
+    "element": "Quantum",
+    "availability": "Limited 5*",
+    "slug": "astra-yao",
+    "release": 1798020000,
+    "role": [
+      "amplifier"
+    ]
   }
 }
