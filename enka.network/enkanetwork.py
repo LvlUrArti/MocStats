@@ -118,6 +118,8 @@ async def main() -> None:
         while not input_list:
             uid_iter += 1
             if uid_iter >= len(all_uids):
+                print("\nWaiting 30 seconds before checking for new UIDs...")
+                await asyncio.sleep(30)
                 fresh_uids = load_uids()
                 new_uids = [
                     fresh_uid for fresh_uid in fresh_uids if fresh_uid not in attempted
